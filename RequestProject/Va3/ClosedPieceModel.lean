@@ -61,6 +61,46 @@ theorem image_range_eq {K₁ : CompactOpenSubgroup Γ₁} {K₂ : CompactOpenSub
     have := congrArg (fun φ : N ⟶ (C.levels K₂).Q => φ.base x) E.fac
     simpa [Scheme.Hom.comp_apply] using this.symm
 
+theorem isRegular_ϖ {ϖ : O} (hϖ : Irreducible ϖ) :
+    IsRegular ((Scheme.ΓSpecIso (CommRingCat.of O)).inv ϖ) := by
+  refine IsRegular.of_ne_zero ?_
+  intro h0
+  have : ϖ = 0 := by
+    have := congrArg (Scheme.ΓSpecIso (CommRingCat.of O)).hom h0
+    simpa using this
+  exact hϖ.ne_zero this
+
+/-- At an embedded level, the closure of the image of `N` meets the generic fibre in the image of
+the embedding. -/
+theorem vset_inter
+    (hfin : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsFinite (C.levels.transition h)) {ϖ : O} (hϖ : Irreducible ϖ)
+    {K₁ : CompactOpenSubgroup Γ₁} {K₂ : CompactOpenSubgroup Γ}
+    (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hs : Function.Surjective (DN K₁).proj) :
+    (genericFibreProj (C.levels K₂).structMor).base ⁻¹' Vset C.levels (Set.range ψ.base) K₂ =
+      Set.range E.j.base := by
+  have hpn := (levelRegular_of_finite C hfin K₂).piNormal _ (isRegular_ϖ hϖ)
+  have := E.isOpenImmersion
+  have hZ : IsClopen (Set.range E.j.base) := ⟨E.isClosed_range, E.j.isOpenEmbedding.isOpen_range⟩
+  have key := (LevelPiece.isClopen_closure_image hϖ (C.levels K₂).structMor hpn _ hZ).2
+  have := genericInclusion_isOpenImmersion O
+  have : IsOpenImmersion (genericFibreProj (C.levels K₂).structMor) := by
+    show IsOpenImmersion (pullback.fst _ _); infer_instance
+  have hinj := (genericFibreProj (C.levels K₂).structMor).isOpenEmbedding.injective
+  unfold Vset
+  rw [image_range_eq E hs]
+  ext x
+  constructor
+  · intro hx
+    have : (genericFibreProj (C.levels K₂).structMor).base x ∈
+        closure ((genericFibreProj (C.levels K₂).structMor).base '' Set.range E.j.base) ∩
+          Set.range (genericFibreProj (C.levels K₂).structMor).base := ⟨hx, x, rfl⟩
+    rw [key] at this
+    obtain ⟨y, hy, hyx⟩ := this
+    rw [← hinj hyx]; exact hy
+  · intro hx
+    exact subset_closure ⟨x, hx, rfl⟩
+
 /-- **An embedded level is admissible**: the closure of the image of `N` is open (and closed). -/
 theorem admissible_of_embedding
     (hfin : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
@@ -68,14 +108,7 @@ theorem admissible_of_embedding
     {K₁ : CompactOpenSubgroup Γ₁} {K₂ : CompactOpenSubgroup Γ}
     (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hs : Function.Surjective (DN K₁).proj) :
     Admissible C.levels (Set.range ψ.base) K₂ := by
-  have hreg : IsRegular ((Scheme.ΓSpecIso (CommRingCat.of O)).inv ϖ) := by
-    refine IsRegular.of_ne_zero ?_
-    intro h0
-    have : ϖ = 0 := by
-      have := congrArg (Scheme.ΓSpecIso (CommRingCat.of O)).hom h0
-      simpa using this
-    exact hϖ.ne_zero this
-  have hpn := (levelRegular_of_finite C hfin K₂).piNormal _ hreg
+  have hpn := (levelRegular_of_finite C hfin K₂).piNormal _ (isRegular_ϖ hϖ)
   have := E.isOpenImmersion
   have hZ : IsClopen (Set.range E.j.base) := ⟨E.isClosed_range, E.j.isOpenEmbedding.isOpen_range⟩
   have key := LevelPiece.isClopen_closure_image hϖ (C.levels K₂).structMor hpn _ hZ
@@ -104,6 +137,16 @@ structure Inputs where
   surj : ∀ K₁, Function.Surjective (DN K₁).proj
   /-- `ψ` is `ϕ`-equivariant. -/
   equivariant : ∀ γ : Γ₁, (ρN γ).toHom ≫ ψ = ψ ≫ (C.action (ϕ γ)).toHom
+  /-- every level `K₁` maps into some level of `Γ`. -/
+  bound : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₀ : CompactOpenSubgroup Γ,
+    K₁.toSubgroup.map ϕ ≤ K₀.toSubgroup
+  /-- `ψ` lies over the generic point. -/
+  liesOver : ψ ≫ C.structureMorphism = sN ≫ genericInclusion O
+  /-- `N = Sh(G₁,X₁)/H_{1,p}` is the limit of its levels (T2). -/
+  isLimit : IsLimitOfAllLevels DN
+  /-- The transitions of the generic tower are finite (T2). -/
+  finite₁ : ∀ ⦃K K' : CompactOpenSubgroup Γ₁⦄ (h : K.toSubgroup ≤ K'.toSubgroup),
+    IsFinite (DN.transition h)
 
 variable {C ϕ DN ψ}
 
