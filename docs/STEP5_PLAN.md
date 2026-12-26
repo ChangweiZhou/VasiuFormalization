@@ -738,3 +738,9 @@ input, so it stays after (1) and (2).
   and hXη (L2: U_E is the image of Sh(G₁), from (T4) and the choice of U as the closure piece), and the two
   compatibilities hV (image of g in V) and hg (g ∘ proj = proj ∘ hX), which follow from (T4) being compatible
   with the levels. (T4) itself (infinite-level functoriality) is the next structure to state.
+- 18:45 UTC (b8ffd18, standard axioms): Va3/ShimuraGenericFromTowers.lean `ShimuraGenericData.ofTowers`: the generic
+  data from (T2) the G₁ tower, (T4) ψ : Sh(G₁)/H_{1,p} → M open immersion, ϕ-equivariant, image in U and containing
+  U's generic fibre, and g with (D₁ K₁).proj ≫ g ≫ proj = ψ ≫ proj. hX, j, hσ, hrange, hη, hcomm, hV all DERIVED.
+  Remaining inputs on this route: (T1)-(T4) themselves, 3.2.15 inputs (A)-(F), surjectivity of the G₁ level
+  projections. Bridge from GenericFibreLink.levelMap to hg: needs (T4) compatible with (T3) and the level isos;
+  state as one more field when assembling 6.2.3 direction 1 end-to-end (next).
