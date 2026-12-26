@@ -19,6 +19,9 @@ made public. Used for CM-4e(ii) of the plan for `CMMainTheorem`.
 -/
 
 
+set_option backward.isDefEq.respectTransparency true
+set_option backward.defeqAttrib.useBackward false
+
 open ValuativeRel IsLocalRing WeierstrassCurve TauCeti TauCeti.Isogeny TauCeti.VeluPointMap
 
 namespace VasiuICM.PaperLibVelu
@@ -1247,6 +1250,189 @@ theorem reductionHom_comm_velu_variableChange_isogeny
               exact congrArg (residue 𝒪[M]) (Subtype.ext hy'_val.symm)
             rw [hl, hy'_res, hRHS, WeierstrassCurve.Affine.Point.yCoord_some]
           subst hx12; subst hy12; rfl
+
+
+
+
+/-- Transport of a morphism along an equality of source curves. -/
+theorem exists_hom_cast_source {k : Type*} [Field k] [DecidableEq k] {E₁ E₂ X : WeierstrassCurve k}
+    [E₁.IsElliptic] [E₂.IsElliptic] [X.IsElliptic] (h : E₁ = E₂) (f : Hom E₂.toAffine X.toAffine) :
+    ∃ g : Hom E₁.toAffine X.toAffine, ∀ P, g.pointMap P =
+      f.pointMap (AddEquiv.cast (M := fun E : WeierstrassCurve k ↦ E.toAffine.Point) h P) := by
+  subst h; exact ⟨f, fun P ↦ rfl⟩
+
+set_option maxHeartbeats 1600000 in
+/-- **Reduction of a prime-to-`p` isogeny between two curves with good reduction**, with point
+compatibility. Let `ψ : W → W'` be an isogeny of degree `N` over a local field `K`, both curves
+minimal with good reduction, `N` prime to the residue characteristic. Over an unramified tower
+`K ⊆ L ⊆ L'` there is a morphism `ψ_res` of the reductions such that for every point `Q` whose
+reduction does not lie in the reduced kernel `Φ_res`, the reduction of `ψ Q` is `ψ_res` of the
+reduction of `Q`. The reduced kernel is the reduction of `ker ψ` (`ψ_res` is the reduced Vélu
+isogeny followed by the reduced variable change). -/
+theorem exists_reduced_isogeny.{u}
+    {K : Type u} [Field K] [ValuativeRel K] [TopologicalSpace K]
+    [IsNonarchimedeanLocalField K] (W W' : WeierstrassCurve K) [W.IsElliptic] [W'.IsElliptic]
+    [IsMinimal 𝒪[K] W] [(integralModel 𝒪[K] W).IsElliptic]
+    [IsMinimal 𝒪[K] W'] [(integralModel 𝒪[K] W').IsElliptic]
+    {N : ℕ} (hNk : (N : 𝓀[K]) ≠ 0)
+    (ψ : Isogeny W.toAffine W'.toAffine) (hdeg : ψ.degree = N) :
+    ∃ (L : Type u) (_ : Field L) (_ : ValuativeRel L) (_ : TopologicalSpace L)
+      (_ : IsNonarchimedeanLocalField L) (_ : Algebra K L) (_ : ValuativeExtension K L)
+      (_ : IsUnramified K L) (_ : DecidableEq L) (_ : DecidableEq 𝓀[L])
+      (L' : Type u) (_ : Field L') (_ : ValuativeRel L') (_ : TopologicalSpace L')
+      (_ : IsNonarchimedeanLocalField L') (_ : Algebra L L') (_ : ValuativeExtension L L')
+      (_ : IsUnramified L L') (_ : DecidableEq L') (_ : DecidableEq 𝓀[L'])
+      (_ : ((W⁄L)⁄L').IsElliptic) (_ : IsMinimal 𝒪[L'] ((W⁄L)⁄L'))
+      (_ : (integralModel 𝒪[L'] ((W⁄L)⁄L')).IsElliptic)
+      (_ : ((W'⁄L)⁄L').IsElliptic) (_ : IsMinimal 𝒪[L'] ((W'⁄L)⁄L'))
+      (_ : (integralModel 𝒪[L'] ((W'⁄L)⁄L')).IsElliptic)
+      (_ : (((W⁄L)⁄L').reduction 𝒪[L']).IsElliptic)
+      (_ : (((W'⁄L)⁄L').reduction 𝒪[L']).IsElliptic)
+      (ψ' : Hom ((W⁄L)⁄L').toAffine ((W'⁄L)⁄L').toAffine)
+      (ψ_res : Hom (((W⁄L)⁄L').reduction 𝒪[L']).toAffine
+        (((W'⁄L)⁄L').reduction 𝒪[L']).toAffine),
+      ψ' = (Hom.ofIsogeny ψ).map ((algebraMap L L').comp (algebraMap K L)) ∧
+      ∀ (Q : ((W⁄L)⁄L').toAffine.Point) (n : ℕ), (n : 𝓀[L']) ≠ 0 → n • Q = 0 →
+        WeierstrassCurve.Affine.Point.reductionHom (valuation L') (ψ'.pointMap Q) =
+          ψ_res.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q) := by
+  classical
+  obtain ⟨L, _, _, _, _, _, _, _, _, _, hWL_ell, hWL_min, hWL_intEll, hW'L_ell, hW'L_min,
+    hW'L_intEll, ψL, D, hD, hψL_eq, hfac, hΦ_tor⟩ :=
+    exists_velu_over_unramified_isogeny W W' hNk ψ hdeg
+  have hNL : (N : 𝓀[L]) ≠ 0 := by
+    rwa [← map_natCast (algebraMap 𝓀[K] 𝓀[L]),
+      map_ne_zero_iff _ (algebraMap 𝓀[K] 𝓀[L]).injective]
+  have hWres_ell : ((W⁄L).reduction 𝒪[L]).IsElliptic := by
+    change ((integralModel 𝒪[L] (W⁄L)).map (residue 𝒪[L])).IsElliptic; infer_instance
+  obtain ⟨L', _, _, _, _, _, _, _, _, _, hWL'_ell, hWL'_min, hWL'_intEll, hW'L'_ell, hW'L'_min,
+      hW'L'_intEll, Φ_res, hΦ_res_fin, D_int, eΦ', hΦ_res_tor, hD_int_base, hD_res, heΦ'⟩ :=
+    exists_reduced_velu_model_isogeny (W⁄L) (W'⁄L) hNL ψL.ker hΦ_tor D hD
+  let V : WeierstrassCurve L := WeierstrassCurve.Affine.veluCurve (W⁄L).toAffine ψL.ker
+  have hV_ell : V.IsElliptic :=
+    WeierstrassCurve.Affine.isElliptic_veluCurve (W⁄L).toAffine ψL.ker
+  have hV'_ell : (V⁄L').IsElliptic := by rw [WeierstrassCurve.baseChange]; infer_instance
+  let Wres : WeierstrassCurve 𝓀[L] := (W⁄L).reduction 𝒪[L]
+  let V_res : WeierstrassCurve 𝓀[L] := WeierstrassCurve.Affine.veluCurve Wres.toAffine Φ_res
+  have hVres_ell : V_res.IsElliptic :=
+    WeierstrassCurve.Affine.isElliptic_veluCurve Wres.toAffine Φ_res
+  have hVres'_ell : (V_res⁄𝓀[L']).IsElliptic := by
+    rw [WeierstrassCurve.baseChange]; infer_instance
+  have hWL'_red : ((W⁄L)⁄L').reduction 𝒪[L'] = Wres⁄𝓀[L'] :=
+    (W⁄L).reduction_baseChange 𝒪[L] 𝒪[L'] algebraMap_comp_algebraMap_integerRing
+  have hWresL'_ell : (Wres⁄𝓀[L']).IsElliptic := by
+    rw [WeierstrassCurve.baseChange]; infer_instance
+  have hWred_ell : (((W⁄L)⁄L').reduction 𝒪[L']).IsElliptic := by
+    change ((integralModel 𝒪[L'] ((W⁄L)⁄L')).map (residue 𝒪[L'])).IsElliptic; infer_instance
+  have hW'red_ell : (((W'⁄L)⁄L').reduction 𝒪[L']).IsElliptic := by
+    change ((integralModel 𝒪[L'] ((W'⁄L)⁄L')).map (residue 𝒪[L'])).IsElliptic; infer_instance
+  let Φ' : AddSubgroup (((W⁄L)⁄L').toAffine⁄L').toAffine.Point :=
+    ψL.ker.map (mapAlongSelfHom (W⁄L).toAffine (algebraMap L L'))
+  have _ : Finite Φ' := Set.Finite.to_subtype
+    ((Set.finite_coe_iff.mp (inferInstance : Finite ψL.ker)).image _)
+  let Φ_res' : AddSubgroup ((Wres⁄𝓀[L']).toAffine⁄𝓀[L']).toAffine.Point :=
+    Φ_res.map (mapAlongSelfHom Wres.toAffine (algebraMap 𝓀[L] 𝓀[L']))
+  have _ : Finite Φ_res' := Set.Finite.to_subtype
+    ((Set.finite_coe_iff.mp hΦ_res_fin).image _)
+  let ψ_V : Isogeny ((W⁄L)⁄L').toAffine (V⁄L').toAffine :=
+    (WeierstrassCurve.Affine.veluIsogeny (W⁄L).toAffine ψL.ker).map (algebraMap L L')
+  let ψ_Vres : Isogeny (Wres⁄𝓀[L']).toAffine (V_res⁄𝓀[L']).toAffine :=
+    (WeierstrassCurve.Affine.veluIsogeny Wres.toAffine Φ_res).map (algebraMap 𝓀[L] 𝓀[L'])
+  have hψV_XY :
+      ψ_V.fieldPullback (V⁄L').toAffine.genericX = ((W⁄L)⁄L').toAffine.veluX Φ' ∧
+      ψ_V.fieldPullback (V⁄L').toAffine.genericY = ((W⁄L)⁄L').toAffine.veluY Φ' :=
+    fieldPullback_map_veluX_veluY (algebraMap L L') (W⁄L).toAffine V.toAffine ψL.ker _
+      (WeierstrassCurve.Affine.fieldPullback_veluIsogeny_genericX _ _)
+      (WeierstrassCurve.Affine.fieldPullback_veluIsogeny_genericY _ _)
+  have hψVres_XY :
+      ψ_Vres.fieldPullback (V_res⁄𝓀[L']).toAffine.genericX =
+        (Wres⁄𝓀[L']).toAffine.veluX Φ_res' ∧
+      ψ_Vres.fieldPullback (V_res⁄𝓀[L']).toAffine.genericY =
+        (Wres⁄𝓀[L']).toAffine.veluY Φ_res' :=
+    fieldPullback_map_veluX_veluY (algebraMap 𝓀[L] 𝓀[L'])
+      Wres.toAffine V_res.toAffine Φ_res _
+      (WeierstrassCurve.Affine.fieldPullback_veluIsogeny_genericX _ _)
+      (WeierstrassCurve.Affine.fieldPullback_veluIsogeny_genericY _ _)
+  have hD' : D_int.baseChange L' • (V⁄L').toAffine = ((W'⁄L)⁄L').toAffine := by
+    have h1 : D_int.baseChange L' • (V⁄L') = (W'⁄L)⁄L' := by
+      rw [hD_int_base, VariableChange.baseChange, WeierstrassCurve.baseChange,
+        WeierstrassCurve.baseChange, map_variableChange]
+      exact congrArg (WeierstrassCurve.map · (algebraMap L L')) hD
+    exact congrArg WeierstrassCurve.toAffine h1
+  -- the base-changed isogeny is the base-changed Vélu factorisation
+  have heq : (Hom.ofIsogeny ψL).map (algebraMap L L') =
+      (Hom.ofIsogeny (Isogeny.variableChangeIsogeny (D_int.baseChange L') hD')).comp
+        (Hom.ofIsogeny ψ_V) := by
+    have hD_map : D.map (algebraMap L L') • V.toAffine.map (algebraMap L L') =
+        (W'⁄L).toAffine.map (algebraMap L L') := by
+      rw [← VariableChange.baseChange, ← hD_int_base]; exact hD'
+    rw [← hfac, ← Hom.ofIsogeny_comp_ofIsogeny, Hom.comp_map,
+      Hom.ofIsogeny_map, Hom.ofIsogeny_map,
+      map_variableChangeIsogeny (algebraMap L L') D hD hD_map]
+    have hvc : Isogeny.variableChangeIsogeny (D.map (algebraMap L L')) hD_map =
+        Isogeny.variableChangeIsogeny (D_int.baseChange L') hD' :=
+      (Isogeny.variableChangeIsogeny_inj _ _ _ _).2 hD_int_base.symm
+    exact congrArg (fun f ↦ (Hom.ofIsogeny f).comp (Hom.ofIsogeny ψ_V)) hvc
+  have hψL_map : (Hom.ofIsogeny ψ).map ((algebraMap L L').comp (algebraMap K L)) =
+      (Hom.ofIsogeny ψL).map (algebraMap L L') := by
+    rw [← Hom.map_map, Hom.ofIsogeny_map, hψL_eq]
+    rfl
+  let φ_res0 : Hom (Wres⁄𝓀[L']).toAffine (((W'⁄L)⁄L').reduction 𝒪[L']).toAffine :=
+    (Hom.ofIsogeny (Isogeny.variableChangeIsogeny (D_int.map (residue 𝒪[L'])) hD_res)).comp
+      (Hom.ofIsogeny ψ_Vres)
+  obtain ⟨ψ_res, hψ_res⟩ := exists_hom_cast_source hWL'_red φ_res0
+  have hNL' : (N : 𝓀[L']) ≠ 0 := by
+    rwa [← map_natCast (algebraMap 𝓀[L] 𝓀[L']),
+      map_ne_zero_iff _ (algebraMap 𝓀[L] 𝓀[L']).injective]
+  let ψ'' : Hom ((W⁄L)⁄L').toAffine ((W'⁄L)⁄L').toAffine := (Hom.ofIsogeny ψL).map (algebraMap L L')
+  have heq' : ψ'' = (Hom.ofIsogeny (Isogeny.variableChangeIsogeny (D_int.baseChange L') hD')).comp
+      (Hom.ofIsogeny ψ_V) := heq
+  refine ⟨L, inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
+    inferInstance, inferInstance, inferInstance, inferInstance, L', inferInstance, inferInstance,
+    inferInstance, inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
+    inferInstance, hWL'_ell, hWL'_min, hWL'_intEll, hW'L'_ell, hW'L'_min, hW'L'_intEll,
+    hWred_ell, hW'red_ell, ψ'', ψ_res, hψL_map.symm, ?_⟩
+  intro Q n hn hnQ
+  refine Eq.trans ?_ (hψ_res _).symm
+  rw [heq']
+  by_cases hQ : WeierstrassCurve.Affine.Point.equivBaseChangeSelf (Wres⁄𝓀[L']).toAffine
+      (AddEquiv.cast (M := fun E : WeierstrassCurve 𝓀[L'] ↦ E.toAffine.Point) hWL'_red
+        (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q)) ∈ Φ_res'
+  · -- `Q` reduces into the reduced kernel, so it lies in the kernel: both sides vanish
+    obtain ⟨R0, hR0⟩ := eΦ'.surjective ⟨_, hQ⟩
+    have hR0red := heΦ' R0
+    rw [hR0] at hR0red
+    simp only at hR0red
+    let e := WeierstrassCurve.Affine.Point.equivBaseChangeSelf ((W⁄L)⁄L').toAffine
+    let P0 : (((W⁄L)⁄L').toAffine⁄L').toAffine.Point := R0.val
+    have hP0mem : P0 ∈ Φ' := R0.property
+    have hP0tor : N • P0 = 0 := by
+      obtain ⟨R1, hR1, hR1e⟩ := hP0mem
+      rw [← hR1e]
+      have h := map_nsmul (mapAlongSelfHom (W⁄L).toAffine (algebraMap L L')) N R1
+      rw [hΦ_tor ⟨R1, hR1⟩, map_zero] at h
+      exact h.symm
+    have hNR0 : N • e.symm P0 = 0 := by rw [← map_nsmul, hP0tor, map_zero]
+    have hQR : e.symm P0 = Q := by
+      have hnN : ((n * N : ℕ) : 𝓀[L']) ≠ 0 := by
+        rw [Nat.cast_mul]; exact mul_ne_zero hn hNL'
+      refine reductionHom_inj_on_torsion ((W⁄L)⁄L') hnN (P₁ := e.symm P0) (P₂ := Q) ?_ ?_
+        ((AddEquiv.cast (M := fun E : WeierstrassCurve 𝓀[L'] ↦ E.toAffine.Point)
+          hWL'_red).injective (by exact hR0red))
+      · rw [mul_comm, mul_nsmul, hNR0, nsmul_zero]
+      · rw [mul_nsmul, hnQ, nsmul_zero]
+    have hψVQ : (Hom.ofIsogeny ψ_V).pointMap Q = 0 := by
+      rw [pointMap_velu_eq_zero_iff Φ' ψ_V hψV_XY.1 Q, ← hQR, AddEquiv.apply_symm_apply]
+      exact hP0mem
+    have hψVresQ : (Hom.ofIsogeny ψ_Vres).pointMap
+        (AddEquiv.cast (M := fun E : WeierstrassCurve 𝓀[L'] ↦ E.toAffine.Point) hWL'_red
+          (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q)) = 0 :=
+      (pointMap_velu_eq_zero_iff Φ_res' ψ_Vres hψVres_XY.1 _).2 hQ
+    simp only [φ_res0, Hom.comp_pointMap, hψVQ, hψVresQ, Hom.pointMap_zero, map_zero]
+    rfl
+  · exact reductionHom_comm_velu_variableChange_isogeny (M := L') (W := (W⁄L)⁄L') (V := V⁄L')
+      (W' := (W'⁄L)⁄L') (Wres := Wres⁄𝓀[L']) (Vres := V_res⁄𝓀[L'])
+      (W'res := ((W'⁄L)⁄L').reduction 𝒪[L']) hWL'_red rfl Φ' Φ_res' eΦ' heΦ' ψ_V hψV_XY.1
+      hψV_XY.2 ψ_Vres hψVres_XY.1 hψVres_XY.2 D_int hD' hD_res Q hQ
 
 
 end VasiuICM.PaperLibVelu

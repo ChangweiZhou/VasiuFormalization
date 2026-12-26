@@ -179,3 +179,19 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
   (vi) σ_𝔓 acts on prime-to-p torsion as [π]: reduction injective on prime-to-p torsion
   (PaperLib reductionHom_mapAlong_eq / TauCeti), σ_𝔓 reduces to the p-power map (TauCeti
   Isogeny/Frobenius/Reduction), compatibility of (ii).
+- (Dec 26 18:45 UTC) CORRECTION to (iv)-(vi): Frob_𝔓 as an endomorphism [π] only covers σ fixing B
+  (σ|_B = 1). CMMainTheorem quantifies over all σ ∈ Aut(ℂ/E); agreement of ρ∘Art with x ↦ x⁻¹ on an
+  open subgroup leaves a character of the finite group Gal(B/E)^ab with values in A_{E,f}^×/E^×,
+  which can be a nontrivial torsion class, so it does not close the argument.
+  NEW (iv)-(vi), Shimura 5.4 / Silverman ATAEC II.5 form, done once: σ = a Frobenius at a prime 𝔓 of B
+  over a degree-one prime 𝔭 of E (p split, unramified, good reduction for E and σE, p prime to the
+  degrees used). F : Ẽ → Ẽ^(p) the p-power Frobenius; Ẽ^(p) = reduction of σE.
+   (a) Hom(E, σE) → Hom(Ẽ, Ẽ^(p)) is injective; Ẽ ordinary, O = O_E.
+   (b) pick 0 ≠ μ ∈ Hom(σE, E) of degree prime to p; μ̃∘F ∈ End(Ẽ) = O_E (surjective_of_isOrdinary),
+       so μ̃∘F = [α]~; comparing kernels on prime-to-p torsion (reduction injective there), [α]
+       kills ker μ∘…, so [α] = μ∘λ for some λ ∈ Hom(E, σE) with λ̃ = F.
+   (c) deg λ = p and λ kills the differential mod 𝔓, so λ corresponds to E_𝔞 → E_{𝔭⁻¹𝔞}; this gives
+       σE_𝔞 ≅ E_{𝔭⁻¹𝔞} (the j part with its sign) and σ = λ on prime-to-p torsion in one step.
+  The [π] case is the special case σE = E. Consequence for (ii): reduction with point compatibility is
+  needed for prime-to-p isogenies between two curves (μ, and [α] for α prime to p), not only for
+  endomorphisms; λ itself (degree p) is obtained from the factorisation, never reduced directly.
