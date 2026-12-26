@@ -39,3 +39,20 @@ Branch `step0/lean-4.37-tauceti`, merged into `main` once the whole project buil
 the standard axioms: the generic fibre is the canonical model given `CMMainTheorem` (Shimura 5.4
 with level). The plan for `CMMainTheorem` and its progress are in the project notes
 (`CM_MAIN_THEOREM_PLAN.md`): groups 1, 2, 4a–4d and 5a are proved.
+
+## Axiom check on these pins (Dec 26 2026)
+`#print axioms` gives only `propext, Classical.choice, Quot.sound` for: `modularLevelwiseExtension_smooth`,
+`modularFull_extensionProperty_smooth`, `modular_targetMSpine_sourceFaithful_smooth`,
+`modularLevelwiseExtension_healthyRegular`, `modular_targetMSpine_independentGeneric`,
+`exists_modularCMPoint`, `existsUnique_levelThree`, `exists_classifyingHom`,
+`stage_isCanonicalModel_of_cmMainTheorem`, `exists_stageHecke`, and the CM lemmas listed above.
+
+## Known import incompatibilities (no single file may import both sides)
+- Stacks and TauCeti both define `AlgEquiv.continuous_restrictScalarsHom`
+  (StacksCore.FieldTheory.Galois.Infinite vs TauCeti.FieldTheory.KrullTopology).
+- The repository's FLT port `External/FLT/DivisionPolynomialTorsion` and TauCeti's
+  `AlgebraicGeometry/EllipticCurve/DivisionPolynomial` both define `WeierstrassCurve.invar` (and
+  likely more of the division-polynomial API). Renaming the repository copy, as was done for
+  `weierstrassCurve` and `cusp`, is the fix when a file needs both.
+- Importing very many modules at once can exceed the kernel's memory-map limit; raise
+  `vm.max_map_count` (for example to 1048576) on the build machine.
