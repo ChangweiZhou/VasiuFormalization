@@ -70,3 +70,231 @@ Paper source: repo file arXiv-math0307098v1.gz (Va2.tex, 2003 v1); extracted to 
   item 4 (finite quotient = target normalization), items 5-6 (instantiate
   SourceFaithfulFiniteLevelTransferData, connect to endpoint), and the legacyComponentSmooth field
   (goes once the endpoint is moved to the finite quotient).
+
+## Item 3 plan (2026-12-26 02:40 UTC; main 6e65be2 has everything above)
+Va3 3.2.15 (paper l.2012-2016): with G^der = G1^der, M is open closed in M1 and M/H0 is open closed
+in M1/H0 for every compact open H0. So: prove open-closedness at the ALL-LEVEL objects
+(Remark3215.isOpenImmersion_of_generic_clopen applies there: both all-level objects have EP; the
+source must be in the test class, which for Vasiu's healthy-regular class is 3.2.2 4)A (pro-étale
+cover of smooth is healthy regular) -- take as explicit hypothesis, smoothTestClass can't satisfy it),
+then descend to the H0-quotients with a purely categorical lemma:
+  Lemma (QuotientClopen): π : M → Q, π1 : M1 → Q1 categorical H-quotients (IsFiniteLevelQuotient),
+  φ : M → M1 H-equivariant open+closed immersion, φ̄ : Q → Q1 with π ≫ φ̄ = φ ≫ π1. Then φ̄ is an
+  open+closed immersion.
+  Proof: χ : M1 → pt ⊔ pt (U = range φ vs complement), H-invariant (U H-stable) ⇒ factors through
+  Q1 ⇒ clopen Q1 = Q1_U ⊔ Q1_c with π1⁻¹ Q1_U = U. φ̄ lands in Q1_U (π epi). π1|U : U → Q1_U is a
+  categorical H-quotient of U ≅ M (extend invariant g : U → T by π1 on U^c into T ⊔ Q1_c, factor,
+  restrict; uniqueness by the same extension). Uniqueness of quotients ⇒ Q ≅ Q1_U compatibly ⇒ φ̄ =
+  iso ≫ clopen inclusion.
+New file planned: RequestProject/Conditional/Va3QuotientClopen.lean (general lemma), then
+Va3Remark3215AllLevel.lean (all-level open-closed + descent), replacing the use of hcompact in
+Va3Remark3215CompactLevelDerived.
+
+## Item 3 progress (2026-12-26 ~03:00 UTC)
+- DONE 2d...: RequestProject/Conditional/Va3QuotientClopen.lean (standard axioms):
+  quotientMap_isOpenImmersion / quotientMap_isClosedImmersion, for categorical quotients by H and H1,
+  ϕ : Γ → Γ1 with H onto H1, φ equivariant open+closed immersion, π ≫ φ̄ = φ ≫ π1.
+- NEXT wiring: in Va3AllLevelAmbientMorphism, `descendedToAllLevel` (descended component → X, the
+  all-level ambient cover with EP) is equivariant (descendedToAllLevel_equivariant, ϕ = phi).
+  (a) Prove descendedToAllLevel is open+closed immersion via
+      ICMGeometry.Remark3215.isOpenImmersion_of_generic_clopen at ALL level: source EP =
+      I.descendedComponent_extensionProperty A K Q, target EP = X.extensionProperty, source healthy:
+      the descended component is a healthy quotient (see extendGenericMorphismOfHealthyQuotient's
+      hypothesis `A.targetHealthyBaseChange.restrict _ (E.sourceComponent_healthy ...)` — check what
+      Remark3215 needs: hcH : T.IsHealthyRegular fc for the source fc), u generic clopen.
+  (b) With L = image of compactOpen under phi (hypothesis replacing `hlevel`), apply
+      quotientMap_* to get compactQuotientToAmbientViaAllLevel open+closed => a version of
+      Va3Remark3215CompactLevelOpenClosed without hcompact (single component, then coproduct).
+- DONE 3038f38: Conditional/Va3Remark3215FiniteLevel.lean (abstract 3.2.15 finite level from all-level).
+- DONE (next commit): Conditional/Va3Remark3215AllLevelWiring.lean:
+  compactQuotientToAmbientViaAllLevel_isOpenImmersion_isClosedImmersion (single component;
+  hypotheses: u generic open+closed, N, genericDense, haH/hcH all-level in test class, hL: L = phi(H0)).
+- NEXT: coproduct over orbit components (componentInducedCompactQuotientToAmbient) — needs the
+  translated maps (translatedCompactQuotientToAmbientViaAllLevel) open+closed and pairwise disjoint images;
+  then a Va3Remark3215CompactLevelOpenClosed constructor without hcompact. Then items 4-6.
+- DONE 1c3b9fb: translatedCompactQuotientToAmbientViaAllLevel_isOpenImmersion_isClosedImmersion
+  (translate by g; hL: L = g·phi(H0)·g⁻¹). Standard axioms.
+- NEXT: (i) Sigma over OrbitComponent of the translated all-level maps is open+closed when the images
+  are pairwise disjoint (and OrbitComponent finite, for closedness) — check OrbitComponent finiteness;
+  (ii) identify legacy translatedCompactQuotientToAmbient (P,J finite-level actions) with the all-level
+  version (descendedToAllLevel_proj_eq_descendedToAmbient does the untranslated case), or move the
+  legacy endpoint to the all-level maps; then a hcompact-free constructor of
+  Va3Remark3215CompactLevelOpenClosed; then items 4-6.
+
+## Route decision (2026-12-26 ~03:20 UTC)
+Gluing the translated compact quotients into the legacy coproduct map needs one group acting on
+∐ components; the legacy chain uses finite-level actions (P, J) flagged wrong-level. Decision: new work
+goes on the paper-faithful side (Lemma623Statement, FullPrimeToPSourceConclusion,
+SourceFaithfulFiniteLevelTransferData, all-level 3.2.15 results above). The legacy chain stays as it is
+and keeps compiling (nothing deleted); its endpoint TargetMSpine stays conditional legacy.
+Next concrete target: prove the easy direction of Lemma623Statement components clause? No — next is
+the "G2 → G1" direction of 6.2.3 at all level: Zariski closure of Sh_{H1}(G1,X1) in M2 is an ICM
+(uses 3.2.14 closed embedding + 3.2.15). Check what the repo has for Zariski closure / normalization
+(SchemeNormalization, FlatSchematicClosureTarget).
+Plan for 6.2.3 direction "Sh_p(G2) exists ⇒ Sh_p(G1) exists" (paper l.4710), on the faithful side:
+ 1. Generic: B.finiteMapFunctoriality gives Sh_{H1×K}(G1) → Sh_{H2×K'}(G2) base change maps; 3.2.14/3.2.15
+    (paper) say it's an open-closed embedding when G1^der = G2^der and E1 = E2. In the repo this is a
+    hypothesis on the boundary (state it as `GenericOpenClosedEmbedding` data in the new file).
+ 2. Integral: the clopen piece of M2 extending the generic clopen = NormalFlatGenericClopenExtensionTheorem
+    (N.opens) applied to M2 (healthy: needs all-level M2 in test class, 3.2.2 4)A hypothesis).
+ 3. EP of the clopen piece from EP of M2 + generic density (lemma to prove: clopen piece of EP model has EP).
+ 4. Build FullPrimeToPSourceConclusion for the piece: model := U, levels := images in M2/K (use
+    Va3QuotientClopen idea: U H-stable clopen ⇒ U/K clopen in M2/K; need quotient existence for U —
+    restrict the categorical quotient: π2|U : U → V(U) is a quotient, proved inside QuotientClopen
+    (φbarV iso); factor that out as a lemma `IsFiniteLevelQuotient.restrictClopen`).
+ Start with 3 and the restrict-quotient lemma (both self-contained).
+- DONE 8363cf7: Conditional/Va3ClopenExtensionProperty.lean HasExtensionProperty.of_isClosed_opens (plan item 3 of 6.2.3 direction 1). Next: IsFiniteLevelQuotient.restrictClopen (factor out of Va3QuotientClopen: π₁|U : U → V is a quotient).
+- WIP af9dfca: Conditional/Va3ClopenQuotient.lean: restrictAction (H acts on H-stable clopen U), indicator, e, V, Vc, p : U → V, pc. NEXT in same file: isQuotient_p (universal property via G : M → T ⨿ Q glued from g and π on compl; h := hπ.desc G; points of V go to inl; uniqueness via gluing on Q = V ⊔ Vc).
+- DONE 4f5e938: ClopenQuotient.isQuotient_p (standard axioms). NEXT for 6.2.3 dir 1: (a) U := N.opens clopen of all-level M2 extending the generic clopen Sh_{H1}(G1) (needs generic open-closed data + haH); (b) EP via of_isClosed_opens; (c) assemble a FullPrimeToPSourceConclusion for U: levels K ↦ (V, p) from isQuotient_p for each K (restricted action: subgroup K of Γ ∩ stabilizer), smoothTower (V open in smooth M2/K ⇒ smooth), isLimitOfLevels, levelPresentation (restrict pro-étale presentations: hard). Also note: Γ for U is G1(A_f^p) not G2(A_f^p).
+- DONE 53c9e46: preimage_V, isPullback_p, restrictPresentation (pro-étale presentations restrict to the clopen piece).
+
+## Blueprint: clopen piece of a full model (6.2.3 dir 1), file Conditional/Va3FullModelClopenPiece.lean
+Input: C : FullPrimeToPSourceConclusion Γ T; U : C.model.Opens closed; hU : ∀ γ (all Γ), ρ γ preserves U;
+  hsurj : Surjective (U.ι ≫ C.structureMorphism) (hypothesis: Vasiu gets faithful flatness);
+  genericDense (test class).
+Output fields:
+ - model U, structureMorphism U.ι ≫ C.structureMorphism, generic := genericFibre of it, genericIso := refl.
+ - core: flat (open immersion ∘ flat), surjective (hsurj), qc (closed immersion is qc; comp),
+   genericIso_over (simp), EP = HasExtensionProperty.of_isClosed_opens.
+ - action := ClopenQuotient.restrictAction ρ ⊤ U (group ↥⊤ ≃ Γ — better: build HeckeAction Γ directly:
+   restrictAut for γ ∈ ⊤; compose with MonoidHom Γ → ⊤ (Subgroup.topEquiv.symm)).
+ - genericAction/equivariance: genericFibreMap of restricted actions (generic = genericFibre, so equivariance is rfl-ish).
+ - levels K := ⟨V_K, p_K, isQuotient_p⟩ for the restricted action of K (needs action of K on U =
+   restriction of the Γ-action; the quotient (C.levels K) of C.model by K gives V_K ⊆ (C.levels K).Q).
+   Caveat: isQuotient_p is for action `restrictAction ρ H U hU` of the group ↥H with level ⊤, while
+   FiniteLevelSystem needs level K of the Γ-action on U: restate isQuotient_p for (action on U by Γ, level K).
+ - baseLevel := C.baseLevel; smoothTower: V_K open in smooth (C.levels K).Q ⇒ smooth/lft; qc: V_K closed
+   in qc ⇒ qc; transitions: restriction of C.levels transitions to V-pieces (V_K1 → V_K2), finite étale
+   as base change? (V_K1 = transition⁻¹(V_K2)? yes by indicator argument) ⇒ pullback ⇒ finite étale.
+ - levelPresentation := restrictPresentation.
+ - isLimitOfLevels: from C.isLimitOfLevels: maps g_K : Z → V_K compose to (C.levels K).Q, get v : Z → C.model,
+   show v lands in U (v ≫ π_K lands in V_K, and π_K⁻¹ V_K = U) ⇒ lift.
+Recommended first step: restate isQuotient_p with the Γ-action restricted to U and level K (generalize
+ClopenQuotient to "action of Γ on U, U stable under H only ⇒ no Γ action"; so require stability under all Γ).
+- DONE 93e22e5: restrictActionAll, isQuotient_pAll (Γ acts on Γ-stable U; quotient by K is p : U → V_K). Next: Va3FullModelClopenPiece.lean per blueprint.
+- WIP 5e809f9: Conditional/Va3FullModelClopenPiece.lean: pieceLevel(s), pieceTransition_ι, transition_e, piece_isSmoothLevelTower DONE. Remaining: isLimitOfLevels, levelPresentation, core, generic/action fields, assemble clopenPiece.
+- DONE 2734d3e: FullPrimeToPSourceConclusion.clopenPiece (standard axioms). Inputs: U closed open, stable under all Γ, surjective onto base, genericDense. NEXT: 6.2.3 dir 1 statement-level theorem: from ExistsICM B Q2 + generic open-closed embedding Sh(G1)→Sh(G2) data + N (clopen extension) + same group (G1^der = G2^der: compare A_f^p groups) ⇒ ExistsICM B Q1. Needs: U := N-extension of the generic clopen; IsIntegralCanonicalModelOf transfer (levelwise generic iso).
+
+## Next file plan: RequestProject/Va3/Lemma623FirstDirection.lean (2026-12-26 ~03:00 UTC, main 2734d3e)
+Goal: ExistsICM B Q₂ → (hypothesis bundle) → ExistsICM B Q₁, for Q₁ ↪ Q₂ injective with
+G₁^der = G₂^der (paper l.4710: after reducing to f injective).
+Hypothesis bundle `Va3Remark3214Input` (Shimura-theoretic, from 3.2.14/3.2.15, not provable from B):
+  - ϕ : Q₁.AwayPoints →* Q₂.AwayPoints (points map of f), continuous, a closed embedding;
+  - for the clopen piece: Γ₂-stability is replaced by: U is a union of Γ₂-translates? Simplest faithful
+    version: take Γ := Q₁.AwayPoints acting on M₂ through ϕ, require levels of Q₁ to be the pieces at
+    ϕ⁻¹(K₂)... needs a FullPrimeToPSourceConclusion over Γ₁ built from one over Γ₂ by "restriction of
+    the acting group along an open embedding" -- NOT available when ϕ(Γ₁) is not open.
+  => Decide: state direction 1 with an explicit input "the full model of Q₂ restricted to Γ₁" (a
+     FullPrimeToPSourceConclusion Γ₁ T built from C₂ along ϕ) as a hypothesis; then apply clopenPiece
+     to it with U := N-extension of the generic clopen, and transfer IsIntegralCanonicalModelOf via the
+     levelwise generic isos (3.2.14 data: Sh_{H₁×K₁}(G₁) ≅ open-closed piece of Sh_{H₂×K₂}(G₂)).
+
+## Open items for 6.2.3 (2026-12-26 03:10 UTC) — 6.2.3 is NOT proved while these are assumed
+- OPEN-1 (stated, 49385dd): Va3 Remark 3.2.14 / [De1, 1.15] = `Va3.Remark3214Statement B`
+  (paper l.2003-2010; closed embedding Sh_{H^p×H}(G,X) → Sh_{H^p×H1}(G1,X1)×E at suitable target level).
+  NOT provable from the repo: the boundary's finiteMapFunctoriality only gives an integral morphism;
+  missing = Deligne [De1, 1.15] (adelic double cosets + finiteness of arithmetic groups); the repo's
+  AlgebraicComplexUniformization gives complex points only. No dependency (Mathlib, Stacks, TauCeti) has it.
+- OPEN-2: Va3 Remark 3.2.15 generic openness (paper l.2012-2016: if also G^der = G1^der, M is open closed
+  in M1 and M/H0 in M1/H0; "3.2.14 is sufficient" + E(G,X) = E(G1,X1) [De1, 3.8]). The level
+  correspondence the coordinator mentioned is the finite-level content of 3.2.14 itself
+  ({k ∈ K2 : k·Sh(G1) ∩ Sh(G1) ≠ ∅} = image of f^{-1}K2), not a separate statement in the paper.
+- OPEN-3 (pure AG, provable): "induced quotient": U clopen in M2, Γ1 →ϕ Γ2 preserving U, K2 level with
+  Stab_{K2}(U) = ϕ(ϕ^{-1}K2) and other translates disjoint ⇒ U/ϕ^{-1}K2 ≅ image piece of M2/K2.
+- OPEN-4: FiniteLevelSystem asks for quotients at EVERY compact open K1 ⊆ G1(A_f^p); levels not of the
+  form ϕ^{-1}K2 need quotients by finite groups (Mumford [Mu1, p.112], external boundary in the repo).
+- DONE b504d91/a896334 (OPEN-3, standard axioms): Conditional/Va3InducedQuotient.lean.
+  Ambient.isQuotient_induced: K-translates of U cover M, translate meets U only for k ∈ L, L ≤ K,
+  π : M → M/K ⇒ U.ι ≫ π is the L-quotient of U. isQuotient_iU_p: same inside a K-stable closed open W
+  (W covered by translates of U): iU ≫ p : U → V ⊆ M/K is the L-quotient. NEXT: restrictActionVia
+  (Γ₁ acting on U through ϕ) and transfer of the quotient from level L = ϕ(K₁) to level K₁.
+- DONE (Va3InducedQuotientVia.lean): restrictActionVia, isQuotient_via (level ϕ(K₁) ↔ K₁),
+  exists_openClosed_embedding: any quotient of U by K₁ (Γ₁ acting via ϕ) embeds into M/K₂ as an open and
+  closed immersion over π, given W K₂-stable clopen ⊇ U covered by translates and the stabilizer hypothesis
+  {k ∈ K₂ : kU ∩ U ≠ ∅} ⊆ ϕ(K₁) ≤ K₂ (this stabilizer hypothesis = finite-level content of 3.2.14, OPEN-1).
+- DONE (Va3/LevelPullback.lean, standard axioms): CompactOpenSubgroup.exists_comap_eq: for ϕ : Γ₁ →* Γ₂
+  continuous and inducing, with compact open subgroups a basis at 1 in Γ₂, every compact open K₁ is ϕ⁻¹K₂.
+  => OPEN-4 needs NO Mumford quotient when ϕ is an embedding (Vasiu reduces 6.2.3 to f injective).
+  Remaining for OPEN-4: (a) the basis property for G₂(A_f^p) (standard, not yet proved in repo);
+  (b) ϕ inducing (closed embedding of G₁(A_f^p) in G₂(A_f^p) for f injective).
+- DONE 7b21331: isQuotient_via_of_actsAs, exists_openClosed_embedding_of_actsAs/_of_translates: the
+  stabilizer L = {k ∈ K₂ : kU ∩ U ≠ ∅} may be bigger than ϕ(K₁) (example G₂ = G₁ × G_m: (1,t) with t in
+  the closure of Q_{>0}^× fixes U) as long as each l ∈ L acts on U as some ϕ(γ), γ ∈ K₁. Only remaining
+  topological input: the union of K₂-translates of U is closed.
+- FOUND: Concrete/RepresentedClosedImmersionTopology.lean already proves the points map of a closed
+  immersion is a closed embedding in the evaluation topology (inducing). So for OPEN-4 only the basis
+  property remains: OPEN-4b = compact open subgroups form a basis at 1 of G(A_f^p) (van Dantzig; needs
+  G(A_f^p) locally compact t.d. via finitely many coordinates; Mathlib has only the compact-group case
+  exist_openSubgroup_sub_clopen_nhds_of_one).
+- Assembly of a FullPrimeToPSourceConclusion Γ₁ for U (6.2.3 dir 1) still needs, per level K₁, a K₂ with
+  K₂.comap ϕ = K₁ (LevelPullback) AND the stabilizer property (finite-level content of 3.2.14 = OPEN-1)
+  AND closedness of translates, chosen compatibly along K₁ ⊆ K₁' (transitions = base change of
+  M/K₂ → M/K₂' restricted to clopen pieces).
+- DONE a5f378a (standard axioms): OPEN-4 CLOSED for f injective. Foundations/VanDantzig.lean (van Dantzig
+  for locally compact t.d. T2 groups), Foundations/AwayAdeleTopology.lean (A_f^p locally compact, T2, t.d.),
+  Va3/AwayPointsCompactOpenBasis.lean: G(A) closed-embeds in A^s via finitely many generators (locally
+  compact, T2), exists_compactOpenSubgroup_subset_away (basis at 1 of G(A_f^p)),
+  exists_level_comap_eq_of_isClosedImmersion (every K₁ ≤ G₁(A_f^p) is f⁻¹K₂ for a closed immersion f).
+  Remaining open for 6.2.3 direction 1: OPEN-1 (3.2.14: stabilizer acts through ϕ(K₁) on U, closedness
+  of translates), OPEN-2 (3.2.15 generic openness, E equality), assembly of the Γ₁ full model.
+
+## Assembly plan: Γ₁ full model on U (6.2.3 dir 1), 2026-12-26 05:35 UTC
+Hypotheses (Shimura side, = finite-level content of 3.2.14, OPEN-1):
+  hgood : ∀ K₁, ∃ K₂ ⊇ ϕ(K₁), every k ∈ K₂ moving a point of U into U acts on U as ϕ(γ), γ ∈ K₁.
+  (goodness is inherited by every K₂'' ≤ K₂ with ϕ(K₁) ⊆ K₂''.)
+  hclosed : ∀ K₂, union of K₂-translates of U is closed (true via integrality of M → M/K₂; not derived).
+Steps: (a) goodSubgroup L(K₁,K₂) = {k ∈ K₂ | ∃ γ ∈ K₁, U.ι ≫ ρ k = U.ι ≫ ρ(ϕγ)} is a subgroup;
+ (b) inducedLevel K₁ : FiniteLevelQuotient (restrictActionVia) K₁ with embedding into (C.levels K₂).Q;
+ (c) for K₂'' ≤ K₂ both good for K₁, the two embeddings are compatible with C.levels.transition;
+ (d) smoothTower below baseLevel₁ := ϕ⁻¹(C.baseLevel) (compact since ϕ closed embedding);
+ (e) transitions finite étale: clopen piece of base change of C's transition;
+ (f) levelPresentation, isLimitOfLevels, core/generic fields (as in clopenPiece).
+- DONE 5c1961e: Va3InducedLevel/ Va3InducedLevelTransition/ Va3InducedLevelSystem: IsGood, actsAs subgroup,
+  inducedLevel (U/K₁ = closed open piece of M/K₂), proj surjective, transitions = restrictions of M's
+  transitions (finite étale), chosen good levels (inside base₂ below base₁), inducedSystem : FiniteLevelSystem
+  for the Γ₁-action, inducedSystem_isSmoothLevelTower (smooth/lft/qc, finite étale surjective transitions).
+  Inputs: hgood (OPEN-1 finite-level content), hclosed (translates closed), hbase, tower₂, hs₂ (surjective
+  projections of M below base₂; follows from C.levelPresentation).
+- NEXT: isLimitOfLevels for U needs one more topological input on the Γ₂-action:
+  hint : ⋂_{K₂} (K₂-translates of U) = U (continuity of the action; true, not derived). Then
+  levelPresentation from the induced tower (ProEtaleRealization.above pattern), core/EP (clopenPiece),
+  generic fields; levelGenericIso needs OPEN-2.
+- DONE (Va3InducedLimit.lean, standard axioms): comapLevel, toAmbient, inducedSystem_isLimit (U = lim U/K₁),
+  extra inputs: isLim₂ (C.isLimitOfLevels), hs₂, hbase' (ϕ⁻¹ base₂ ≤ base₁), hsep (U = ⋂ translates),
+  hϕ continuous, hprop (ϕ⁻¹ of a compact open is compact). NEXT: levelPresentation for U → U/K₁.
+- DONE (Va3InducedFullModel.lean, standard axioms): FullPrimeToPSourceConclusion.inducedFullModel :
+  FullPrimeToPSourceConclusion Γ₁ T on U (action via ϕ, induced levels, smooth tower below base₁,
+  presentations from LevelProjectionProEtale, limit, EP from of_isClosed_opens). Inputs: hgood (OPEN-1),
+  hclosed, hsep (continuity of the Γ₂-action), hϕ, hprop, hbase, hbase', genericDense, hsurj.
+  Remaining for ExistsICM B Q₁ from ExistsICM B Q₂: levelGenericIso (OPEN-2: generic fibre of U/K₁ ≅
+  Sh_{H₁×K₁}(G₁)), and producing U (N-extension of the generic clopen) — then 6.2.3 dir 1 statement.
+- CHECKED 2026-12-26 05:50 UTC (coordinator asked to prove hclosed, hsep): neither follows from the
+  full-model definition. Missing facts:
+  (F1) the finite-level projections are geometric quotients: π_K(x) = π_K(y) ⇒ y ∈ K·x. The definition
+       has only CATEGORICAL quotients (IsFiniteLevelQuotient); nothing says fibres are orbits. With F1,
+       translates(K) = π_K⁻¹(π_K(U)).
+  (F2) π_K : M → M/K is a closed map (integral / universally closed). Plausible from the presentation
+       (limit of finite transitions ⇒ integral), but Mathlib has no lemma that a cofiltered limit of
+       integral (or finite) morphisms is integral, nor any topology-of-limit result beyond
+       Scheme.nonempty_of_isLimit / compactSpace_of_isLimit. F1 + F2 ⇒ hclosed.
+  (F3) for hsep: points of M are separated by the projections up to orbits, i.e. a point lies in U
+       (closed) if all its images lie in π_K(U); needs F1 at all levels plus a compactness argument in
+       K and the limit topology of M (not in Mathlib).
+  Keeping hclosed and hsep as explicit hypotheses of inducedFullModel.
+
+## 6.2.3 direction 2 (Sh_p(G₁) exists ⇒ Sh_p(G₂) exists), paper l.4712, analysis 2026-12-26 05:55 UTC
+Paper route: take a connected component 𝒞 of the image of Sh_{H₁}(G₁) in Sh_{H₂}(G₂) and its stabilizer
+ℋ ⊆ G₂(A_f^p); by 3.3.2 (G₂(A_f^p) permutes the components transitively) it suffices to build 𝒞_p over
+E(G₂)_(p) with an ℋ-action (then induce from ℋ to G₂(A_f^p)). 𝒞'_p over E(G₁)_(p) is a clopen piece of
+Sh_p(G₁) (direction-1 machinery: inducedFullModel-type construction, here for ℋ acting through G₁?);
+then Galois descent from E_(p) (Galois closure) to E(G₂)_(p), effective by [Mu1, p.112] (quasi-
+projectivity), EP by 3.2.2 4) B).
+Missing pieces, none in the repo or its dependencies:
+ (D2-a) Va3 3.3.2 (Deligne [De1, 2.5] + [MS, 3.4] trick): transitivity on π₀ — roadmap step 6 lists 3.3.2.
+ (D2-b) effective Galois descent for quasi-projective schemes with an ample line bundle ([Mu1, p.112]);
+        Stacks gives fpqc descent only for affine morphisms (0245, 02L5).
+ (D2-c) induction of a model from the stabilizer ℋ (closed, not open) to G₂(A_f^p): at level K the
+        finite union ⨿_{ℋ\G₂/K} 𝒞_p/(ℋ ∩ gKg⁻¹), then the limit; finiteness of ℋ\G₂/K needs π₀(Sh_K) finite.
+ (D2-d) 3.2.14/3.2.15 again (OPEN-1/2), and E(G₁)_(p) → E(G₂)_(p) étale [Mi3, 4.7].
+Decision: direction 2 depends on roadmap step 6 (3.3.2, 3.2.15) and on descent infrastructure; it is
+not attempted inside step 5. Recorded as OPEN-5 (D2-a..d).
