@@ -817,3 +817,10 @@ input, so it stays after (1) and (2).
   heckeTranslate (Conditional/FiniteLevelHeckeTranslations) and equivariance of ψ.
   ψ is no longer assumed open; its generic identification with M'_η is not needed for this direction
   (genericIso := refl as before).
+- 17:15 UTC OPEN-9 (coordinator audit, adopted): Va3 6.2.3 concludes that Sh_{H_{1,p}}(G₁,X₁) has an integral
+  canonical model, so direction 1 must also prove M'_η ≅ Sh(G₁)/H_{1,p}, Γ₁-equivariantly and compatibly with the
+  levels. The construction may keep genericIso := refl, but a separate theorem is required before direction 1
+  is called done. Route: ψ factors through M' (lift, range ψ ⊆ every W); at admissible pairs
+  Sh_{K₁}(G₁) → V(K₂)_η is an iso; take limits (P₁.isLimit on one side, isLimitOfLevels of M' on the other).
+  The older clopen version (Conditional/Va3InducedFullModel.inducedFullModel, generic := genericFibre,
+  genericIso := Iso.refl) has the same gap: it never identified U_η with Sh(G₁)/H_{1,p} inside the theorem.
