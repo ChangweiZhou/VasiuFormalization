@@ -838,3 +838,9 @@ input, so it stays after (1) and (2).
   Va3/ClosedPieceGeneric: OPEN-9 iso genericIso : (generic fibre of the closed piece) ≅ N (θ via N's limit,
   liftη; standard axioms). Equivariance/level-compatibility of genericIso still to state.
   Next: levels q_{K₁} : M' → V(K₂(K₁)) and IsFiniteLevelQuotient via GeometricLevelQuotient.
+- 20:10 UTC done: Va3/ClosedPieceLevel + ClosedPieceQuotient: for EVERY compact open K₁ of Γ₁ (no input above
+  φ⁻¹(H₀)), q K₁ : 𝓜 ⟶ V K₁ is IsFiniteLevelQuotient (isFiniteLevelQuotient_q, standard axioms); levels :
+  FiniteLevelSystem (action I). The invariant-sections step uses the generic tower via OPEN-9 (lift is an open
+  immersion), exists_app_of_openImmersion, exists_pow_mul_of_generic, π-normality of the level (OPEN-7) and
+  flatness of 𝓜. Next: isLimitOfLevels, smoothTower (levels ≤ φ⁻¹(H₀)), levelPresentation, core (surjective,
+  quasi-compact, EP), generic action and equivariance of genericIso, then the FullPrimeToPSourceConclusion.
