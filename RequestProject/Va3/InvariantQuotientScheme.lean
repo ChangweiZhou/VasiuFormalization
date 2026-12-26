@@ -1,5 +1,6 @@
 import RequestProject.Va3.InvariantLocalization
 import RequestProject.Va3.GenericFibreInvariants
+import RequestProject.Va3.GeometricQuotientDescent
 import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
@@ -326,5 +327,86 @@ lemma invObjIso_hom_val {U : Y.Opens} (hU : IsAffineOpen U) :
   rw [appLE, toInvQuot_app_preimage q σ hq hfin ⟨U, hU⟩, Category.assoc]
   simp [← Functor.map_comp]
   rfl
+
+instance : IsAffineHom (fromInvQuot q σ hq hfin) :=
+  ⟨fun U hU => by
+    rw [fromInvQuot_preimage q σ hq hfin ⟨U, hU⟩]
+    exact @isAffineOpen_opensRange _ _ (inferInstanceAs (IsAffine (Spec _))) _
+      ((invOpenCover q σ hq hfin).map_prop _)⟩
+
+/-! ## Maps into a scheme affine over `Y` are determined on sections -/
+
+omit [IsAffineHom q] in
+/-- Two maps `g₁ g₂ : X ⟶ Z` over `Y`, with `Z` affine over `Y`, agreeing on the sections over the
+preimages of affine opens, are equal. -/
+theorem hom_ext_of_appLE {Z : Scheme.{u}} (r : Z ⟶ Y) [IsAffineHom r] (g₁ g₂ : X ⟶ Z)
+    (h₁ : g₁ ≫ r = q) (h₂ : g₂ ≫ r = q)
+    (H : ∀ U : Y.Opens, IsAffineOpen U → ∀ (e₁ : q ⁻¹ᵁ U ≤ g₁ ⁻¹ᵁ (r ⁻¹ᵁ U))
+      (e₂ : q ⁻¹ᵁ U ≤ g₂ ⁻¹ᵁ (r ⁻¹ᵁ U)), g₁.appLE (r ⁻¹ᵁ U) (q ⁻¹ᵁ U) e₁ = g₂.appLE (r ⁻¹ᵁ U) (q ⁻¹ᵁ U) e₂) :
+    g₁ = g₂ := by
+  apply hom_ext_of_forall
+  intro x
+  obtain ⟨_, ⟨U, hU, rfl⟩, hxU, -⟩ :=
+    Y.isBasis_affineOpens.exists_subset_of_mem_open (Set.mem_univ (q x)) isOpen_univ
+  have e₁ : q ⁻¹ᵁ U ≤ g₁ ⁻¹ᵁ (r ⁻¹ᵁ U) := by
+    change q ⁻¹ᵁ U ≤ (g₁ ≫ r) ⁻¹ᵁ U; rw [h₁]
+  have e₂ : q ⁻¹ᵁ U ≤ g₂ ⁻¹ᵁ (r ⁻¹ᵁ U) := by
+    change q ⁻¹ᵁ U ≤ (g₂ ≫ r) ⁻¹ᵁ U; rw [h₂]
+  refine ⟨q ⁻¹ᵁ U, hxU, ?_⟩
+  rw [← resLE_comp_ι g₁ e₁, ← resLE_comp_ι g₂ e₂]
+  congr 1
+  haveI : IsAffine (r ⁻¹ᵁ U) := IsAffineHom.isAffine_preimage U hU
+  apply ext_of_isAffine
+  simp only [Scheme.Hom.appTop, resLE_app_top, H U hU e₁ e₂]
+
+/-! ## The map to the scheme of invariants is invariant -/
+
+include hfin in
+theorem σ_toInvQuot (i : ι) : σ i ≫ toInvQuot q σ hq hfin = toInvQuot q σ hq hfin := by
+  refine hom_ext_of_appLE q (fromInvQuot q σ hq hfin) _ _ ?_ (toInvQuot_fromInvQuot q σ hq hfin)
+    (fun U hU e₁ e₂ => ?_)
+  · rw [Category.assoc, toInvQuot_fromInvQuot, hq i]
+  · have hv := invObjIso_hom_val q σ hq hfin hU
+    rw [← Scheme.Hom.appLE_comp_appLE (σ i) (toInvQuot q σ hq hfin) _ (q ⁻¹ᵁ U) _ e₂
+      (preimage_le σ q hq i U)]
+    ext x
+    have hx := congrArg (fun φ => φ x) hv
+    simp only [CommRingCat.comp_apply] at hx
+    rw [CommRingCat.comp_apply]
+    have : (toInvQuot q σ hq hfin).appLE _ (q ⁻¹ᵁ U) e₂ x =
+        (toInvQuot q σ hq hfin).appLE _ (q ⁻¹ᵁ U) (by simp [← Scheme.Hom.comp_preimage]) x := rfl
+    rw [this, ← hx]
+    exact ((invObjIso q σ hq hfin hU).hom x).2 i
+
+/-! ## Categorical quotients are quotients on sections -/
+
+include hfin in
+/-- **Invariant sections come from the base.** If `q` is a categorical quotient for the `σ i`
+(every `σ`-invariant morphism out of `X` factors uniquely through `q`), then every `σ`-invariant
+section of `X` over the preimage of an affine open `U` of `Y` is pulled back from `U`. -/
+theorem exists_app_of_isQuotient
+    (hcat : ∀ {T : Scheme.{u}} (g : X ⟶ T), (∀ i, σ i ≫ g = g) → ∃! h : Y ⟶ T, q ≫ h = g)
+    (U : Y.Opens) (hU : IsAffineOpen U) (b : Γ(X, q ⁻¹ᵁ U))
+    (hb : ∀ i, secMap σ q hq i U b = b) : ∃ a : Γ(Y, U), q.app U a = b := by
+  obtain ⟨s, hs, -⟩ := hcat (toInvQuot q σ hq hfin) (σ_toInvQuot q σ hq hfin)
+  have hsf : s ≫ fromInvQuot q σ hq hfin = 𝟙 Y := by
+    obtain ⟨h, -, huniq⟩ := hcat q hq
+    exact (huniq _ (show q ≫ (s ≫ _) = q by rw [← Category.assoc, hs, toInvQuot_fromInvQuot])).trans
+      (huniq _ (Category.comp_id q)).symm
+  have hle : U ≤ s ⁻¹ᵁ (fromInvQuot q σ hq hfin ⁻¹ᵁ U) := by
+    change U ≤ (s ≫ fromInvQuot q σ hq hfin) ⁻¹ᵁ U; rw [hsf]; exact le_rfl
+  set t := (invObjIso q σ hq hfin hU).inv ⟨b, hb⟩
+  refine ⟨s.appLE _ U hle t, ?_⟩
+  have hv := invObjIso_hom_val q σ hq hfin hU
+  have h1 : q.app U (s.appLE _ U hle t) = (toInvQuot q σ hq hfin).appLE _ (q ⁻¹ᵁ U)
+      (by simp [← Scheme.Hom.comp_preimage]) t := by
+    rw [Scheme.Hom.app_eq_appLE, ← CommRingCat.comp_apply, Scheme.Hom.appLE_comp_appLE]
+    exact congrArg (fun φ : Γ(invQuot q σ hq hfin, fromInvQuot q σ hq hfin ⁻¹ᵁ U) ⟶ Γ(X, q ⁻¹ᵁ U) =>
+      φ t) (GeometricQuotient.appLE_congr' hs _ _ _ _)
+  rw [h1, ← hv, CommRingCat.comp_apply]
+  have : (invObjIso q σ hq hfin hU).hom t = ⟨b, hb⟩ := by
+    simp only [t]
+    rw [← CommRingCat.comp_apply, Iso.inv_hom_id, CommRingCat.id_apply]
+  rw [this]; rfl
 
 end VasiuICM.InvariantQuotientScheme
