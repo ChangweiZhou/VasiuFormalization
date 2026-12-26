@@ -53,4 +53,36 @@ theorem range_jV :
     rw [e]; exact ⟨_, rfl⟩
   · exact generic_le_range_jV I E
 
+/-- The embedding of a level of `N` lies over the generic point. -/
+theorem j_struct : E.j ≫ genericFibreStruct (C.levels K₂).structMor = (DN K₁).structMor := by
+  apply (DN K₁).isQuotient.hom_ext
+  rw [FiniteLevelQuotient.proj_structMor]
+  have := genericInclusion_isOpenImmersion O
+  refine (cancel_mono (genericInclusion O)).1 ?_
+  rw [Category.assoc, Category.assoc, ← genericFibre_condition, reassoc_of% E.fac,
+    FiniteLevelQuotient.proj_structMor]
+  exact I.liesOver
+
+/-- **The generic fibre of the level `V K₁` is `Sh_{K₁}(G₁)`** (Va3 3.2.3 1) for the closed piece). -/
+def levelGenericIso : genericFibre ((V I E).ι ≫ (C.levels K₂).structMor) ≅ (DN K₁).Q :=
+  haveI := isOpenImmersion_genericFibreProj ((V I E).ι ≫ (C.levels K₂).structMor)
+  IsOpenImmersion.isoOfRangeEq (genericFibreProj _) (jV I E) (by
+    rw [genericFibreProj_range_eq_preimage, range_jV I E]
+    ext v
+    exact mem_range_gi_iff I.irreducible _)
+
+@[reassoc (attr := simp)] theorem levelGenericIso_hom_jV :
+    (levelGenericIso I E).hom ≫ jV I E = genericFibreProj _ := by
+  have := isOpenImmersion_genericFibreProj ((V I E).ι ≫ (C.levels K₂).structMor)
+  exact IsOpenImmersion.isoOfRangeEq_hom_fac _ _ _
+
+/-- The identification is over `L`. -/
+theorem levelGenericIso_over :
+    (levelGenericIso I E).hom ≫ (DN K₁).structMor =
+      genericFibreStruct ((V I E).ι ≫ (C.levels K₂).structMor) := by
+  have := genericInclusion_isOpenImmersion O
+  refine (cancel_mono (genericInclusion O)).1 ?_
+  rw [Category.assoc, ← j_struct I E, Category.assoc, ← genericFibre_condition, ← genericFibre_condition,
+    ← jV_ι_assoc, levelGenericIso_hom_jV_assoc]
+
 end VasiuICM.Va3.ClosedPieceModel
