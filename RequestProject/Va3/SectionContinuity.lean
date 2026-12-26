@@ -150,7 +150,7 @@ variable {Γ : Type} [Group Γ] [TopologicalSpace Γ] [IsTopologicalGroup Γ] {�
 have open stabilisers in `K₁`, when `M` is the limit of its levels with affine transitions and
 `ϕ` is continuous on `K₁`. -/
 theorem qU_isOpen_stab (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
-    [hA : ∀ {i j : LevelsBelow K₂} (h : i ⟶ j), IsAffineHom ((levelDiagram D K₂).map h)]
+    [hA : ∀ {i j : LevelsBelow K₂} (h : i ⟶ j), IsAffineHom ((belowLevelDiagram D K₂).map h)]
     (hϕc : Continuous (fun k : K₁ => ϕ k))
     (W : (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
       (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient : Scheme).Opens)

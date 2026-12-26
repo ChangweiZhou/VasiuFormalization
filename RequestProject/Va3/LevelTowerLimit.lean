@@ -5,7 +5,7 @@ import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 # The level tower below `H₀` as a Mathlib limit
 
 For a finite-level system `D` of quotients `M → M/H` and a level `H₀`, the levels below `H₀` form
-a cofiltered diagram `levelDiagram D H₀` of schemes, and the projections form a cone on it with
+a cofiltered diagram `belowLevelDiagram D H₀` of schemes, and the projections form a cone on it with
 point `M`. If `M` has the universal property of the limit of all levels (the `isLimitOfLevels`
 clause of `FullPrimeToPICM`), this cone is a limit cone in Mathlib's sense, so Mathlib's results
 on inverse limits with affine transition maps (`AffineTransitionLimit`) apply.
@@ -27,14 +27,14 @@ abbrev LevelsBelow : Type := {H : CompactOpenSubgroup Γ // H.toSubgroup ≤ H�
 instance : Preorder (LevelsBelow H₀) := Preorder.lift (fun H => H.1.toSubgroup)
 
 /-- The diagram of levels below `H₀`. -/
-def levelDiagram : LevelsBelow H₀ ⥤ Scheme.{0} where
+def belowLevelDiagram : LevelsBelow H₀ ⥤ Scheme.{0} where
   obj H := (D H.1).Q
   map h := D.transition (leOfHom h)
   map_id H := D.transition_refl H.1
   map_comp h h' := (D.transition_comp (leOfHom h) (leOfHom h')).symm
 
 /-- The cone of projections. -/
-def levelCone : Cone (levelDiagram D H₀) where
+def belowLevelCone : Cone (belowLevelDiagram D H₀) where
   pt := M
   π := { app H := (D H.1).proj
          naturality _ _ h := by
@@ -58,13 +58,13 @@ def IsLimitOfAllLevels : Prop :=
 variable {D H₀}
 
 /-- The cone of projections below `H₀` is a limit cone. -/
-def levelCone_isLimit (hlim : IsLimitOfAllLevels D) : IsLimit (levelCone D H₀) := by
+def belowLevelCone_isLimit (hlim : IsLimitOfAllLevels D) : IsLimit (belowLevelCone D H₀) := by
   -- extend a cone over the levels below `H₀` to all levels
   let below : ∀ H : CompactOpenSubgroup Γ, LevelsBelow H₀ := fun H =>
     ⟨H.inf H₀, CompactOpenSubgroup.inf_le_right H H₀⟩
-  let ext : ∀ (s : Cone (levelDiagram D H₀)) (H : CompactOpenSubgroup Γ), s.pt ⟶ (D H).Q :=
+  let ext : ∀ (s : Cone (belowLevelDiagram D H₀)) (H : CompactOpenSubgroup Γ), s.pt ⟶ (D H).Q :=
     fun s H => s.π.app (below H) ≫ D.transition (CompactOpenSubgroup.inf_le_left H H₀)
-  have hext : ∀ s : Cone (levelDiagram D H₀), ∀ ⦃H₁ H₂ : CompactOpenSubgroup Γ⦄
+  have hext : ∀ s : Cone (belowLevelDiagram D H₀), ∀ ⦃H₁ H₂ : CompactOpenSubgroup Γ⦄
       (h : H₁.toSubgroup ≤ H₂.toSubgroup), ext s H₁ ≫ D.transition h = ext s H₂ := by
     intro s H₁ H₂ h
     have hle : (below H₁).1.toSubgroup ≤ (below H₂).1.toSubgroup :=
@@ -83,7 +83,7 @@ def levelCone_isLimit (hlim : IsLimitOfAllLevels D) : IsLimit (levelCone D H₀)
             D.transition (CompactOpenSubgroup.inf_le_left H₂ H₀) := (Category.assoc _ _ _).symm
       _ = s.π.app (below H₂) ≫ D.transition (CompactOpenSubgroup.inf_le_left H₂ H₀) :=
           congrArg (· ≫ D.transition (CompactOpenSubgroup.inf_le_left H₂ H₀)) hw
-  have hbelow : ∀ (s : Cone (levelDiagram D H₀)) (H : LevelsBelow H₀),
+  have hbelow : ∀ (s : Cone (belowLevelDiagram D H₀)) (H : LevelsBelow H₀),
       ext s H.1 = s.π.app H := by
     intro s H
     have hle : (below H.1).1.toSubgroup ≤ H.1.toSubgroup :=
@@ -133,31 +133,31 @@ If `M` is the limit of its levels and the transitions below `H₀` are affine, t
 of `M` over the preimage of an affine open `W` of a level `i ≤ H₀` is fixed by the action of
 some smaller level `H_j`. -/
 theorem exists_level_fixing_section (hlim : IsLimitOfAllLevels D)
-    [hA : ∀ {i j : LevelsBelow H₀} (h : i ⟶ j), IsAffineHom ((levelDiagram D H₀).map h)]
+    [hA : ∀ {i j : LevelsBelow H₀} (h : i ⟶ j), IsAffineHom ((belowLevelDiagram D H₀).map h)]
     (i : LevelsBelow H₀) (W : (D i.1).Q.Opens) (hW : IsAffineOpen W)
     (s : Γ(((D i.1).proj ⁻¹ᵁ W : M.Opens), ⊤)) :
     ∃ (j : LevelsBelow H₀) (hji : j.1.toSubgroup ≤ i.1.toSubgroup),
       ∀ k (hk : k ∈ j.1.toSubgroup),
         ((ρ k).toHom.resLE _ _ (preimage_proj_le i.1 W (hji hk))).appTop s = s := by
-  have hc := levelCone_isLimit (H₀ := H₀) hlim
-  haveI : ∀ j : Over i, IsAffine ((opensDiagram (levelDiagram D H₀) i W).obj j) :=
+  have hc := belowLevelCone_isLimit (H₀ := H₀) hlim
+  haveI : ∀ j : Over i, IsAffine ((opensDiagram (belowLevelDiagram D H₀) i W).obj j) :=
     fun j => by
       have h := hA (j.hom : j.left ⟶ i)
-      exact @IsAffineOpen.preimage _ _ _ hW ((levelDiagram D H₀).map j.hom) h
+      exact @IsAffineOpen.preimage _ _ _ hW ((belowLevelDiagram D H₀).map j.hom) h
   obtain ⟨j, t, ht⟩ := exists_appTop_π_eq_of_isAffine_of_isLimit _ _
-    (isLimitOpensCone (levelDiagram D H₀) (levelCone D H₀) hc i W) s
+    (isLimitOpensCone (belowLevelDiagram D H₀) (belowLevelCone D H₀) hc i W) s
   refine ⟨j.left, leOfHom j.hom, fun k hk => ?_⟩
   have hinv : (ρ k).toHom ≫ (D j.left.1).proj = (D j.left.1).proj :=
     (D j.left.1).isQuotient.invariant k hk
   have key : (ρ k).toHom.resLE _ _ (preimage_proj_le i.1 W ((leOfHom j.hom) hk)) ≫
-      (opensCone (levelDiagram D H₀) (levelCone D H₀) i W).π.app j =
-      (opensCone (levelDiagram D H₀) (levelCone D H₀) i W).π.app j :=
+      (opensCone (belowLevelDiagram D H₀) (belowLevelCone D H₀) i W).π.app j =
+      (opensCone (belowLevelDiagram D H₀) (belowLevelCone D H₀) i W).π.app j :=
     (Scheme.Hom.resLE_comp_resLE _ _ _ _).trans (resLE_eq_of_eq hinv _ _ _ _)
   rw [← ht]
   have e := congrArg (fun φ => (Scheme.Hom.appTop φ).hom t) key
   have e2 := congrArg (fun φ => φ.hom t) (Scheme.Hom.comp_appTop
     ((ρ k).toHom.resLE _ _ (preimage_proj_le i.1 W ((leOfHom j.hom) hk)))
-    ((opensCone (levelDiagram D H₀) (levelCone D H₀) i W).π.app j))
+    ((opensCone (belowLevelDiagram D H₀) (belowLevelCone D H₀) i W).π.app j))
   exact e2.symm.trans e
 
 end VasiuICM.FiniteLevel
