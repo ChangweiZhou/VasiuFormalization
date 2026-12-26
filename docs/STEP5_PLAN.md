@@ -688,3 +688,12 @@ input, so it stays after (1) and (2).
   π ≠ 0). Inputs of the generic data now: the G₁ tower (T2), hX with hσ and hXη (L2), g open immersion with
   hV (image in V) and hg (L1 + 3.2.15). Next: build g from remark3215_generic_of_inputs and the (T3) level
   iso, and hX from (T4) + (T3).
+- 16:15 UTC FINDING (level matching for g): remark3215_generic_of_inputs finds its level K inside the family of
+  exists_levelFamily (Va3/Remark3214Levels.lean): ALL compact opens between φ(H₁) and K₀, whose infimum is φ(H₁).
+  The generic data need K = H_{2,p} × K₂ (prime-to-p level of C). Restricting the family to levels H_{2,p} × K₂
+  gives infimum H_{2,p} × φ(K₁), not φ(H_{1,p} × K₁). So 3.2.14/3.2.15 must be restated for the prime-to-p
+  family, with the p-adic hypothesis of Va3 3.4.1.1 / 3.2.14: f(G₁(ℚ_p)) ∩ H_{2,p} = f(H_{1,p}) (then the closed
+  embedding statement at the infimum is the same, since G₁(ℚ)-orbits only see f⁻¹ of the level). Plan:
+  (a) generalise exists_levelFamily to a family with fixed p-part and the infimum H_{2,p} × φ(K₁);
+  (b) restate Deligne's step (injectivity on points) for that infimum under f⁻¹(H_{2,p}) = H_{1,p};
+  (c) then g := levelIso ≫ remark3214Hom ≫ (T3 iso)⁻¹ at a level of the form H_{2,p} × K₂.
