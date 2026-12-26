@@ -121,4 +121,69 @@ theorem preimage_range_jV_le (K₁ : CompactOpenSubgroup Γ₁) (x : model C ψ)
   simp only [Scheme.Hom.comp_base, TopCat.comp_app] at this
   exact this
 
+variable [TotallyDisconnectedSpace Γ₁]
+
+/-- **Invariant sections come from the level** (the generic quotient statement, transported). -/
+theorem q_exists_app (K₁ : CompactOpenSubgroup Γ₁) (W : (V I K₁ : Scheme).Opens)
+    (hW : IsAffineOpen W) (b : Γ(model C ψ, q I K₁ ⁻¹ᵁ W))
+    (hb : ∀ k, InvarianceTransfer.secMap (GeometricLevelQuotient.τ (action I) K₁.toSubgroup)
+      (q I K₁) (fun k => q_invariant I K₁ k.1 k.2) k W b = b) :
+    ∃ a, (q I K₁).app W a = b := by
+  have := isOpenImmersion_lift I
+  set π := (Scheme.ΓSpecIso (CommRingCat.of O)).inv I.ϖ
+  set gV := (V I K₁).ι ≫ (C.levels (lev I K₁)).structMor
+  have hπ : IsRegular π := isRegular_ϖ I.irreducible
+  have hpn : FlatTorsion.PiNormal gV π :=
+    ((levelRegular_of_finite C I.finite (lev I K₁)).piNormal π hπ).comp_openImmersion _
+  have hflat := flat I
+  -- the generic statement
+  have hgen : ∀ O' : (V I K₁ : Scheme).Opens, O' ≤ gV ⁻¹ᵁ (baseScheme O).basicOpen π →
+      IsAffineOpen O' → ∀ b' : Γ(model C ψ, q I K₁ ⁻¹ᵁ O'),
+      (∀ k, InvarianceTransfer.secMap (GeometricLevelQuotient.τ (action I) K₁.toSubgroup)
+        (q I K₁) (fun k => q_invariant I K₁ k.1 k.2) k O' b' = b') →
+      ∃ a, (q I K₁).app O' a = b' := by
+    intro O' hO' hO'a b' hb'
+    exact GenericFibreInvariants.exists_app_of_openImmersion
+      (GeometricLevelQuotient.τ (action I) K₁.toSubgroup) (q I K₁)
+      (fun k => q_invariant I K₁ k.1 k.2) (TowerInvariants.σT K₁) (DN K₁).proj
+      (TowerInvariants.proj_invariantT DN K₁) (lift C ψ) (jV I K₁) (proj_jV I K₁)
+      (fun k => lift_action I k.1)
+      (fun x hx => preimage_range_jV_le I K₁ x hx)
+      (fun P hP b'' hb'' => TowerInvariants.exists_app_of_invariant DN I.isLimit I.finite₁ K₁ P hP
+        b'' hb'')
+      O' (hO'.trans (generic_le_range_jV I K₁)) hO'a b' hb'
+  obtain ⟨m, a, hma⟩ := GenericFibreInvariants.exists_pow_mul_of_generic
+    (GeometricLevelQuotient.τ (action I) K₁.toSubgroup) (q I K₁)
+    (fun k => q_invariant I K₁ k.1 k.2) gV π hgen W hW b hb
+  have hπq : (q I K₁).app W (gV.appLE ⊤ W le_top π) =
+      (structureMorphism C ψ).appLE ⊤ (q I K₁ ⁻¹ᵁ W) le_top π := by
+    have hqf : q I K₁ ≫ gV = structureMorphism C ψ := by
+      rw [q_ι_assoc, FiniteLevelQuotient.proj_structMor]
+    have h := Scheme.Hom.appLE_comp_appLE (q I K₁) gV ⊤ W (q I K₁ ⁻¹ᵁ W) le_top le_rfl
+    rw [← Scheme.Hom.app_eq_appLE] at h
+    have h2 := congrArg (fun φ => φ π) h
+    exact h2.trans (congrArg (fun φ : Γ(baseScheme O, ⊤) ⟶ Γ(model C ψ, q I K₁ ⁻¹ᵁ W) => φ π)
+      (GeometricQuotient.appLE_congr' hqf ⊤ (q I K₁ ⁻¹ᵁ W) _ le_top))
+  have : IsAffine (baseScheme O) := inferInstanceAs (IsAffine (Spec (CommRingCat.of O)))
+  exact InvarianceFromInvariants.invariant_of_generic _ W (gV.appLE ⊤ W le_top π)
+    (letI := ((q I K₁).app W).hom.toAlgebra
+     ⟨fun x => (q I K₁).isIntegral_app W hW x⟩)
+    (q_app_injective I K₁ W)
+    (fun n b' h => by
+      rw [hπq] at h
+      exact FlatTorsion.eq_zero_of_pow_mul (structureMorphism C ψ) π hπ (q I K₁ ⁻¹ᵁ W)
+        (IsAffineHom.isAffine_preimage W hW) n b' h)
+    (hpn W hW).2 b ⟨m, a, hma⟩
+
+/-- **`q K₁` is the quotient of the closed piece by `K₁`.** -/
+theorem isFiniteLevelQuotient_q (K₁ : CompactOpenSubgroup Γ₁) :
+    IsFiniteLevelQuotient (action I) K₁.toSubgroup (q I K₁) := by
+  have : CompactSpace K₁.toSubgroup := isCompact_iff_compactSpace.1 K₁.isCompact'
+  exact GeometricLevelQuotient.isFiniteLevelQuotient (action I) K₁.toSubgroup (q I K₁)
+    (q_invariant I K₁) (q_surjective I K₁) (fun W _ => q_app_injective I K₁ W)
+    (q_isOpen_stab I K₁) (q_exists_app I K₁)
+
+/-- **The levels of the closed piece.** -/
+def levels : FiniteLevelSystem (action I) := fun K₁ => ⟨_, q I K₁, isFiniteLevelQuotient_q I K₁⟩
+
 end VasiuICM.Va3.ClosedPieceModel
