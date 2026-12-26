@@ -283,3 +283,122 @@ theorem isQuotient_induced (hLK : L ≤ K) {Q : Scheme.{u}} {π : M ⟶ Q}
       rw [hh]
 
 end VasiuICM.FiniteLevel.InducedQuotient.Ambient
+
+/-!
+## The induced quotient inside a stable closed open piece
+
+`W` is a `K`-stable closed open piece of `M` covered by the `K`-translates of `U ⊆ W`. Its image
+`V ⊆ M/K` is the quotient of `W` by `K` (`ClopenQuotient.isQuotient_p`), and `U ⟶ W ⟶ V` is the
+quotient of `U` by `L`. So the finite-level model of `U` is the closed open piece `V` of `M/K`.
+-/
+
+namespace VasiuICM.FiniteLevel.InducedQuotient
+
+open AlgebraicGeometry CategoryTheory CategoryTheory.Limits VasiuICM.FiniteLevel.ClopenQuotient
+
+universe u v
+
+variable {Γ : Type v} [Group Γ] {S M : Scheme.{u}} {f : M ⟶ S}
+  (ρ : HeckeAction Γ f) (K L : Subgroup Γ) (U W : M.Opens)
+  (hLU : ∀ l ∈ L, ∀ x ∈ (U : Set M), (ρ l).toHom.base x ∈ (U : Set M))
+  (hL : ∀ k ∈ K, ∀ x ∈ (U : Set M), (ρ k).toHom.base x ∈ (U : Set M) → k ∈ L)
+  (hcover : ∀ x ∈ (W : Set M), ∃ k ∈ K, (ρ k).toHom.base x ∈ (U : Set M))
+  (hWc : IsClosed (W : Set M))
+  (hW : ∀ γ ∈ K, ∀ x ∈ (W : Set M), (ρ γ).toHom.base x ∈ (W : Set M))
+  (hUW : U ≤ W)
+
+include hUW in
+theorem range_U_subset_W : Set.range U.ι ⊆ Set.range W.ι := by
+  rw [Scheme.Opens.range_ι, Scheme.Opens.range_ι]; exact hUW
+
+/-- `U` inside `W`. -/
+def iU : (U : Scheme) ⟶ (W : Scheme) := IsOpenImmersion.lift W.ι U.ι (range_U_subset_W U W hUW)
+
+@[reassoc] theorem iU_ι : iU U W hUW ≫ W.ι = U.ι := IsOpenImmersion.lift_fac _ _ _
+
+variable {T : Scheme.{u}} (g : (U : Scheme) ⟶ T)
+  (hg : ∀ (l : Γ) (hl : l ∈ L), restrictHom ρ L U hLU hl ≫ g = g)
+
+include hW in
+@[reassoc] theorem piece_ι_restrictHom (k : K) :
+    (piece ρ K U W k).ι ≫ restrictHom ρ K W hW k.2 =
+      toU ρ K U W k ≫ iU U W hUW := by
+  rw [← cancel_mono W.ι, Category.assoc, restrictHom_ι, Category.assoc, iU_ι, toU_ι]
+
+theorem iU_extend : iU U W hUW ≫ extend ρ K L U W hLU hL hcover g hg = g := by
+  have hsub : Set.range (iU U W hUW) ⊆ Set.range (piece ρ K U W ⟨1, K.one_mem⟩).ι := by
+    rintro _ ⟨z, rfl⟩
+    rw [Scheme.Opens.range_ι]
+    show (ρ (1 : Γ)).toHom.base (W.ι (iU U W hUW z)) ∈ (U : Set M)
+    rw [map_one, AutOver.toHom_one, ← Scheme.Hom.comp_apply, Category.comp_id,
+      ← Scheme.Hom.comp_apply, iU_ι]
+    exact Ambient.mem_U_of_ι U z
+  let i := IsOpenImmersion.lift (piece ρ K U W ⟨1, K.one_mem⟩).ι (iU U W hUW) hsub
+  have hi : i ≫ (piece ρ K U W ⟨1, K.one_mem⟩).ι = iU U W hUW := IsOpenImmersion.lift_fac _ _ _
+  have hi' : i ≫ toU ρ K U W ⟨1, K.one_mem⟩ = 𝟙 _ := by
+    rw [← cancel_mono U.ι, Category.assoc, toU_ι, ← Category.assoc, ← Category.assoc, hi, iU_ι]
+    simp [map_one, AutOver.toHom_one]
+  rw [← hi, Category.assoc, piece_ι_extend, ← Category.assoc, hi', Category.id_comp]
+
+include hW in
+theorem extend_invariant (k₀ : Γ) (hk₀ : k₀ ∈ K) :
+    restrictHom ρ K W hW hk₀ ≫ extend ρ K L U W hLU hL hcover g hg =
+      extend ρ K L U W hLU hL hcover g hg := by
+  apply hom_ext_of_pieces ρ K U W hcover
+  intro k
+  set k' : K := ⟨k.1 * k₀⁻¹, K.mul_mem k.2 (K.inv_mem hk₀)⟩
+  have hmul : (ρ k₀).toHom ≫ (ρ k'.1).toHom = (ρ k.1).toHom := by
+    rw [← AutOver.toHom_mul, ← map_mul, inv_mul_cancel_right]
+  have hsub : Set.range ((piece ρ K U W k).ι ≫ restrictHom ρ K W hW hk₀) ⊆
+      Set.range (piece ρ K U W k').ι := by
+    rintro _ ⟨z, rfl⟩
+    rw [Scheme.Opens.range_ι]
+    show (ρ k'.1).toHom.base (W.ι (((piece ρ K U W k).ι ≫ restrictHom ρ K W hW hk₀) z)) ∈
+      (U : Set M)
+    rw [← Scheme.Hom.comp_apply, ← Scheme.Hom.comp_apply, Category.assoc, restrictHom_ι_assoc,
+      hmul]
+    exact Ambient.mem_U_of_ι (piece ρ K U W k) z
+  let j := IsOpenImmersion.lift (piece ρ K U W k').ι
+    ((piece ρ K U W k).ι ≫ restrictHom ρ K W hW hk₀) hsub
+  have hj : j ≫ (piece ρ K U W k').ι = (piece ρ K U W k).ι ≫ restrictHom ρ K W hW hk₀ :=
+    IsOpenImmersion.lift_fac _ _ _
+  have hjU : j ≫ toU ρ K U W k' = toU ρ K U W k := by
+    rw [← cancel_mono U.ι, Category.assoc, toU_ι, ← Category.assoc, hj, Category.assoc,
+      restrictHom_ι_assoc, hmul, toU_ι]
+  rw [← Category.assoc, ← hj, Category.assoc, piece_ι_extend, ← Category.assoc, hjU,
+    piece_ι_extend]
+
+include hL hcover in
+/-- **The induced quotient inside `W`.** -/
+theorem isQuotient_iU_p (hLK : L ≤ K) {Q : Scheme.{u}} {π : M ⟶ Q}
+    (hπ : IsFiniteLevelQuotient ρ K π) :
+    IsFiniteLevelQuotient (restrictAction ρ L U hLU) ⊤
+      (iU U W hUW ≫ p ρ K W hWc hW hπ) where
+  invariant γ _ := by
+    rw [← cancel_mono (V ρ K W hWc hW hπ).ι, Category.assoc, Category.assoc, p_ι,
+      reassoc_of% (iU_ι U W hUW), ← Category.assoc, restrictAction_ι, Category.assoc,
+      hπ.invariant γ.1 (hLK γ.2)]
+  universal T g hg := by
+    have hg' : ∀ (l : Γ) (hl : l ∈ L), restrictHom ρ L U hLU hl ≫ g = g :=
+      fun l hl => hg ⟨l, hl⟩ trivial
+    have hq := isQuotient_p ρ K W hWc hW hπ
+    have hinv : ∀ γ ∈ (⊤ : Subgroup K), (restrictAction ρ K W hW γ).toHom ≫
+        extend ρ K L U W hLU hL hcover g hg' = extend ρ K L U W hLU hL hcover g hg' :=
+      fun γ _ => extend_invariant ρ K L U W hLU hL hcover hW g hg' γ.1 γ.2
+    refine ⟨hq.desc _ hinv, ?_, ?_⟩
+    · show (iU U W hUW ≫ p ρ K W hWc hW hπ) ≫ _ = g
+      rw [Category.assoc, IsFiniteLevelQuotient.proj_desc]
+      exact iU_extend ρ K L U W hLU hL hcover hUW g hg'
+    · intro h hh
+      beta_reduce at hh
+      apply hq.hom_ext
+      rw [IsFiniteLevelQuotient.proj_desc]
+      apply hom_ext_of_pieces ρ K U W hcover
+      intro k
+      rw [piece_ι_extend]
+      have hpk := hq.invariant ⟨k.1, k.2⟩ trivial
+      change restrictHom ρ K W hW k.2 ≫ p ρ K W hWc hW hπ = p ρ K W hWc hW hπ at hpk
+      rw [← hpk, ← Category.assoc, ← Category.assoc, piece_ι_restrictHom ρ K U W hW hUW,
+        Category.assoc, Category.assoc, ← Category.assoc (iU U W hUW), hh]
+
+end VasiuICM.FiniteLevel.InducedQuotient
