@@ -697,3 +697,12 @@ input, so it stays after (1) and (2).
   (a) generalise exists_levelFamily to a family with fixed p-part and the infimum H_{2,p} × φ(K₁);
   (b) restate Deligne's step (injectivity on points) for that infimum under f⁻¹(H_{2,p}) = H_{1,p};
   (c) then g := levelIso ≫ remark3214Hom ≫ (T3 iso)⁻¹ at a level of the form H_{2,p} × K₂.
+- 16:40 UTC (a) DONE: Va3/PrimeToPLevelFamily.lean `exists_primeToPLevelFamily` (abstract prime-to-p groups,
+  family with ϕ⁻¹K₂ = K₁, directed, infimum ϕ(K₁)).
+- (b) analysed: Va3/AdelicDoubleQuotientInjectivity.lean uses hinf (⨅ = Φ(H₁)) at l.110 to put
+  k = (r₂γ Φg)⁻¹ Φh into Φ(H₁), and only then gets γ ∈ G₁(ℚ) (exists_pointsMap_eq_of_mapAlg). For the prime-to-p
+  family (⨅ = H_{2,p} × ϕ(K₁)) the same proof works if split by places: (i) the prime-to-p component of r₂γ is in
+  Φ(G₁(𝔸_f^p)), so γ ∈ G₁(ℚ) by exists_pointsMap_eq_of_mapAlg for the injective ℚ → 𝔸_f^p; (ii) then
+  k_p ∈ H_{2,p} ∩ Φ(G₁(ℚ_p)) = Φ(H_{1,p}) by the p-adic hypothesis f⁻¹(H_{2,p}) = H_{1,p}. Needs the product
+  decomposition G(𝔸_f) = G(ℚ_p) × G(𝔸_f^p) on points in the AffineGroupHopf framework (check
+  Concrete/AdelicLevel.lean PAdicLevel / away-from-p points) — next item.
