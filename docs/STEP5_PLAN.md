@@ -787,3 +787,7 @@ input, so it stays after (1) and (2).
   generic fibres (both Sh_{K₁}(G₁)), V normal flat ⇒ iso (Foundations/IntegralBirationalScheme
   isIso_of_isIntegralHom). So V_{K₁} is well defined up to canonical iso and the levels of the G₁ model can be
   indexed by K₁ with a chosen K₂(K₁).
+- 19:35 UTC (R1) tool found: Conditional/Va3ComponentNormalization.lean `NormalFlatGenericClopenExtensionTheorem`
+  (proved from inputs in Va3NormalFlatClopenExtensionFromInputs): a decomposition of the generic fibre of a healthy
+  regular Y as a coproduct extends to a clopen cover of Y. With the open and closed g : Sh_{K₁}(G₁) → (M/K₂)_E,
+  (M/K₂)_E = image(g) ⨿ complement, so V_{K₁} := the extended open of the image piece (K₂ ≤ H₀, smooth level).
