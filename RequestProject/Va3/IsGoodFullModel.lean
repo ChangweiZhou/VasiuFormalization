@@ -2,6 +2,7 @@ import RequestProject.Va3.SectionContinuity
 import RequestProject.Va3.LevelProjIntegral
 import RequestProject.Va3.InvarianceFromInvariants
 import RequestProject.Va3.FlatTorsion
+import RequestProject.Va3.GenericFibreInvariants
 
 /-!
 # `IsGood` for a closed open piece of a full model (Va3 3.2.15 / 6.2.3, direction 1)
@@ -137,5 +138,36 @@ theorem isGood_fullModel_of_normal (hUc : IsClosed (U : Set M)) (hlim : IsLimitO
   · rw [hπq] at h
     exact FlatTorsion.eq_zero_of_pow_mul (U.ι ≫ f) π hπ (q ⁻¹ᵁ W)
       (IsAffineHom.isAffine_preimage W hW) n b h
+
+/-- **`IsGood` from normal flat levels and the generic fibre** (Va3 3.2.15 / 6.2.3, direction 1,
+finite level). Same as `isGood_fullModel_of_normal`, with the elementwise input replaced by a
+statement on the generic fibre `V_η` of the image piece `V ⊆ M/K₂` over `S`: on every open of
+`V_η`, the `K₁`-invariant sections of `U` over its preimage come from `V`. This is the generic
+quotient statement `U_η / K₁ = V_η`, which Va3 3.2.15 gives on `E(G,X)` from the identification of
+the generic fibres with Shimura varieties. -/
+theorem isGood_fullModel_of_generic (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
+    (hF : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsFinite (D.transition h))
+    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [Flat (D K₂).structMor]
+    (hnorm : VasiuICM.ICMGeometry.IsNormalScheme (D K₂).Q)
+    (hs : Function.Surjective (D K₂).proj)
+    (hϕc : Continuous (fun k : K₁ => ϕ k))
+    (hgen : ∀ O : (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
+        (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient : Scheme).Opens,
+      O ≤ ((V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
+        (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient).ι ≫ (D K₂).structMor) ⁻¹ᵁ
+          S.basicOpen π →
+      ∀ b : Γ((U : Scheme), qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient ⁻¹ᵁ O),
+      (∀ k, InvarianceTransfer.secMap
+        (GeometricLevelQuotient.τ (restrictActionVia ρ ϕ U hU) K₁)
+        (qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient)
+        (fun k => qU_invariant ρ ϕ U hU K₁ K₂.toSubgroup hWc₂ (D K₂).isQuotient hK k.1 k.2)
+        k O b = b) →
+      ∃ a, (qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient).app O a = b) :
+    IsGood ρ ϕ U hU K₁ K₂.toSubgroup := by
+  have : IsIntegralHom (D K₂).proj := isIntegralHom_proj_of_finite hlim hF K₂
+  have hqI := qU_isIntegralHom ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient hUc
+  exact isGood_fullModel_of_normal D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
+    (fun W hW b hb => GenericFibreInvariants.exists_pow_mul_of_generic _ _ _ _ π hgen W hW b hb)
 
 end VasiuICM.FiniteLevel.InducedQuotient
