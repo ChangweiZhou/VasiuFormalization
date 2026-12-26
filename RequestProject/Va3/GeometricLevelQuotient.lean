@@ -57,4 +57,22 @@ theorem isFiniteLevelQuotient (hqinv : ∀ γ ∈ H, (ρ γ).toHom ≫ q = q)
     exact GeometricQuotient.existsUnique_desc q (τ ρ H) (fun k => hqinv k.1 k.2) hsurj hinj
       hfib hinv g (fun k => hg k.1 k.2)
 
+omit [IsAffineHom q] [UniversallyClosed q] in
+/-- **`q` is a geometric quotient of `X` by the profinite level `H`.** -/
+def IsGeometric : Prop :=
+  ∃ hqinv : ∀ γ ∈ H, (ρ γ).toHom ≫ q = q,
+    IsAffineHom q ∧ UniversallyClosed q ∧ Function.Surjective q ∧
+    (∀ W : Y.Opens, IsAffineOpen W → Function.Injective (q.app W)) ∧
+    (∀ W : Y.Opens, IsAffineOpen W → ∀ b : Γ(X, q ⁻¹ᵁ W),
+      IsOpen {k : H | secMap (τ ρ H) q (fun k => hqinv k.1 k.2) k W b = b}) ∧
+    (∀ W : Y.Opens, IsAffineOpen W → ∀ b : Γ(X, q ⁻¹ᵁ W),
+      (∀ k, secMap (τ ρ H) q (fun k => hqinv k.1 k.2) k W b = b) →
+        ∃ a : Γ(Y, W), q.app W a = b)
+
+omit [IsAffineHom q] [UniversallyClosed q] in
+theorem IsGeometric.isFiniteLevelQuotient (h : IsGeometric ρ H q) :
+    IsFiniteLevelQuotient ρ H q := by
+  obtain ⟨hqinv, h1, h2, hsurj, hinj, hcont, hinv⟩ := h
+  exact VasiuICM.GeometricLevelQuotient.isFiniteLevelQuotient ρ H q hqinv hsurj hinj hcont hinv
+
 end VasiuICM.GeometricLevelQuotient
