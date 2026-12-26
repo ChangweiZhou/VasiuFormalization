@@ -1,5 +1,7 @@
 import RequestProject.Va3.IsGoodFullPrimeToP
 import RequestProject.Va3.TowerInvariants
+import RequestProject.Va3.GenericLocus
+import RequestProject.Conditional.Va3NormalFlatClopenExtensionFromInputs
 
 /-!
 # The generic-fibre data from the generic tower of `G₁`
@@ -108,5 +110,55 @@ def ShimuraGenericData.ofTowerGeneric (ϕ : Γ₁ →* Γ) (U : C.model.Opens)
       obtain ⟨m, hm⟩ := hgen u hx
       refine ⟨(D₁ K₁).proj m, ?_⟩
       rw [← hm, ← Scheme.Hom.comp_apply, hcomm, Scheme.Hom.comp_apply])
+
+/-- **The generic-fibre data from the generic tower and an open immersion into the generic fibre
+of the level.** The map `j` is no longer an input: it is the lift through `V ⊆ M/K₂` of an open
+immersion `g : Sh_{K₁}(G₁) → (M/K₂)_E` (L1 with 3.2.15 generic), whose image lies in `V`. It lands in
+the generic locus because it factors through the generic fibre. -/
+def ShimuraGenericData.ofTowerOpen (ϕ : Γ₁ →* Γ) (U : C.model.Opens)
+    (hUc : IsClosed (U : Set C.model))
+    (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
+    (K₁ : CompactOpenSubgroup Γ₁) (K₂ : CompactOpenSubgroup Γ) (π : Γ(baseScheme O, ⊤))
+    (hπ : π ≠ 0) (hs : Function.Surjective (C.levels K₂).proj)
+    {S₁ M₁ : Scheme.{0}} {f₁ : M₁ ⟶ S₁} {ρ₁ : HeckeAction Γ₁ f₁} (D₁ : FiniteLevelSystem ρ₁)
+    (hlim₁ : IsLimitOfAllLevels D₁)
+    (hfin₁ : ∀ ⦃H H' : CompactOpenSubgroup Γ₁⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsFinite (D₁.transition h))
+    (hX : M₁ ⟶ (U : Scheme)) [IsOpenImmersion hX]
+    (hσ : ∀ k, TowerInvariants.σT (ρ := ρ₁) K₁ k ≫ hX =
+      hX ≫ GeometricLevelQuotient.τ (restrictActionVia C.action ϕ U hU) K₁.toSubgroup k)
+    (hXη : (U.ι ≫ C.structureMorphism) ⁻¹ᵁ (baseScheme O).basicOpen π ≤ hX.opensRange)
+    (g : (D₁ K₁).Q ⟶ genericFibre (C.levels K₂).structMor) [IsOpenImmersion g]
+    (hV : Set.range (g ≫ genericFibreProj (C.levels K₂).structMor).base ⊆
+      Set.range (V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+        (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+        (C.levels K₂).isQuotient).ι.base)
+    (hg : (D₁ K₁).proj ≫ g ≫ genericFibreProj (C.levels K₂).structMor =
+      hX ≫ U.ι ≫ (C.levels K₂).proj) :
+    ShimuraGenericData C ϕ U hUc hU K₁ K₂ π :=
+  haveI : IsOpenImmersion (genericInclusion O) := genericInclusion_isOpenImmersion O
+  haveI : IsOpenImmersion (genericFibreProj (C.levels K₂).structMor) := by
+    show IsOpenImmersion (pullback.fst _ (genericInclusion O)); infer_instance
+  let Vo := V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+    (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+    (C.levels K₂).isQuotient
+  let j : (D₁ K₁).Q ⟶ (Vo : Scheme) :=
+    IsOpenImmersion.lift Vo.ι (g ≫ genericFibreProj (C.levels K₂).structMor) hV
+  have hj : j ≫ Vo.ι = g ≫ genericFibreProj (C.levels K₂).structMor := IsOpenImmersion.lift_fac _ _ _
+  haveI : IsOpenImmersion (j ≫ Vo.ι) := by rw [hj]; infer_instance
+  haveI : IsOpenImmersion j := IsOpenImmersion.of_comp j Vo.ι
+  ShimuraGenericData.ofTowerGeneric C ϕ U hUc hU K₁ K₂ π hs D₁ hlim₁ hfin₁ hX j
+    (by
+      rw [← cancel_mono Vo.ι, Category.assoc, hj, hg, Category.assoc, qU_ι])
+    hσ hXη
+    (by
+      rintro _ ⟨z, rfl⟩
+      have hm : j ≫ Vo.ι ≫ (C.levels K₂).structMor =
+          g ≫ pullback.snd (C.levels K₂).structMor (genericInclusion O) ≫ genericInclusion O := by
+        rw [← Category.assoc, hj, Category.assoc, genericFibreProj]
+        exact congrArg (g ≫ ·) pullback.condition
+      change (j ≫ Vo.ι ≫ (C.levels K₂).structMor) z ∈ (baseScheme O).basicOpen π
+      rw [hm, Scheme.Hom.comp_apply]
+      exact range_genericInclusion_le_basicOpen O π hπ ⟨_, rfl⟩)
 
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
