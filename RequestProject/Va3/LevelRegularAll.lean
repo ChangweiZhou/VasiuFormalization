@@ -233,4 +233,42 @@ theorem levelRegular_of_finite (K : CompactOpenSubgroup Γ) : LevelRegular C K :
     obtain ⟨z, rfl⟩ := hreg'.surj x
     exact ⟨z, by show p z = t (p' z); rw [← Scheme.Hom.comp_apply, hpt]⟩
 
+variable {Γ₁ : Type} [Group Γ₁] [TopologicalSpace Γ₁] [IsTopologicalGroup Γ₁]
+  [TotallyDisconnectedSpace Γ₁]
+
+include hfin in
+/-- **Goodness from the generic-fibre data alone**, when the transitions of `C` are finite: no
+regularity input on the levels. -/
+theorem hgood_of_shimura_finite (ϕ : Γ₁ →* Γ) (hϕ : Continuous ϕ) (U : C.model.Opens)
+    (hUc : IsClosed (U : Set C.model))
+    (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
+    (π : Γ(baseScheme O, ⊤)) (hπ : IsRegular π)
+    (hdata : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
+      K₁.toSubgroup.map ϕ ≤ K₂.toSubgroup ∧ Nonempty (ShimuraGenericData C ϕ U hUc hU K₁ K₂ π)) :
+    ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
+      FiniteLevel.InducedQuotient.IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup :=
+  hgood_of_shimura C ϕ hϕ U hUc hU π hπ fun K₁ =>
+    let ⟨K₂, hK, hd⟩ := hdata K₁
+    ⟨K₂, levelRegular_of_finite C hfin K₂, hK, hd⟩
+
+/-- **Va3 Lemma 6.2.3, direction 1**, for a full model `C` with finite transitions (Va3 3.2.3 2)):
+the only inputs on goodness are the generic-fibre data (L1), (L2), (L6'') at each level. -/
+def inducedFullModel_of_shimura_finite (ϕ : Γ₁ →* Γ) (U : C.model.Opens)
+    (hUc : IsClosed (U : Set C.model))
+    (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
+    (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
+    (π : Γ(baseScheme O, ⊤)) (hπ : IsRegular π)
+    (hdata : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
+      K₁.toSubgroup.map ϕ ≤ K₂.toSubgroup ∧ Nonempty (ShimuraGenericData C ϕ U hUc hU K₁ K₂ π))
+    (hϕ : Continuous ϕ)
+    (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
+    (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →
+      K₂.toSubgroup.comap ϕ ≤ base₁.toSubgroup)
+    (genericDense : ∀ {Y : Scheme.{0}} (fY : Y ⟶ baseScheme O),
+      T.IsHealthyRegular fY → DenseRange (genericFibreProj fY).base)
+    (hsurj : Surjective (U.ι ≫ C.structureMorphism)) :
+    FullPrimeToPSourceConclusion Γ₁ T :=
+  inducedFullModel' C ϕ U hUc hU base₁ hbase
+    (hgood_of_shimura_finite C hfin ϕ hϕ U hUc hU π hπ hdata) hϕ hprop hbase' genericDense hsurj
+
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
