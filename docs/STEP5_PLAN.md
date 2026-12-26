@@ -791,3 +791,14 @@ input, so it stays after (1) and (2).
   (proved from inputs in Va3NormalFlatClopenExtensionFromInputs): a decomposition of the generic fibre of a healthy
   regular Y as a coproduct extends to a clopen cover of Y. With the open and closed g : Sh_{K₁}(G₁) → (M/K₂)_E,
   (M/K₂)_E = image(g) ⨿ complement, so V_{K₁} := the extended open of the image piece (K₂ ≤ H₀, smooth level).
+- 16:25 UTC repair, Lean design fixed (supersedes D1's "limit" wording; Mathlib has no existence of limits of
+  schemes with affine transitions, only API in AffineTransitionLimit):
+  (A1) for a directed family of clopen W_i of X: X' := (⨆ ker W_i.ι).subscheme (Mathlib IdealSheafData, sup is
+       pointwise on affine opens); g : Z ⟶ X factors through X' iff range g ⊆ W_i for all i
+       (IsClosedImmersion.lift, ker_subschemeι).
+  (A2) X π-torsion-free on affines ⇒ X' too (directed sup of ideals = union; each W_i a direct factor).
+  (A3) the Γ₁-action restricts when the family is ϕ(Γ₁)-stable.
+  (B)  apply with X = M, W = π_{K₂}^{-1}(V_{K₁,K₂}) over admissible pairs; levels V_{K₁}; q : M' → V_{K₁}
+       IsGeometric: integral (closed in M, π integral), surjective (closed image ⊇ generic fibre, V flat),
+       sections injective (reduced), open stabilisers (closed immersion: sections are quotients of M's, which
+       come from finite levels), invariant sections (generic: M'_η ≅ Sh(G₁)/H_{1,p}, then π-normality of V).
