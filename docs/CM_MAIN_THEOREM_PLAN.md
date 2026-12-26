@@ -236,3 +236,10 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
   (f) Chebotarev (TauCeti Density/Chebotarev) to reach every σ|_{B(E[N])}; idele bookkeeping
       (TauCeti ringClassArtinEquiv_ringClassIdeleQuotient, finiteIdeleArtinMap); route 1 for
       non-maximal orders; constants c (roots of unity) fixed on E[N], N ≥ 3.
+- (Dec 26 ~21:00 UTC) CORRECTION to (e): compatibility is only for prime-to-p torsion, so do not use
+  red λP on ker λ ⊂ E[p]. Instead: ι~(α) = μ̃∘F is inseparable ⇒ diffCoeff(ι~ α) = 0 ⇒ α ∈ 𝔭 := 𝔓 ∩ O_E;
+  N(α) = p·d, (α) = 𝔭·𝔡, 𝔭̄ ∤ (α); deg λ = p, ker λ = p-part of ker[α] = E[𝔭] ⇒ σE_𝔞 ≅ E_{𝔭⁻¹𝔞}.
+  NEW LEMMA (v') needed explicitly: diffCoeff commutes with reduction, diffCoeff(ι~ α) =
+  residue(diffCoeff ι(α)) = α mod 𝔓 (Vélu isogenies are normalised, the reduced variable change has
+  u reduced). exists_reduced_endomorphism_compat only gives that diffCoeff ψ̃ is a root of
+  X² − bX + c mod p; without (v') 𝔭 and 𝔭̄ (the sign) could be swapped.
