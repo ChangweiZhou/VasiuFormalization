@@ -718,3 +718,10 @@ input, so it stays after (1) and (2).
   `adelicDoubleQuotientMapOfHom_eq_of_forall_away`: hinf replaced by (h1) φ⁻¹(⨅𝒦) = H₁ and (h2) ρ(⨅𝒦) ⊆ φ(G₁(A'))
   for ρ : 𝔸_f → A' with ℚ ↪ A'. Next: thread it through exists_closedImmersion_remark3214Hom (Remark3214Tower)
   and remark3215_generic_of_inputs as `_away` variants, then (c).
+- 17:25 UTC: Va3/Remark3214TowerAway.lean `exists_closedImmersion_remark3214Hom_away` and
+  Va3/Remark3215GenericFamily.lean `remark3215_generic_of_family` (standard axioms): 3.2.14 / 3.2.15 generic for
+  a GIVEN family 𝒦 with (h1), (h2); the level found is a member of the family. main 2c293fb (full build 37,837).
+  Next (c): with P₂ : PrimeToPShimuraTower and the prime-to-p family 𝒦' of exists_primeToPLevelFamily, take
+  𝒦 i := P₂.level (𝒦' i); prove (h1), (h2) from a product form of the level maps (new fields:
+  P.level K = H_p × K, i.e. comap along f and restriction away from p), then g := P₁.levelIso ≫ remark3214Hom ≫
+  (T3)⁻¹ and ShimuraGenericData.ofTowerOpen.
