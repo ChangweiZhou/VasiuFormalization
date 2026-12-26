@@ -897,3 +897,15 @@ Sh_{K₁}(G₁) with the generic part of V K₁; proj_jV is the square); (b) GL2
   are quotients. Route: GeometricLevelQuotient conditions are local on the target, so they restrict to
   the generic open once they hold for the GL2 levels (invariant sections via qU_exists_app_of_isGood +
   isGood_id). Recorded; the on-paper G₁ × G_m check covers consistency of every hypothesis meanwhile.
+- 2026-12-27 ~00:40 UTC GL2 NON-VACUITY DONE (c8fe8d4, standard axioms):
+  * Va3/QuotientRestrictOpen: a geometric level quotient restricted to the preimage of an open D
+    (reduced) is a level quotient (sections transported along U.ι.appLE, equivariant, r_app).
+  * Va3/QuotientSurjective: a quasi-compact level quotient has dense image (descend toImage).
+  * Va3/SelfInputs: for ANY full model C with finite transitions, ϕ = id, N = generic fibre,
+    DN K = generic part of C/K, embedding K₂ = K₁: `selfInputs`, and the closed piece is all of C
+    (Vset = univ by flat density + surjective projections) so `surjective_structureMorphism`;
+    `selfFullModel` = closedPieceFullModel with every hypothesis but genericDense proved.
+  * Va3/RestrictToBase: C with the acting group cut down to H₀; all transitions finite.
+  * Va3/ModularClosedPieceCheck.modularClosedPieceFullModel: the GL2 tower (p ≥ 5, smooth test
+    class), every hypothesis proved (genericDense from smoothness). Direction 1 of 6.2.3 is non-vacuous.
+  6.2.3 direction 1 is DONE relative to the stated Shimura inputs; transfer item 6 waits on OPEN-10.
