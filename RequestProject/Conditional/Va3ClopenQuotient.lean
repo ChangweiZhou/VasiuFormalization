@@ -196,7 +196,90 @@ def pc : (compl U hUc : Scheme) ⟶ (Vc ρ H U hUc hU hπ : Scheme) :=
 @[reassoc] theorem pc_ι : pc ρ H U hUc hU hπ ≫ (Vc ρ H U hUc hU hπ).ι = (compl U hUc).ι ≫ π :=
   IsOpenImmersion.lift_fac _ _ _
 
+/-- **The restricted quotient.** `p : U → V` is a categorical quotient of `U` by the
+restricted action of `H`. -/
+theorem isQuotient_p : IsFiniteLevelQuotient (restrictAction ρ H U hU) ⊤ (p ρ H U hUc hU hπ) where
+  invariant γ _ := by
+    rw [← cancel_mono (V ρ H U hUc hU hπ).ι, Category.assoc, p_ι, ← Category.assoc,
+      restrictAction_ι, Category.assoc, hπ.invariant γ.1 γ.2]
+  universal T g hg := by
+    have hgH : ∀ γ : H, restrictHom ρ H U hU γ.2 ≫ g = g := fun γ => hg γ trivial
+    let G : M ⟶ T ⨿ Q := (isColimitM U hUc).desc
+      (BinaryCofan.mk (g ≫ coprod.inl) ((compl U hUc).ι ≫ π ≫ coprod.inr))
+    have hGU : U.ι ≫ G = g ≫ coprod.inl := (isColimitM U hUc).fac _ ⟨.left⟩
+    have hGc : (compl U hUc).ι ≫ G = (compl U hUc).ι ≫ π ≫ coprod.inr :=
+      (isColimitM U hUc).fac _ ⟨.right⟩
+    have hGinv : ∀ γ ∈ H, (ρ γ).toHom ≫ G = G := by
+      intro γ hγ
+      apply BinaryCofan.IsColimit.hom_ext (isColimitM U hUc)
+      · change U.ι ≫ _ = U.ι ≫ _
+        rw [← Category.assoc, ← restrictHom_ι ρ H U hU hγ, Category.assoc, hGU,
+          ← Category.assoc, hgH ⟨γ, hγ⟩]
+      · change (compl U hUc).ι ≫ _ = (compl U hUc).ι ≫ _
+        rw [← Category.assoc, ← restrictHom_ι ρ H (compl U hUc) (compl_stable ρ H U hUc hU) hγ,
+          Category.assoc, hGc, ← Category.assoc, ← Category.assoc,
+          restrictHom_ι ρ H (compl U hUc) (compl_stable ρ H U hUc hU) hγ]
+        simp only [Category.assoc, reassoc_of% (hπ.invariant γ hγ)]
+    let h : Q ⟶ T ⨿ Q := hπ.desc G hGinv
+    have hπh : π ≫ h = G := hπ.proj_desc _ _
+    let m : T ⨿ Q ⟶ (⊤_ Scheme.{u}) ⨿ (⊤_ Scheme.{u}) :=
+      coprod.map (terminal.from T) (terminal.from Q)
+    have hm : h ≫ m = e ρ H U hUc hU hπ := by
+      apply hπ.hom_ext
+      rw [← Category.assoc, hπh, π_e]
+      apply BinaryCofan.IsColimit.hom_ext (isColimitM U hUc)
+      · change U.ι ≫ _ = U.ι ≫ _
+        rw [← Category.assoc, hGU, U_indicator, Category.assoc, coprod.inl_map, ← Category.assoc,
+          terminal.comp_from]
+      · change (compl U hUc).ι ≫ _ = (compl U hUc).ι ≫ _
+        rw [← Category.assoc, hGc, compl_indicator, Category.assoc, Category.assoc,
+          coprod.inr_map, ← Category.assoc, ← Category.assoc, terminal.comp_from]
+    have hrange : Set.range ((V ρ H U hUc hU hπ).ι ≫ h).base ⊆
+        Set.range (coprod.inl : T ⟶ T ⨿ Q).base := by
+      rintro _ ⟨z, rfl⟩
+      have hz : e ρ H U hUc hU hπ ((V ρ H U hUc hU hπ).ι z) ∈
+          Set.range (coprod.inl : ⊤_ Scheme.{u} ⟶ _).base := by
+        have : (V ρ H U hUc hU hπ).ι z ∈ ((V ρ H U hUc hU hπ : Q.Opens) : Set Q) := by
+          rw [← Scheme.Opens.range_ι]; exact ⟨z, rfl⟩
+        exact this
+      have hcov : h ((V ρ H U hUc hU hπ).ι z) ∈ Set.range (coprod.inl : T ⟶ T ⨿ Q).base ∪
+          Set.range (coprod.inr : Q ⟶ T ⨿ Q).base := by
+        rw [(isCompl_range_inl_inr T Q).codisjoint.eq_top]; trivial
+      rcases hcov with hl | ⟨y, hy⟩
+      · exact hl
+      · exfalso
+        rw [← hm, Scheme.Hom.comp_apply, ← hy, ← Scheme.Hom.comp_apply, coprod.inr_map,
+          Scheme.Hom.comp_apply] at hz
+        exact Set.disjoint_iff.mp (isCompl_range_inl_inr (⊤_ Scheme.{u}) (⊤_ Scheme.{u})).disjoint
+          ⟨hz, ⟨_, rfl⟩⟩
+    let r : (V ρ H U hUc hU hπ : Scheme) ⟶ T := IsOpenImmersion.lift coprod.inl _ hrange
+    have hr : r ≫ coprod.inl = (V ρ H U hUc hU hπ).ι ≫ h := IsOpenImmersion.lift_fac _ _ _
+    refine ⟨r, ?_, ?_⟩
+    · change p ρ H U hUc hU hπ ≫ r = g
+      rw [← cancel_mono (coprod.inl : T ⟶ T ⨿ Q), Category.assoc, hr, p_ι_assoc, hπh, hGU]
+    · intro r' hr'
+      let h' : Q ⟶ T ⨿ Q := (isColimitQ ρ H U hUc hU hπ).desc
+        (BinaryCofan.mk (r' ≫ coprod.inl) ((Vc ρ H U hUc hU hπ).ι ≫ coprod.inr))
+      have hV' : (V ρ H U hUc hU hπ).ι ≫ h' = r' ≫ coprod.inl :=
+        (isColimitQ ρ H U hUc hU hπ).fac _ ⟨.left⟩
+      have hVc' : (Vc ρ H U hUc hU hπ).ι ≫ h' = (Vc ρ H U hUc hU hπ).ι ≫ coprod.inr :=
+        (isColimitQ ρ H U hUc hU hπ).fac _ ⟨.right⟩
+      have hh' : h' = h := by
+        apply hπ.hom_ext
+        rw [hπh]
+        apply BinaryCofan.IsColimit.hom_ext (isColimitM U hUc)
+        · change U.ι ≫ _ = U.ι ≫ _
+          rw [hGU, ← Category.assoc, ← p_ι ρ H U hUc hU hπ, Category.assoc, hV',
+            ← Category.assoc, hr']
+        · change (compl U hUc).ι ≫ _ = (compl U hUc).ι ≫ _
+          rw [hGc, ← Category.assoc, ← pc_ι ρ H U hUc hU hπ, Category.assoc, hVc',
+            ← Category.assoc, pc_ι, Category.assoc]
+      rw [← cancel_mono (coprod.inl : T ⟶ T ⨿ Q), hr, ← hV', hh']
+
 end VasiuICM.FiniteLevel.ClopenQuotient
+
+#print axioms VasiuICM.FiniteLevel.ClopenQuotient.isQuotient_p
+
 
 
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.restrictAction
