@@ -256,3 +256,10 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
 - Stopped after (v'), commit 5951829 on step0/lean-4.37-tauceti; full build of that head was started and stopped, not merged (main still 9ce9a41).
 - Exact next lemma: number-field version of the reduced action at a good prime 𝔓 over split p: ι~ : O →+* End(Ẽ) with diffCoeff(ι~ α) = α mod 𝔓, via adicCompletion (TauCeti isNonarchimedeanLocalField_adicCompletion), a variable change to good reduction, exists_reduced_endomorphism_compat for α₀, exists_integral_root_residue.
 - α₀ must have both N(α₀) and Tr(α₀) prime to p (replace α₀ by α₀ + n), else 𝔭 and 𝔭̄ can swap.
+
+## 2026-12-30 02:10 UTC: resumed; reduced action at a good prime DONE
+- main fast-forwarded to 69a845e after a green full build (38,149 jobs).
+- New file RequestProject/Bridge/CMReducedActionLocal.lean (standard axioms): conjVC (conjugation by a variable change, a ring hom End W →+* End (C•W), keeps diffCoeff), diffCoeff_map, diffCoeff_quadratic, isElliptic_integralModel_of_hasGoodReduction,
+  exists_reduced_endomorphism_diffCoeff (local field K, good reduction after C, 2,b,c units mod p) and
+  exists_reduced_endomorphism_diffCoeff_numberField (F number field, place v, φ over F): ψ_res quadratic, and diffCoeff ψ_res = residue of the image of diffCoeff φ.
+- NEXT: (b)-(d) the λ : E → σE step. First: two-curve analytic descent (Hom(E_𝔞, E_𝔟) over a common number field B, compatible with ℂ), then μ ∈ Hom(σE, E) of degree prime to p, μ̃∘F ∈ End(Ẽ) = image of O_E (surjective_of_isOrdinary), factor [α] = μ∘λ.

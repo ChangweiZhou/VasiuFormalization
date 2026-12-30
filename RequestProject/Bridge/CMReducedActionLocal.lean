@@ -1,4 +1,6 @@
 import RequestProject.Bridge.PaperLibVeluIsogeny
+import RequestProject.Bridge.TauCetiGoodReduction
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 
 /-!
 # The reduced CM action at a good place, with the right differential coefficient
@@ -180,5 +182,51 @@ theorem exists_reduced_endomorphism_diffCoeff.{u}
     k1, k2, k3, k4, k5, k6, k7, k8, ψ', ψ_res, hψ', hquad, htor, a, ha.trans hdc, hr⟩
 
 end Local
+
+section NumberField
+
+open IsDedekindDomain NumberField
+
+set_option maxHeartbeats 1600000 in
+/-- **The reduced CM endomorphism at a good prime of a number field.** For `v` a finite place of
+`F` at which `W` has good reduction after a change of variables `C` over `F_v`, and `2`, `b`, `c`
+units mod `v`, the reduction of `φ` over an unramified tower of `F_v` satisfies the same
+quadratic relation, is compatible with reduction on prime-to-`p` torsion, and acts on the
+invariant differential by the residue of the image of `diffCoeff φ ∈ F`. -/
+theorem exists_reduced_endomorphism_diffCoeff_numberField
+    {F : Type} [Field F] [NumberField F] (W : WeierstrassCurve F) [W.IsElliptic]
+    (v : HeightOneSpectrum (𝓞 F)) (C : VariableChange (v.adicCompletion F))
+    [hg : (C • W.baseChange (v.adicCompletion F)).HasGoodReduction 𝒪[v.adicCompletion F]]
+    {b c : ℤ} (hdisc : b ^ 2 - 4 * c < 0) (hNk : (c.natAbs : 𝓀[v.adicCompletion F]) ≠ 0)
+    (h2k : (2 : 𝓀[v.adicCompletion F]) ≠ 0) (hbk : (b : 𝓀[v.adicCompletion F]) ≠ 0)
+    (φ : Hom W.toAffine W.toAffine) (hφ : φ ^ 2 - b • φ + c • 1 = 0) :
+    haveI : Finite (𝓞 F ⧸ v.asIdeal) := Ring.HasFiniteQuotients.finiteQuotient v.ne_bot
+    ∃ (L : Type) (_ : Field L) (_ : ValuativeRel L) (_ : TopologicalSpace L)
+      (_ : IsNonarchimedeanLocalField L) (_ : Algebra (v.adicCompletion F) L)
+      (_ : ValuativeExtension (v.adicCompletion F) L)
+      (_ : IsUnramified (v.adicCompletion F) L) (_ : DecidableEq L) (_ : DecidableEq 𝓀[L])
+      (L' : Type) (_ : Field L') (_ : ValuativeRel L') (_ : TopologicalSpace L')
+      (_ : IsNonarchimedeanLocalField L') (_ : Algebra L L') (_ : ValuativeExtension L L')
+      (_ : IsUnramified L L') (_ : DecidableEq L') (_ : DecidableEq 𝓀[L'])
+      (_ : ((((C • W.baseChange (v.adicCompletion F))⁄L)⁄L').reduction 𝒪[L']).IsElliptic)
+      (ψ_res : Hom ((((C • W.baseChange (v.adicCompletion F))⁄L)⁄L').reduction 𝒪[L']).toAffine
+        ((((C • W.baseChange (v.adicCompletion F))⁄L)⁄L').reduction 𝒪[L']).toAffine),
+      ψ_res ^ 2 - b • ψ_res + c • 1 = 0 ∧
+      ∃ a : 𝒪[L'], (a : L') =
+          algebraMap L L' (algebraMap (v.adicCompletion F) L (algebraMap F _ (diffCoeff φ))) ∧
+        diffCoeff ψ_res = IsLocalRing.residue 𝒪[L'] a := by
+  haveI : Finite (𝓞 F ⧸ v.asIdeal) := Ring.HasFiniteQuotients.finiteQuotient v.ne_bot
+  obtain ⟨L, i1, i2, i3, i4, i5, i6, i7, i8, i9, L', j1, j2, j3, j4, j5, j6, j7, j8, j9,
+      k1, k2, k3, k4, k5, k6, k7, k8, ψ', ψ_res, -, hquad, -, a, ha, hr⟩ :=
+    exists_reduced_endomorphism_diffCoeff (W.baseChange (v.adicCompletion F)) C hdisc hNk h2k hbk
+      (φ.map (algebraMap F (v.adicCompletion F)))
+      (map_quadratic_relation hφ (algebraMap F (v.adicCompletion F)))
+  refine ⟨L, i1, i2, i3, i4, i5, i6, i7, i8, i9, L', j1, j2, j3, j4, j5, j6, j7, j8, j9,
+    k7, ψ_res, hquad, a, ?_, hr⟩
+  rw [ha]
+  exact congrArg (fun x ↦ algebraMap L L' (algebraMap (v.adicCompletion F) L x))
+    (diffCoeff_map (algebraMap F (v.adicCompletion F)) φ)
+
+end NumberField
 
 end VasiuICM.CMReducedLocal
