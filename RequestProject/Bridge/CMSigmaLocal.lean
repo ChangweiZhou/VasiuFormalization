@@ -1,4 +1,4 @@
-import RequestProject.Bridge.CMCommonField
+import RequestProject.Bridge.CMKillsOmega
 
 /-!
 # `μ ∘ σ = a + e φ` on prime-to-`p` torsion over one local field (CM-4e (b)-(c))
@@ -19,6 +19,28 @@ namespace VasiuICM.TauCetiBridge.SigmaLocal
 
 open CommonField
 
+/-- **The degree of `a + e ψ`** for `ψ² - b ψ + c = 0`, `b² < 4c`, is the norm `a² + abe + ce²`. -/
+theorem degree_lin {F : Type*} [Field F] {V : WeierstrassCurve.Affine F} [V.IsElliptic] {b c : ℤ}
+    (hdisc : b ^ 2 - 4 * c < 0) (ψ : Hom V V) (hψ : ψ ^ 2 - b • ψ + c • 1 = 0) (a e : ℤ) :
+    ((a • (1 : Hom V V) + e • ψ).degree : ℤ) = a ^ 2 + a * b * e + c * e ^ 2 := by
+  rcases eq_or_ne e 0 with rfl | he
+  · rw [zero_smul, add_zero, Hom.degree_zsmul, Hom.one_def, Hom.degree_id]
+    push_cast; rw [sq_abs]; ring
+  have hq : (a • (1 : Hom V V) + e • ψ) ^ 2 - (2 * a + e * b) • (a • (1 : Hom V V) + e • ψ) +
+      (a ^ 2 + a * b * e + c * e ^ 2) • (1 : Hom V V) = 0 := by
+    have : (a • (1 : Hom V V) + e • ψ) ^ 2 - (2 * a + e * b) • (a • (1 : Hom V V) + e • ψ) +
+        (a ^ 2 + a * b * e + c * e ^ 2) • (1 : Hom V V) = (e ^ 2) • (ψ ^ 2 - b • ψ + c • 1) := by
+      simp only [sq, add_mul, mul_add, smul_mul_assoc, mul_smul_comm, one_mul, mul_one]
+      module
+    rw [this, hψ, smul_zero]
+  have hdisc' : (2 * a + e * b) ^ 2 - 4 * (a ^ 2 + a * b * e + c * e ^ 2) < 0 := by
+    have : (2 * a + e * b) ^ 2 - 4 * (a ^ 2 + a * b * e + c * e ^ 2) = e ^ 2 * (b ^ 2 - 4 * c) := by
+      ring
+    rw [this]; exact mul_neg_of_pos_of_neg (by positivity) hdisc
+  have hpos : 0 < a ^ 2 + a * b * e + c * e ^ 2 := by nlinarith [sq_nonneg (2 * a + e * b)]
+  rw [(TauCeti.VeluPointMap.degree_eq_of_quadratic hdisc' _ hq).1]
+  exact Int.natAbs_of_nonneg hpos.le
+
 theorem exists_mu_sigma_eq_local.{u} {K : Type u} [Field K] [ValuativeRel K] [TopologicalSpace K]
     [IsNonarchimedeanLocalField K] [DecidableEq K] [DecidableEq 𝓀[K]]
     (W : WeierstrassCurve K) [W.IsElliptic] [IsMinimal 𝒪[K] W] [(integralModel 𝒪[K] W).IsElliptic]
@@ -30,16 +52,19 @@ theorem exists_mu_sigma_eq_local.{u} {K : Type u} [Field K] [ValuativeRel K] [To
     {E : Type*} [Field E] [NumberField E]
     (hE : Module.finrank ℚ E = 2) (pb : PowerBasis ℤ (𝓞 E)) {b c : ℤ}
     (hdisc : b ^ 2 - 4 * c < 0) (hθ : pb.gen ^ 2 - b * pb.gen + c = 0)
-    (hc : (c.natAbs : 𝓀[K]) ≠ 0) (h2k : (2 : 𝓀[K]) ≠ 0) (r : ℤ)
+    (hc : (c.natAbs : 𝓀[K]) ≠ 0) (h2k : (2 : 𝓀[K]) ≠ 0) (hbk : (b : 𝓀[K]) ≠ 0) (r : ℤ)
     (hr : ((r ^ 2 - b * r + c : ℤ) : 𝓀[K]) = 0) (hd : ((2 * r - b : ℤ) : 𝓀[K]) ≠ 0)
     (φ : Hom W.toAffine W.toAffine) (hφ : φ ^ 2 - b • φ + c • 1 = 0)
     (μ : Isogeny (W.map (σ : K →+* K)).toAffine W.toAffine) (hμ : (μ.degree : 𝓀[K]) ≠ 0) :
-    ∃ a e : ℤ, ∀ (Q : W.toAffine.Point) (n : ℕ), (n : 𝓀[K]) ≠ 0 → n • Q = 0 →
+    ∃ a e : ℤ, a ^ 2 + a * b * e + c * e ^ 2 = p * μ.degree ∧
+      (∀ a0 : 𝒪[K], (a0 : K) = diffCoeff φ →
+        ((a : 𝓀[K]) + e * IsLocalRing.residue 𝒪[K] a0 = 0)) ∧
+      ∀ (Q : W.toAffine.Point) (n : ℕ), (n : 𝓀[K]) ≠ 0 → n • Q = 0 →
       (Hom.ofIsogeny μ).pointMap (Q.mapAlong (σ : K →+* K) (σ : K →+* K).injective) =
         a • Q + e • φ.pointMap Q := by
   classical
   obtain ⟨L, _, _, _, _, _, _, _, _, _, L', _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _,
-    ψ', ψr, hψ', hψq, hψc, -⟩ := VasiuICM.PaperLibVelu.exists_reduced_endomorphism_compat W hdisc hc h2k φ hφ
+    ψ', ψr, hψ', hψq, hψc, u, hu, hsq1, hsq2⟩ := VasiuICM.PaperLibVelu.exists_reduced_endomorphism_compat W hdisc hc h2k φ hφ
   let μH : Hom (((W.map (σ : K →+* K))⁄L)⁄L').toAffine ((W⁄L)⁄L').toAffine :=
     ((Hom.ofIsogeny μ).map (algebraMap K L)).map (algebraMap L L')
   have hμ0 : (Hom.ofIsogeny μ) ≠ 0 := by
@@ -131,7 +156,62 @@ theorem exists_mu_sigma_eq_local.{u} {K : Type u} [Field K] [ValuativeRel K] [To
     (by rintro _ ⟨Q, n, hn, hQ, rfl⟩; exact hψT Q n hn hQ)
     (by rintro _ ⟨Q, n, hn, hQ, rfl⟩; rw [hs]; exact hμT Q n hn hQ)
     (by rintro _ ⟨Q, n, hn, hQ, rfl⟩; rw [hs]; exact hFT Q)
-  refine ⟨a, e, fun Q n hn hQ ↦ hfW ?_⟩
+  refine ⟨a, e, ?_, ?_, fun Q n hn hQ ↦ hfW ?_⟩
+  · -- the norm of `β = a + e θ` is the degree of `μ̃ ∘ F`
+    have h1 := congrArg Hom.degree hcompT
+    rw [Hom.degree_comp, hμrdeg] at h1
+    have hFT : FT.degree = p := by
+      simp only [FT, up2, KillsOmega.degree_up, KillsOmega.degree_frobRed]
+    rw [hFT] at h1
+    have h2 := degree_lin hdisc _ (up2_quadratic (L := M) (L' := M') X0 hψq) a e
+    rw [← h1] at h2
+    push_cast at h2
+    linarith
+  · -- `β` lies in the prime below the place: `μ̃ ∘ F` kills the invariant differential
+    intro a0 ha0
+    have hkT : KillsOmega.Kills FT :=
+      KillsOmega.kills_up _ _ _ (KillsOmega.kills_up _ _ _ (KillsOmega.kills_up _ _ _
+        (KillsOmega.kills_up _ _ _ (KillsOmega.kills_frobRed σ hσ W p hfrob))))
+    have h0 : diffCoeff (μr.comp FT) = 0 :=
+      KillsOmega.diffCoeff_eq_zero_of_kills (KillsOmega.kills_comp μr FT hkT)
+    rw [hcompT] at h0
+    have hlin : diffCoeff (a • (1 : Hom _ _) + e • (up2 (L := M) (L' := M') X0 X0 ψr)) =
+        a + e * diffCoeff (up2 (L := M) (L' := M') X0 X0 ψr) := by
+      rw [← diffCoeffRingHom_apply, map_add, map_zsmul, map_zsmul, map_one,
+        diffCoeffRingHom_apply, zsmul_eq_mul, zsmul_eq_mul, mul_one]
+    have hup : diffCoeff (up2 (L := M) (L' := M') X0 X0 ψr) =
+        algebraMap 𝓀[M] 𝓀[M'] (algebraMap 𝓀[L'] 𝓀[M] (diffCoeff ψr)) := by
+      rw [up2, KillsOmega.diffCoeff_up, KillsOmega.diffCoeff_up]
+    -- the differential coefficient of `ψ̃` is the residue of that of `φ`
+    have hdc : diffCoeff ψ' = algebraMap L L' (algebraMap K L (diffCoeff φ)) := by
+      rw [hψ']; exact VasiuICM.CMReducedLocal.diffCoeff_map _ φ
+    have hqa : diffCoeff ψ' ^ 2 - b * diffCoeff ψ' + c = 0 := by
+      rw [hψ']
+      exact VasiuICM.CMReducedLocal.diffCoeff_quadratic
+        (TauCeti.VeluPointMap.map_quadratic_relation hφ _)
+    have hqr := VasiuICM.CMReducedLocal.diffCoeff_quadratic hψq
+    have h2L' : (2 : 𝓀[L']) ≠ 0 := by
+      rw [← map_ofNat ((algebraMap 𝓀[L] 𝓀[L']).comp (algebraMap 𝓀[K] 𝓀[L])) 2]
+      exact (map_ne_zero_iff _ hf2).2 h2k
+    have hbL' : (b : 𝓀[L']) ≠ 0 := by
+      rw [← map_intCast ((algebraMap 𝓀[L] 𝓀[L']).comp (algebraMap 𝓀[K] 𝓀[L])) b]
+      exact (map_ne_zero_iff _ hf2).2 hbk
+    obtain ⟨a0', ha0', hres⟩ :=
+      VasiuICM.PaperLibVelu.exists_integral_root_residue hu hsq1 hsq2 hqa hqr h2L' hbL'
+    have ha0'' : a0' = algebraMap 𝒪[L] 𝒪[L'] (algebraMap 𝒪[K] 𝒪[L] a0) := by
+      apply Subtype.ext
+      rw [ha0', hdc, ← ha0]
+      have e1 := RingHom.congr_fun (algebraMap_comp_algebraMap_integerRing (K := L) (L := L'))
+        (algebraMap 𝒪[K] 𝒪[L] a0)
+      have e2 := RingHom.congr_fun (algebraMap_comp_algebraMap_integerRing (K := K) (L := L)) a0
+      simp only [RingHom.comp_apply] at e1 e2
+      exact (congrArg (algebraMap L L') e2.symm).trans e1.symm
+    rw [hlin, hup, hres, ha0'', ← IsLocalRing.ResidueField.algebraMap_residue,
+      ← IsLocalRing.ResidueField.algebraMap_residue] at h0
+    have h4 : f4 ((a : 𝓀[K]) + e * IsLocalRing.residue 𝒪[K] a0) = 0 := by
+      rw [map_add, map_mul, map_intCast, map_intCast]
+      exact h0
+    exact (map_eq_zero_iff f4 hf4).1 h4
   have key := hae (fW Q) ⟨Q, n, hn, hQ, rfl⟩ n (hnat n hn) (htorW Q n hQ)
     (by rw [hs]; exact htorS Q n hQ)
   rw [hs] at key
