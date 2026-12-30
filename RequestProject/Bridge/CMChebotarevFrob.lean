@@ -1,6 +1,8 @@
 import RequestProject.Bridge.CMFrobeniusPremises
 import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.RamificationIndex
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 
 /-!
 # A Frobenius over `ℚ` fixing `E` is a Frobenius over `E`
@@ -14,6 +16,7 @@ by `y ↦ y^p`), and `σ` is also an arithmetic Frobenius at `Q` over `E`. This 
 set_option backward.isDefEq.respectTransparency true
 
 open IsDedekindDomain NumberField Polynomial
+open scoped WithZero AdicCompletionExtension
 
 namespace VasiuICM.TauCetiBridge.ChebotarevFrob
 
@@ -43,7 +46,7 @@ theorem exists_natCast_eq_of_pow_eq {k : Type*} [Field k] {p : ℕ} [hp : Fact p
     {y : k} (hy : y ^ p = y) : ∃ n : ℕ, (n : k) = y := by
   classical
   by_contra hne
-  push_neg at hne
+  push Not at hne
   set f : k[X] := X ^ p - X
   have hp1 : 1 < p := hp.out.one_lt
   have hdeg : f.natDegree = p := by
@@ -133,7 +136,7 @@ theorem exists_isArithFrobAt (σ : F ≃ₐ[ℚ] F) (B : Set (HeightOneSpectrum 
   have hne : (Nat.card (ConjClasses.mk σ).carrier : ℝ) / Nat.card (F ≃ₐ[ℚ] F) ≠ 0 := by
     have : Nonempty (ConjClasses.mk σ).carrier := ⟨⟨σ, ConjClasses.mem_carrier_mk⟩⟩
     exact div_ne_zero (Nat.cast_ne_zero.2 Nat.card_pos.ne') (Nat.cast_ne_zero.2 Nat.card_pos.ne')
-  obtain ⟨𝔭, h𝔭, h𝔭B⟩ := ((hd.infinite hne).diff hB).nonempty
+  obtain ⟨𝔭, h𝔭, h𝔭B⟩ := ((hd.infinite hne).sdiff hB).nonempty
   obtain ⟨hur, -⟩ := Chebotarev.mem_frobeniusPrimeSet_iff.mp h𝔭
   exact ⟨𝔭, h𝔭B, hur, Chebotarev.exists_isArithFrobAt_of_mem_frobeniusPrimeSet_mk h𝔭⟩
 
@@ -143,5 +146,56 @@ theorem finite_setOf_absNorm_mem (S : Set ℕ) (hS : S.Finite) :
   hS.preimage Rat.HeightOneSpectrum.absNorm_asIdeal_injective.injOn
 
 end Chebotarev
+
+section Local
+
+variable {F : Type*} [Field F] [NumberField F] (w : HeightOneSpectrum (𝒪N F))
+
+theorem valuation_algebraMap_le_one_iff (x : F) :
+    ValuativeRel.valuation (w.adicCompletion F) (algebraMap F (w.adicCompletion F) x) ≤ 1 ↔
+      w.valuation F x ≤ 1 := by
+  rw [(ValuativeRel.isEquiv (ValuativeRel.valuation (w.adicCompletion F))
+    (Valued.v : Valuation (w.adicCompletion F) ℤᵐ⁰)).le_one_iff_le_one]
+  simp only [IsDedekindDomain.HeightOneSpectrum.algebraMap_adicCompletion,
+    Function.comp_apply, Algebra.algebraMap_self_apply,
+    IsDedekindDomain.HeightOneSpectrum.valuedAdicCompletion_eq_valuation']
+
+theorem valuation_algebraMap_eq_one_iff (x : F) :
+    ValuativeRel.valuation (w.adicCompletion F) (algebraMap F (w.adicCompletion F) x) = 1 ↔
+      w.valuation F x = 1 := by
+  rw [(ValuativeRel.isEquiv (ValuativeRel.valuation (w.adicCompletion F))
+    (Valued.v : Valuation (w.adicCompletion F) ℤᵐ⁰)).eq_one_iff_eq_one]
+  simp only [IsDedekindDomain.HeightOneSpectrum.algebraMap_adicCompletion,
+    Function.comp_apply, Algebra.algebraMap_self_apply,
+    IsDedekindDomain.HeightOneSpectrum.valuedAdicCompletion_eq_valuation']
+
+/-- Outside the supports of `x` and `x⁻¹`, a nonzero `x` has valuation one. -/
+theorem valuation_eq_one_of_notMem_support {x : F} (hx : x ≠ 0)
+    (h₁ : w ∉ HeightOneSpectrum.Support (𝒪N F) x) (h₂ : w ∉ HeightOneSpectrum.Support (𝒪N F) x⁻¹) :
+    w.valuation F x = 1 := by
+  have h₁' : w.valuation F x ≤ 1 := not_lt.1 h₁
+  have h₂' : (w.valuation F x)⁻¹ ≤ 1 := by
+    have : ¬ 1 < w.valuation F x⁻¹ := h₂
+    rwa [not_lt, map_inv₀] at this
+  have hpos : 0 < w.valuation F x := pos_iff_ne_zero.2 ((Valuation.ne_zero_iff _).2 hx)
+  exact le_antisymm h₁' ((inv_le_one₀ hpos).1 h₂')
+
+end Local
+
+section Unramified
+
+variable {E F : Type*} [Field E] [Field F] [NumberField E] [NumberField F] [Algebra E F]
+
+/-- **A prime of `F` unramified over `ℚ` gives an unramified completion over `E`.** -/
+theorem isUnramified_adicCompletion_of_rat (v : HeightOneSpectrum (𝒪N E))
+    (w : HeightOneSpectrum (𝒪N F)) [w.asIdeal.LiesOver v.asIdeal]
+    (hur : Algebra.IsUnramifiedAt (𝒪N ℚ) w.asIdeal) :
+    TauCeti.IsUnramified (v.adicCompletion E) (w.adicCompletion F) := by
+  rw [HeightOneSpectrum.isUnramified_adicCompletion_iff]
+  have : Algebra.IsUnramifiedAt (𝒪N E) w.asIdeal :=
+    Algebra.FormallyUnramified.of_restrictScalars (𝒪N ℚ) (𝒪N E) _
+  exact Ideal.ramificationIdx_eq_one_of_isUnramifiedAt
+
+end Unramified
 
 end VasiuICM.TauCetiBridge.ChebotarevFrob
