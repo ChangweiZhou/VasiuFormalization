@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.GroupTheory.QuotientGroup.Basic
+import Mathlib.RingTheory.Int.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
 
 /-!
 # From `μ ∘ σ = β` on torsion to `σ = m⁻¹ β` (CM-4e (c)-(d), analytic side)

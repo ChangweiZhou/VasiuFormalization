@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.GroupTheory.QuotientGroup.Basic
+import Mathlib.RingTheory.Int.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
 
 /-!
 # The lattice of `σE` is `𝔭⁻¹ Λ` (CM-4e (e), lattice side)
