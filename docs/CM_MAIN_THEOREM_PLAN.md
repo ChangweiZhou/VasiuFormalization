@@ -324,3 +324,12 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
 - 2026-12-30 03:43 UTC DONE: FrobeniusExists.frobenius_exists (CMFrobeniusExists.lean), standard axioms. Hypotheses: F ⊆ ℂ number field Galois over ℚ containing g₂,g₃ of L,L'; σ ∈ Aut ℂ, σF ∈ Gal(F/E) its restriction, hcurve; quadratic data (E',pb,b,c, hdisc, hθgen, b ≠ 0), m,θ with hm,hθ,hθq; descents μd, φd; t0 ∈ E with t0 = θ; level N ≠ 0, deg μ | N, htor. Conclusion: ∃ prime p ∤ 2bc(b²−4c)·deg μ·N, ∃ r a e: p | r²−br+c, a²+abe+ce² = p·deg μ, p | a+er, σ = m⁻¹(a+eθ) on level N, and m⁻¹(a+eθ)z ∈ Λ' ↔ pz ∈ Λ ∧ (θ−r)z ∈ Λ.
   Helper file CMChebotarevFrob.lean: card_eq_and_isArithFrobAt, exists_isArithFrobAt (Chebotarev over ℚ), finite_setOf_absNorm_mem, exists_natCast_eq_of_pow_eq, valuation transfer, isUnramified_adicCompletion_of_rat.
   NEXT: levels/constant c (pigeonhole over nested N), then idele bookkeeping: relate m⁻¹(a+eθ) to s ∈ 𝔸_K^× with Art(s) = σ|K^ab and the ideal 𝔭 (γ⁻¹Λ' = 𝔭⁻¹Λ ⇔ 𝔭⁻¹ = (p, θ−r) ⊂ O_K, the prime of K below w), non-maximal orders, assembly.
+- 2026-12-30 03:50 UTC DONE: LevelConstant.exists_forall_level (CMLevelConstant.lean, 3e65377): finite nonempty sets C N, C N' ⊆ C N for N | N' ⇒ one x in all.
+## CM-4e plan (idele bookkeeping), written 2026-12-30 03:50 UTC
+ Given σ (τ), s with finiteArtinMap s = τ|E^ab (geometric), G, level N:
+ (i) ray class field K_N: TauCeti FiniteExistence.exists_comp_finiteIdeleArtinMap_eq_of_isOpen_ker (or ker_decompositionRestrict_comp_finiteIdeleArtinMap, TotallyPositiveNorm.lean) for H = E^× U_N (U_N = units ≡ 1 mod N), open, finite index.
+ (ii) take M ⊆ ℂ Galois over ℚ containing E, K_N (image under j), g₂,g₃ (rescaled), descent sets, level N·d torsion coords; σF := τ|M ∈ Gal(M/E).
+ (iii) frobenius_exists at M gives prime v of E (deg one, w|v, Frob_w = τ|M, p ∤ 2bc·disc·d·N) and the lattice/torsion relation with 𝔭 = (p, θ−r).
+ (iv) local-global (FiniteLocal.finiteIdeleArtinMap_unitsOfAdicCompletion_eq_of_mk_eq_geometricArtinMap): Art_geom(π_v) = Frob_v⁻¹ on K_N, so s·π_v ∈ ker(Art|K_N) = E^× U_N: s = π_v⁻¹ k u.
+ (v) CM-2b: lattice of h(s)G = φ(v₀) ι(𝔞'), 𝔞' from s⁻¹; compute 𝔞' = k⁻¹·𝔭⁻¹-twist of 𝔞_G (u acts trivially since u ∈ Ô^× preserves 𝔞 and is ≡ 1 mod N on torsion); match with Λ' = γ 𝔭⁻¹Λ ⇒ c = (γ k)^{±1}·(scaling of L' to latticePair); torsion reps r' of s G v.
+ (vi) C N := {c | conditions at level N}; finite (c determined up to units of O, finite) ⇒ LevelConstant ⇒ CMMainTheorem for maximal orders; then non-maximal orders (route 1).
