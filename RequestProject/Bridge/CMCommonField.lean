@@ -115,4 +115,63 @@ theorem frobRed_compat (Q : W.toAffine.Point) :
 
 end Frob
 
+section Up2
+
+variable {K L L' : Type*} [Field K] [ValuativeRel K] [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K] [DecidableEq K] [DecidableEq 𝓀[K]]
+  [Field L] [ValuativeRel L] [TopologicalSpace L]
+  [IsNonarchimedeanLocalField L] [DecidableEq L] [DecidableEq 𝓀[L]]
+  [Algebra K L] [ValuativeExtension K L] [IsUnramified K L]
+  [Field L'] [ValuativeRel L'] [TopologicalSpace L']
+  [IsNonarchimedeanLocalField L'] [DecidableEq L'] [DecidableEq 𝓀[L']]
+  [Algebra L L'] [ValuativeExtension L L'] [IsUnramified L L']
+  (X Y : WeierstrassCurve K) [X.IsElliptic] [Y.IsElliptic] [IsMinimal 𝒪[K] X]
+  [(integralModel 𝒪[K] X).IsElliptic] [IsMinimal 𝒪[K] Y] [(integralModel 𝒪[K] Y).IsElliptic]
+
+/-- Transport of points two steps up a tower. -/
+noncomputable def lift2 (P : X.toAffine.Point) : ((X⁄L)⁄L').toAffine.Point :=
+  (P.mapAlong (algebraMap K L) (algebraMap K L).injective).mapAlong (algebraMap L L')
+    (algebraMap L L').injective
+
+/-- The base change of a morphism of reductions two steps up a tower. -/
+noncomputable def up2 (fr : Hom (X.reduction 𝒪[K]).toAffine (Y.reduction 𝒪[K]).toAffine) :
+    Hom (((X⁄L)⁄L').reduction 𝒪[L']).toAffine (((Y⁄L)⁄L').reduction 𝒪[L']).toAffine :=
+  up (X⁄L) (Y⁄L) (up X Y fr)
+
+/-- **Compatibility goes up two steps.** -/
+theorem compat_up2 (fr : Hom (X.reduction 𝒪[K]).toAffine (Y.reduction 𝒪[K]).toAffine)
+    (Q : X.toAffine.Point) (R : Y.toAffine.Point)
+    (hQ : WeierstrassCurve.Affine.Point.reductionHom (valuation K) R =
+      fr.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation K) Q)) :
+    WeierstrassCurve.Affine.Point.reductionHom (valuation L') (lift2 (L := L) (L' := L') Y R) =
+      (up2 X Y fr).pointMap
+        (WeierstrassCurve.Affine.Point.reductionHom (valuation L') (lift2 (L := L) (L' := L') X Q)) :=
+  compat_up (X⁄L) (Y⁄L) _ _ _ (compat_up X Y fr Q R hQ)
+
+theorem up2_quadratic {fr : Hom (X.reduction 𝒪[K]).toAffine (X.reduction 𝒪[K]).toAffine}
+    {b c : ℤ} (hf : fr ^ 2 - b • fr + c • 1 = 0) :
+    up2 (L := L) (L' := L') X X fr ^ 2 - b • up2 (L := L) (L' := L') X X fr + c • 1 = 0 :=
+  up_quadratic (X⁄L) (up_quadratic X hf)
+
+theorem lift2_injective : Function.Injective (lift2 (L := L) (L' := L') X) :=
+  (WeierstrassCurve.Affine.Point.mapAlong_injective _ _).comp
+    (WeierstrassCurve.Affine.Point.mapAlong_injective _ _)
+
+/-- `lift2` is additive. -/
+noncomputable def lift2Hom : X.toAffine.Point →+ ((X⁄L)⁄L').toAffine.Point :=
+  (WeierstrassCurve.Affine.Point.mapAlongHom (algebraMap L L') (algebraMap L L').injective).comp
+    (WeierstrassCurve.Affine.Point.mapAlongHom (algebraMap K L) (algebraMap K L).injective)
+
+theorem lift2Hom_apply (P : X.toAffine.Point) : lift2Hom (L := L) (L' := L') X P = lift2 X P := by
+  rfl
+
+/-- A morphism over `K` and its base change two steps up agree on lifted points. -/
+theorem pointMap_lift2 (f : Hom X.toAffine Y.toAffine) (P : X.toAffine.Point) :
+    ((f.map (algebraMap K L)).map (algebraMap L L')).pointMap (lift2 (L := L) (L' := L') X P) =
+      lift2 Y (f.pointMap P) := by
+  exact (Hom.pointMap_map (f.map (algebraMap K L)) (algebraMap L L') _).trans
+    (congrArg _ (Hom.pointMap_map f (algebraMap K L) P))
+
+end Up2
+
 end VasiuICM.TauCetiBridge.CommonField
