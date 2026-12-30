@@ -1,5 +1,7 @@
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteBaseChange
+import RequestProject.Bridge.TauCetiArtin
 
 /-!
 # The finite adeles of `ℚ` over `ℤ` and over `𝓞 ℚ`
@@ -12,7 +14,8 @@ base change theorem of TauCeti (stated over `𝓞 K`) apply to `𝔸_f ⊗[ℚ] 
 
 set_option backward.isDefEq.respectTransparency true
 
-open IsDedekindDomain NumberField
+open IsDedekindDomain NumberField TensorProduct
+open scoped FiniteAdeleExtension
 
 namespace VasiuICM.TauCetiBridge.RatAdeles
 
@@ -51,5 +54,36 @@ theorem finiteAdeleExtension_int_ratInt_bijective :
     have := congrArg (· a) (finiteAdeleExtension_comp (𝒪N ℚ) ℚ ℤ ℚ (𝒪N ℚ) ℚ)
     simp only [RingHom.coe_comp, Function.comp_apply, finiteAdeleExtension_self] at this
     exact this
+
+variable (E : Type) [Field E] [NumberField E]
+
+/-- **`𝔸_f ⊗[ℚ] E ≅ 𝔸_{E,f}`**: the comparison map of `TauCetiBridge.finiteAdeleTensorHom` is
+bijective. -/
+theorem finiteAdeleTensorHom_bijective : Function.Bijective (finiteAdeleTensorHom E) := by
+  let e₀ : FiniteAdeleRing ℤ ℚ →ₗ[ℚ] FiniteAdeleRing (𝒪N ℚ) ℚ :=
+    { toFun := finiteAdeleExtension ℤ ℚ (𝒪N ℚ) ℚ
+      map_add' := map_add _
+      map_smul' := fun q a ↦ by
+        rw [Algebra.smul_def, Algebra.smul_def, map_mul, RingHom.id_apply,
+          finiteAdeleExtension_algebraMap, Algebra.algebraMap_self, RingHom.id_apply] }
+  let e : FiniteAdeleRing ℤ ℚ ≃ₗ[ℚ] FiniteAdeleRing (𝒪N ℚ) ℚ :=
+    LinearEquiv.ofBijective e₀ finiteAdeleExtension_int_ratInt_bijective
+  let f₁ := TensorProduct.congr e (LinearEquiv.refl ℚ E)
+  have h : ∀ t, finiteAdeleTensorHom E t =
+      TauCeti.GlobalNumberFields.finiteAdeleBaseChangeHom ℚ E (f₁ t) := by
+    intro t
+    induction t using TensorProduct.inductionOn with
+    | tmul a x =>
+      simp only [f₁, TensorProduct.congr_tmul, LinearEquiv.refl_apply,
+        TauCeti.GlobalNumberFields.finiteAdeleBaseChangeHom_tmul]
+      change finiteAdeleExtension ℤ ℚ (𝒪N E) E a * algebraMap E _ x = _
+      congr 1
+      change _ = finiteAdeleExtension (𝒪N ℚ) ℚ (𝒪N E) E (finiteAdeleExtension ℤ ℚ (𝒪N ℚ) ℚ a)
+      rw [← RingHom.comp_apply, finiteAdeleExtension_comp]
+    | add x y hx hy => rw [map_add, map_add, map_add, hx, hy]
+  have hfun : ⇑(finiteAdeleTensorHom E) =
+      TauCeti.GlobalNumberFields.finiteAdeleBaseChangeHom ℚ E ∘ f₁ := funext h
+  rw [hfun]
+  exact (TauCeti.GlobalNumberFields.finiteAdeleBaseChangeHom_bijective ℚ E).comp f₁.bijective
 
 end VasiuICM.TauCetiBridge.RatAdeles
