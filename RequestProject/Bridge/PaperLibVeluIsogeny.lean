@@ -1926,7 +1926,7 @@ theorem exists_reduced_endomorphism_compat.{u}
       (∀ (Q : ((W⁄L)⁄L').toAffine.Point) (n : ℕ), (n : 𝓀[L']) ≠ 0 → n • Q = 0 →
         WeierstrassCurve.Affine.Point.reductionHom (valuation L') (ψ'.pointMap Q) =
           ψ_res.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q)) ∧
-      ∃ u : 𝒪[L'], VasiuICM.TauCetiBridge.diffCoeff ψ' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
+      ∃ u : 𝒪[L'], IsUnit u ∧ VasiuICM.TauCetiBridge.diffCoeff ψ' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
         VasiuICM.TauCetiBridge.diffCoeff ψ_res ^ 2 = (IsLocalRing.residue 𝒪[L'] u) ^ 2 := by
   classical
   have ⟨hdeg0, hφ_ne⟩ := degree_eq_of_quadratic hdisc φ hφ
@@ -2044,7 +2044,8 @@ theorem exists_reduced_endomorphism_compat.{u}
   have h2L : (2 : 𝓀[L]) ≠ 0 := by
     rw [← map_ofNat (algebraMap 𝓀[K] 𝓀[L]) 2]
     exact (map_ne_zero_iff _ (algebraMap 𝓀[K] 𝓀[L]).injective).2 h2k
-  have hdiff : ∃ u : 𝒪[L'], VasiuICM.TauCetiBridge.diffCoeff ψ'' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
+  have hdiff : ∃ u : 𝒪[L'], IsUnit u ∧
+      VasiuICM.TauCetiBridge.diffCoeff ψ'' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
       VasiuICM.TauCetiBridge.diffCoeff ψ_res ^ 2 = (IsLocalRing.residue 𝒪[L'] u) ^ 2 := by
     have h2L0 : (2 : L) ≠ 0 := by
       have := natCast_ne_zero_of_residue (L := L) 2 (by exact_mod_cast h2L)
@@ -2061,7 +2062,7 @@ theorem exists_reduced_endomorphism_compat.{u}
     have h1 := vc_comp_pullback (D_int.baseChange L') hD' ψ_V (c := cV) hcV
     have h3 := vc_comp_pullback (D_int.map (IsLocalRing.residue 𝒪[L'])) hD_res ψ_Vres
       (c := cR) hcR
-    refine ⟨(D_int.u : 𝒪[L']), ?_, ?_⟩
+    refine ⟨(D_int.u : 𝒪[L']), D_int.u.isUnit, ?_, ?_⟩
     · rw [heq', VasiuICM.TauCetiBridge.diffCoeff_eq_of_pullbackDifferential h1, mul_pow, hcV2,
         mul_one]
       rfl
