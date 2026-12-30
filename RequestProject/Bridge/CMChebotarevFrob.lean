@@ -1,4 +1,6 @@
 import RequestProject.Bridge.CMFrobeniusPremises
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 
 /-!
 # A Frobenius over `ℚ` fixing `E` is a Frobenius over `E`
@@ -35,6 +37,37 @@ theorem card_le_of_forall_pow_eq {k : Type*} [Field k] [Finite k] {q : ℕ} (hq 
     _ ≤ Multiset.card f.roots := Multiset.toFinset_card_le _
     _ ≤ f.natDegree := card_roots' f
     _ = q := hdeg
+
+/-- **In characteristic `p`, a solution of `y^p = y` is a natural number.** -/
+theorem exists_natCast_eq_of_pow_eq {k : Type*} [Field k] {p : ℕ} [hp : Fact p.Prime] [CharP k p]
+    {y : k} (hy : y ^ p = y) : ∃ n : ℕ, (n : k) = y := by
+  classical
+  by_contra hne
+  push_neg at hne
+  set f : k[X] := X ^ p - X
+  have hp1 : 1 < p := hp.out.one_lt
+  have hdeg : f.natDegree = p := by
+    simp only [f]
+    rw [natDegree_sub_eq_left_of_natDegree_lt] <;> simp [hp1]
+  have hf0 : f ≠ 0 := fun h0 ↦ by rw [h0, natDegree_zero] at hdeg; omega
+  let g : ZMod p →+* k := ZMod.castHom dvd_rfl k
+  have hg : Function.Injective g := (ZMod.castHom_injective k)
+  have hroot : ∀ z ∈ insert y (Finset.univ.image g), z ∈ f.roots.toFinset := by
+    intro z hz
+    rw [Multiset.mem_toFinset, mem_roots hf0]
+    rcases Finset.mem_insert.1 hz with rfl | hz
+    · simp [f, hy]
+    · obtain ⟨a, -, rfl⟩ := Finset.mem_image.1 hz
+      simp [f, ← map_pow, ZMod.pow_card]
+  have hy' : y ∉ Finset.univ.image g := by
+    intro h
+    obtain ⟨a, -, rfl⟩ := Finset.mem_image.1 h
+    exact hne a.val (by simp [g])
+  have hcard := Finset.card_le_card hroot
+  rw [Finset.card_insert_of_notMem hy', Finset.card_image_of_injective _ hg, Finset.card_univ,
+    ZMod.card] at hcard
+  have := (Multiset.toFinset_card_le f.roots).trans (card_roots' f)
+  omega
 
 variable {E F : Type*} [Field E] [Field F] [NumberField E] [NumberField F] [Algebra E F]
 
@@ -82,5 +115,33 @@ theorem card_eq_and_isArithFrobAt (σ : F ≃ₐ[E] F) (Q : Ideal (𝒪N F)) [Q.
   change _ - x ^ Nat.card (𝒪N E ⧸ P) ∈ Q
   rw [hcard]
   exact h
+
+section Chebotarev
+
+variable {F : Type*} [Field F] [NumberField F] [IsGalois ℚ F]
+
+/-- **Chebotarev: every element of `Gal(F/ℚ)` is an arithmetic Frobenius at a prime of `F` over a
+rational prime outside any finite set**, unramified in `F`. -/
+theorem exists_isArithFrobAt (σ : F ≃ₐ[ℚ] F) (B : Set (HeightOneSpectrum (𝒪N ℚ)))
+    (hB : B.Finite) :
+    ∃ 𝔭 : HeightOneSpectrum (𝒪N ℚ), 𝔭 ∉ B ∧
+      (∀ (Q : Ideal (𝒪N F)) [Q.IsPrime] [Q.LiesOver 𝔭.asIdeal],
+        Algebra.IsUnramifiedAt (𝒪N ℚ) Q) ∧
+      ∃ Q : 𝔭.asIdeal.primesOver (𝒪N F), IsArithFrobAt (𝒪N ℚ) σ Q.val := by
+  have hd := Chebotarev.hasNaturalDensity_frobeniusPrimeSet (K := ℚ) (L := F)
+    (ConjClasses.mk σ)
+  have hne : (Nat.card (ConjClasses.mk σ).carrier : ℝ) / Nat.card (F ≃ₐ[ℚ] F) ≠ 0 := by
+    have : Nonempty (ConjClasses.mk σ).carrier := ⟨⟨σ, ConjClasses.mem_carrier_mk⟩⟩
+    exact div_ne_zero (Nat.cast_ne_zero.2 Nat.card_pos.ne') (Nat.cast_ne_zero.2 Nat.card_pos.ne')
+  obtain ⟨𝔭, h𝔭, h𝔭B⟩ := ((hd.infinite hne).diff hB).nonempty
+  obtain ⟨hur, -⟩ := Chebotarev.mem_frobeniusPrimeSet_iff.mp h𝔭
+  exact ⟨𝔭, h𝔭B, hur, Chebotarev.exists_isArithFrobAt_of_mem_frobeniusPrimeSet_mk h𝔭⟩
+
+/-- The rational primes whose norm lies in a finite set form a finite set. -/
+theorem finite_setOf_absNorm_mem (S : Set ℕ) (hS : S.Finite) :
+    {𝔭 : HeightOneSpectrum (𝒪N ℚ) | Ideal.absNorm 𝔭.asIdeal ∈ S}.Finite :=
+  hS.preimage Rat.HeightOneSpectrum.absNorm_asIdeal_injective.injOn
+
+end Chebotarev
 
 end VasiuICM.TauCetiBridge.ChebotarevFrob
