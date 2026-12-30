@@ -79,13 +79,31 @@ theorem quadratic_of_map (F : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ F) (h3
   push_cast [hd]
   exact hθq
 
+
+/-- **The `σ`-conjugate of the lattice curve over `F`**, from the curve over `ℂ`. -/
+theorem latticeCurveOver_map_of_map (F : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ F) (h3 : L.g₃ ∈ F)
+    (h2' : L'.g₂ ∈ F) (h3' : L'.g₃ ∈ F) (σ : ℂ ≃+* ℂ) (σF : F →+* F)
+    (hσ : ∀ x : F, ((σF x : F) : ℂ) = σ x)
+    (hcurve : L.weierstrassCurve.map (σ : ℂ →+* ℂ) = L'.weierstrassCurve) :
+    (latticeCurveOver L F h2 h3).map σF = latticeCurveOver L' F h2' h3' := by
+  have h4 := congrArg WeierstrassCurve.a₄ hcurve
+  have h6 := congrArg WeierstrassCurve.a₆ hcurve
+  simp only [WeierstrassCurve.map_a₄, WeierstrassCurve.map_a₆] at h4 h6
+  ext
+  · simp [latticeCurveOver]
+  · simp [latticeCurveOver]
+  · simp [latticeCurveOver]
+  · rw [WeierstrassCurve.map_a₄, hσ]
+    exact h4
+  · rw [WeierstrassCurve.map_a₆, hσ]
+    exact h6
+
 /-- **The CM main theorem at one Frobenius, level `N`**, with the CM premises proved. -/
 theorem frobenius_level' {L L' : PeriodPair} (F : IntermediateField ℚ ℂ) [NumberField F]
     (h2 : L.g₂ ∈ F) (h3 : L.g₃ ∈ F) (h2' : L'.g₂ ∈ F) (h3' : L'.g₃ ∈ F) (σ : ℂ ≃+* ℂ)
     {E : Type} [Field E] [NumberField E] [Algebra E F]
     (σF : F ≃ₐ[E] F) (hσ : ∀ x : F, ((σF x : F) : ℂ) = σ x)
     (hcurve : L.weierstrassCurve.map (σ : ℂ →+* ℂ) = L'.weierstrassCurve)
-    (hWσ : (latticeCurveOver L F h2 h3).map (σF : F →+* F) = latticeCurveOver L' F h2' h3')
     (v : HeightOneSpectrum (𝒪N E)) (w : HeightOneSpectrum (𝒪N F))
     [w.asIdeal.LiesOver v.asIdeal]
     [IsGalois (v.adicCompletion E) (w.adicCompletion F)]
@@ -130,7 +148,8 @@ theorem frobenius_level' {L L' : PeriodPair} (F : IntermediateField ℚ ℂ) [Nu
     exact (Isogeny.degree_map μd (algebraMap F ℂ)).symm
   have hdc : diffCoeff (Hom.ofIsogeny φd) = tθ :=
     (algebraMap F ℂ).injective ((algebraMap_diffCoeff F h2 h3 hθ φd hφd).trans htθ.symm)
-  refine FrobeniusLevel.frobenius_level F h2 h3 h2' h3' σ σF hσ hcurve hWσ v w hfr hq hE pb hdisc
+  refine FrobeniusLevel.frobenius_level F h2 h3 h2' h3' σ σF hσ hcurve
+    (latticeCurveOver_map_of_map F h2 h3 h2' h3' σ (σF : F →+* F) hσ hcurve) v w hfr hq hE pb hdisc
     hθgen hc h2p hb r hr hd hm hθ hθq μd hμd φd hφd (quadratic_of_map F h2 h3 hθ hθq φd hφd)
     hμdeg (by rw [hdeg]; exact mul_degree_mem m hm) (by rw [hdc]; exact hdiff) N hNp hdN htor
 
