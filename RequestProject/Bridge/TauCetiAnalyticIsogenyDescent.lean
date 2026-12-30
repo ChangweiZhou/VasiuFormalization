@@ -293,6 +293,101 @@ theorem existsUnique_descent_scalarIsogeny₂ (A : IntermediateField ℚ ℂ) (h
     (scalarIsogeny a h) fun z ↦ ?_
   exact htop z
 
+
+/-- **Descent of a scalar isogeny `ℂ/Λ → ℂ/Λ'` to a subfield `A` carrying a model of its
+`x`-coordinate and its differential constant.** -/
+theorem existsUnique_descent_scalarIsogeny₂_of_model (A : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ A)
+    (h3 : L.g₃ ∈ A) (h2' : L'.g₂ ∈ A) (h3' : L'.g₃ ∈ A)
+    (a : ℂˣ) (h : ∀ z ∈ L.lattice, (a : ℂ) * z ∈ L'.lattice) (N' D' : A[X]) (hD'0 : D' ≠ 0)
+    (hND : N'.map (algebraMap A ℂ) * (scalarIsogeny a h).xRatFunc.denom =
+      (scalarIsogeny a h).xRatFunc.num * D'.map (algebraMap A ℂ))
+    (hcA' : ∀ c : ℂ, (scalarIsogeny a h).pullbackDifferential
+      (invariantDifferential L'.weierstrassCurve.toAffine) =
+        c • invariantDifferential L.weierstrassCurve.toAffine → c ∈ A) :
+    ∃! ψ : Isogeny (latticeCurveOver L A h2 h3).toAffine (latticeCurveOver L' A h2' h3').toAffine,
+      ψ.map (algebraMap A ℂ) = scalarIsogeny a h := by
+  classical
+  obtain ⟨c, hc, -⟩ := (scalarIsogeny a h).existsUnique_pullbackDifferential_invariantDifferential_eq_smul
+  have hcA : c ∈ A := hcA' c hc
+  have hc0 : c ≠ 0 := Isogeny.ne_zero_of_pullbackDifferential_eq_smul _ hc
+  have hD'ℂ : D'.map (algebraMap A ℂ) ≠ 0 :=
+    (Polynomial.map_ne_zero_iff (algebraMap A ℂ).injective).mpr hD'0
+  have hu : (scalarIsogeny a h).fieldPullback (genericX L'.weierstrassCurve.toAffine) =
+      aeval (genericX L.weierstrassCurve.toAffine) (N'.map (algebraMap A ℂ)) /
+        aeval (genericX L.weierstrassCurve.toAffine) (D'.map (algebraMap A ℂ)) := by
+    rw [fieldPullback_genericX_eq_aeval_div, div_eq_div_iff
+      (aeval_genericX_ne_zero (RatFunc.denom_ne_zero _)) (aeval_genericX_ne_zero hD'ℂ),
+      ← map_mul, ← map_mul, hND, mul_comm]
+  have hv := fieldPullback_genericY_eq₂ (W := L.weierstrassCurve.toAffine)
+    (W' := L'.weierstrassCurve.toAffine) (by simp) (by simp) (by simp) (by simp)
+    (scalarIsogeny a h) hD'ℂ hu hc0 hc
+  set W₀ := latticeCurveOver L A h2 h3
+  set W₁ := latticeCurveOver L' A h2' h3'
+  have hfg := FunctionField.map_comp_algebraMap W₀.toAffine (algebraMap A ℂ)
+  let mp : W₀.toAffine.FunctionField →+* L.weierstrassCurve.toAffine.FunctionField :=
+    FunctionField.map W₀.toAffine (algebraMap A ℂ)
+  let mp₁ : W₁.toAffine.FunctionField →+* L'.weierstrassCurve.toAffine.FunctionField :=
+    FunctionField.map W₁.toAffine (algebraMap A ℂ)
+  let g : W₁.toAffine.FunctionField →+* L.weierstrassCurve.toAffine.FunctionField :=
+    (scalarIsogeny a h).fieldPullback.toRingHom.comp mp₁
+  have hmapx : mp (genericX W₀.toAffine) = genericX L.weierstrassCurve.toAffine :=
+    FunctionField.map_genericX _ _
+  have hmapy : mp (genericY W₀.toAffine) = genericY L.weierstrassCurve.toAffine :=
+    FunctionField.map_genericY _ _
+  have hmapx₁ : mp₁ (genericX W₁.toAffine) = genericX L'.weierstrassCurve.toAffine :=
+    FunctionField.map_genericX _ _
+  have hmapy₁ : mp₁ (genericY W₁.toAffine) = genericY L'.weierstrassCurve.toAffine :=
+    FunctionField.map_genericY _ _
+  let S : Subfield W₁.toAffine.FunctionField := (mp.fieldRange).comap g
+  have hmp : ∀ p : A[X], mp (aeval (genericX W₀.toAffine) p) =
+      aeval (genericX L.weierstrassCurve.toAffine) (p.map (algebraMap A ℂ)) := fun p ↦ by
+    rw [← hmapx]; exact map_aeval_eq _ _ hfg _ p
+  have hmpc : mp (algebraMap A W₀.toAffine.FunctionField ⟨c, hcA⟩) =
+      algebraMap ℂ L.weierstrassCurve.toAffine.FunctionField c :=
+    FunctionField.map_algebraMap _ _ _
+  have hconst : ∀ r : A, algebraMap A W₁.toAffine.FunctionField r ∈ S := by
+    intro r
+    have hm : mp₁ (algebraMap A W₁.toAffine.FunctionField r) =
+        algebraMap ℂ L'.weierstrassCurve.toAffine.FunctionField (r : ℂ) :=
+      FunctionField.map_algebraMap _ _ r
+    have hm0 : mp (algebraMap A W₀.toAffine.FunctionField r) =
+        algebraMap ℂ L.weierstrassCurve.toAffine.FunctionField (r : ℂ) :=
+      FunctionField.map_algebraMap _ _ r
+    rw [Subfield.mem_comap, RingHom.mem_fieldRange]
+    refine ⟨algebraMap A W₀.toAffine.FunctionField r, ?_⟩
+    rw [RingHom.comp_apply, hm, hm0]
+    exact ((scalarIsogeny a h).fieldPullback.commutes (r : ℂ)).symm
+  have hx : genericX W₁.toAffine ∈ S := by
+    rw [Subfield.mem_comap, RingHom.mem_fieldRange]
+    refine ⟨aeval (genericX W₀.toAffine) N' / aeval (genericX W₀.toAffine) D', ?_⟩
+    rw [RingHom.comp_apply, hmapx₁]
+    erw [hu]
+    rw [map_div₀, hmp, hmp]
+  have hy : genericY W₁.toAffine ∈ S := by
+    rw [Subfield.mem_comap, RingHom.mem_fieldRange]
+    refine ⟨aeval (genericX W₀.toAffine) (derivative N' * D' - N' * derivative D') /
+      aeval (genericX W₀.toAffine) D' ^ 2 * genericY W₀.toAffine /
+        algebraMap A W₀.toAffine.FunctionField ⟨c, hcA⟩, ?_⟩
+    rw [RingHom.comp_apply, hmapy₁]
+    erw [hv]
+    rw [map_div₀, map_mul, map_div₀, map_pow, hmp, hmp, hmapy, hmpc, Polynomial.map_sub,
+      Polynomial.map_mul, Polynomial.map_mul, Polynomial.derivative_map, Polynomial.derivative_map]
+  have htop : ∀ z, z ∈ S := by
+    intro z
+    have hz : z ∈ (IntermediateField.adjoin A
+        {genericX W₁.toAffine, genericY W₁.toAffine}).toSubfield := by
+      rw [adjoin_genericX_genericY_eq_top]; trivial
+    rw [IntermediateField.adjoin_toSubfield] at hz
+    refine (Subfield.closure_le.mpr ?_) hz
+    rintro w (⟨r, rfl⟩ | hw)
+    · exact hconst r
+    · rcases hw with rfl | rfl
+      · exact hx
+      · exact hy
+  refine Isogeny.existsUnique_map_eq_of_fieldPullback_mem_range W₀ W₁ (K := ℂ)
+    (scalarIsogeny a h) fun z ↦ ?_
+  exact htop z
+
 end AnalyticCM
 
 end VasiuICM.TauCetiBridge
