@@ -76,4 +76,43 @@ theorem up_quadratic {fr : Hom (X.reduction 𝒪[K]).toAffine (X.reduction 𝒪[
 
 end Up
 
+section Frob
+
+variable {K : Type*} [Field K] [ValuativeRel K] [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K] [DecidableEq K] [DecidableEq 𝓀[K]]
+  (σ : K ≃+* K) (hσ : ∀ x, valuation K (σ x) = valuation K x)
+  (W : WeierstrassCurve K) [W.IsElliptic] [IsMinimal 𝒪[K] W] [(integralModel 𝒪[K] W).IsElliptic]
+  [(W.map (σ : K →+* K)).IsElliptic] [IsMinimal 𝒪[K] (W.map (σ : K →+* K))]
+  [(integralModel 𝒪[K] (W.map (σ : K →+* K))).IsElliptic]
+  (p : ℕ) [ExpChar 𝓀[K] p]
+  (hfrob : ∀ x, ReductionAut.σbar (valuation K) σ hσ x = x ^ p)
+
+/-- The relative Frobenius as a morphism from the reduction of `W` to that of `σW`. -/
+noncomputable def frobRed :
+    Hom (W.reduction 𝒪[K]).toAffine ((W.map (σ : K →+* K)).reduction 𝒪[K]).toAffine :=
+  ReductionTower.castHom₂ (A := (integralModel (valuation K).valuationSubring W).map
+      (residue (valuation K).valuationSubring)) rfl
+    (FrobeniusReduction.reduction_map_eq_frobenius (valuation K) σ hσ W p hfrob).symm
+    (Hom.ofIsogeny (relativeFrobeniusIsogeny p
+      ((integralModel (valuation K).valuationSubring W).map
+        (residue (valuation K).valuationSubring)).toAffine))
+
+/-- **CM-4e (a), morphism form.** `red (σ Q) = F (red Q)`. -/
+theorem frobRed_compat (Q : W.toAffine.Point) :
+    WeierstrassCurve.Affine.Point.reductionHom (valuation K)
+        (Q.mapAlong (σ : K →+* K) (σ : K →+* K).injective) =
+      (frobRed σ hσ W p hfrob).pointMap
+        (WeierstrassCurve.Affine.Point.reductionHom (valuation K) Q) := by
+  have h := FrobeniusReduction.reductionHom_mapAlong_eq_relativeFrobenius (valuation K) σ hσ W p
+    hfrob Q
+  haveI : (W.reduction 𝒪[K]).IsElliptic := reduction_isElliptic W
+  rw [frobRed]
+  refine Eq.trans ?_ (ReductionTower.castHom₂_pointMap
+    (A := (integralModel (valuation K).valuationSubring W).map
+      (residue (valuation K).valuationSubring)) (A' := W.reduction 𝒪[K]) rfl _ _ _).symm
+  refine Eq.trans ?_ (congrArg _ h)
+  exact (ReductionTower.cast_symm_cast _ _).symm
+
+end Frob
+
 end VasiuICM.TauCetiBridge.CommonField
