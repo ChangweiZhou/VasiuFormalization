@@ -60,4 +60,17 @@ theorem rayClassQuotient_eq_inv_idealClass [IsAbelianGalois K L] {𝔪 : Modulus
     ← map_inv] at heq
   rw [← hinj heq, inv_inv]
 
+/-- **The idele-level form.** If the ray class of `[a]` is the inverse of the class of a prime `v`
+prime to `𝔪`, then `[a]` times the class of a uniformizer at `v` lies in the ray subgroup: it is
+the class of an idele congruent to one modulo `𝔪`. -/
+theorem mul_ofAdicCompletion_mem_raySubgroup {𝔪 : Modulus K} (c : IdeleClassGroup (𝓞 K) K)
+    {v : HeightOneSpectrum (𝓞 K)} {π : (v.adicCompletion K)ˣ}
+    (hπ : IsUniformizer (v.adicCompletion K) π) (I : idealsPrimeTo 𝔪)
+    (hI : ((I : (FractionalIdeal (𝓞 K)⁰ K)ˣ) : FractionalIdeal (𝓞 K)⁰ K) =
+      (v.asIdeal : FractionalIdeal (𝓞 K)⁰ K))
+    (hc : rayClassQuotient 𝔪 c = (rayClassMk 𝔪 I)⁻¹) :
+    c * IdeleClassGroup.ofAdicCompletion (𝓞 K) K v π ∈ raySubgroup 𝔪 := by
+  rw [← ker_rayClassQuotient, MonoidHom.mem_ker, map_mul, hc,
+    rayClassQuotient_ofAdicCompletion_of_isUniformizer hπ I hI, inv_mul_cancel]
+
 end VasiuICM.TauCetiBridge.RayClass
