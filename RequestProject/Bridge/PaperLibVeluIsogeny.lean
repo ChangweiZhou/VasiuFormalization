@@ -125,7 +125,7 @@ private lemma exists_divisionField_localField.{u}
     hWM_ell, WeierstrassCurve.natCard_torsionBy_of_divisionField_le hℓK (le_refl M)⟩
 
 /-- At good reduction, the reduction map is injective on prime-to-`p` `n`-torsion points. -/
-private theorem reductionHom_inj_on_torsion
+theorem reductionHom_inj_on_torsion
     {K : Type*} [Field K] [ValuativeRel K] [TopologicalSpace K] [IsNonarchimedeanLocalField K]
     [DecidableEq K] [DecidableEq 𝓀[K]]
     (W : WeierstrassCurve K) [W.IsElliptic]
