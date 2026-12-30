@@ -268,3 +268,10 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
 - TauCetiAnalyticIsogenyDescent.lean: fieldPullback_genericY_eq₂, weierstrassP_mul_eq_div₂, exists_xRatFunc_model₂, pullbackConst_mem (c² = 1/lc(x∘φ) ∈ A), existsUnique_descent_scalarIsogeny₂ (ℂ/Λ → ℂ/Λ' descends to A ⊇ g₂,g₃ of both, A closed under integral elements). Standard axioms.
 - CMFrobeniusReduction.lean: pointMap_relativeFrobeniusIsogeny (p-power on coordinates), reductionHom_mapAlong_eq_relativeFrobenius = CM-4e (a): if σ̄ = x ↦ x^p then red(σP) = F_rel(red P), (σW)~ = W̃^(p). Standard axioms.
 - NEXT: (b) for a σ-conjugate: need "σ applied to a lattice curve over B is a lattice curve" i.e. σE_𝔞 ≅ ℂ/𝔟 for some lattice 𝔟 with CM by the same order (σ maps the CM curve to a CM curve, j(σE) algebraic, uniformization of an elliptic curve over ℂ: TauCeti's lattice classification? see TauCetiLatticeClassification.lean); then μ via existsUnique_descent_scalarIsogeny₂, μ̃ via exists_reduced_isogeny, μ̃∘F_rel ∈ image of O_E (surjective_of_isOrdinary).
+
+## 2026-12-30 04:10 UTC: (b) existence DONE
+- CMConjugateLattice.lean (standard axioms; uses PaperLib ComplexTorus.exists_mul_weierstrassPoint_eq = every algebraic endomorphism of E_Λ/ℂ lifts to a scalar):
+  exists_multiplier, multiplier_quadratic, exists_ratio, exists_mul_subset (two CM lattices with the same CM field are commensurable),
+  exists_map_eq (σE_Λ = E_M by uniformization), exists_mul_subset_of_map_eq: ∃ a ≠ 0, a Λ_M ⊆ Λ, i.e. a nonzero isogeny μ : σE → E.
+- DESIGN CHOICE (mine): no class-group argument for "deg μ prime to p". σE runs over the finitely many conjugates of E over E (one μ_i each); the final Chebotarev step only needs a density-one set of p, so exclude the finitely many p | deg μ_i (like p | 6·disc, bad reduction).
+- NEXT: (b) reduction side: descend μ to the number field (existsUnique_descent_scalarIsogeny₂), reduce with exists_reduced_isogeny (p ∤ deg μ), μ̃ ∘ F_rel ∈ End(Ẽ); Ẽ ordinary ⇒ End(Ẽ) ⊗ ℚ = E so μ̃ ∘ F_rel = ι~(α) for α ∈ O_E (needs surjectivity of O_E → End(Ẽ) for ordinary Ẽ, TauCeti CMAction.surjective_of_isOrdinary with integrally closed O_E).
