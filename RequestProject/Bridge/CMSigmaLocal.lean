@@ -57,7 +57,7 @@ theorem exists_mu_sigma_eq_local.{u} {K : Type u} [Field K] [ValuativeRel K] [To
     exact (map_ne_zero_iff _ (algebraMap 𝓀[L] 𝓀[L']).injective).2
       ((map_ne_zero_iff _ (algebraMap 𝓀[K] 𝓀[L]).injective).2 hμ)
   obtain ⟨M, _, _, _, _, _, _, _, _, _, M', _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _,
-    μ', μr, hμ', hμc⟩ := VasiuICM.PaperLibVelu.exists_reduced_isogeny (((W.map (σ : K →+* K))⁄L)⁄L') ((W⁄L)⁄L') hN ψμ hdeg
+    μ', μr, hμ', hμrdeg, hμc⟩ := VasiuICM.PaperLibVelu.exists_reduced_isogeny (((W.map (σ : K →+* K))⁄L)⁄L') ((W⁄L)⁄L') hN ψμ hdeg
   -- the common field `M'` and the two curves over it
   let X0 := (W⁄L)⁄L'
   let Y0 := ((W.map (σ : K →+* K))⁄L)⁄L'
@@ -125,7 +125,7 @@ theorem exists_mu_sigma_eq_local.{u} {K : Type u} [Field K] [ValuativeRel K] [To
     have h : ∃ Q', fW Q' = fW Q := ⟨Q, rfl⟩
     simp only [s, dif_pos h]
     rw [hfW h.choose_spec]
-  obtain ⟨a, e, hae⟩ := SigmaLevel.exists_mu_sigma_eq ((X0⁄M)⁄M') ((Y0⁄M)⁄M') hE pb hdisc hθ r
+  obtain ⟨a, e, hcompT, hae⟩ := SigmaLevel.exists_mu_sigma_eq ((X0⁄M)⁄M') ((Y0⁄M)⁄M') hE pb hdisc hθ r
     hrT hdT ψT (up2 (L := M) (L' := M') X0 X0 ψr) (up2_quadratic (L := M) (L' := M') X0 hψq)
     μ' μr FT S s
     (by rintro _ ⟨Q, n, hn, hQ, rfl⟩; exact hψT Q n hn hQ)

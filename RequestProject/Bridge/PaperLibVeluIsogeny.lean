@@ -1569,6 +1569,14 @@ theorem exists_hom_cast_source {k : Type*} [Field k] [DecidableEq k] {E₁ E₂ 
   subst h; exact ⟨f, fun P ↦ rfl⟩
 
 
+/-- `exists_hom_cast_source`, also keeping the degree. -/
+theorem exists_hom_cast_source_degree {k : Type*} [Field k] [DecidableEq k]
+    {E₁ E₂ X : WeierstrassCurve k}
+    [E₁.IsElliptic] [E₂.IsElliptic] [X.IsElliptic] (h : E₁ = E₂) (f : Hom E₂.toAffine X.toAffine) :
+    ∃ g : Hom E₁.toAffine X.toAffine, g.degree = f.degree ∧ ∀ P, g.pointMap P =
+      f.pointMap (AddEquiv.cast (M := fun E : WeierstrassCurve k ↦ E.toAffine.Point) h P) := by
+  subst h; exact ⟨f, rfl, fun P ↦ rfl⟩
+
 /-- Transport of a morphism along an equality of source curves, as a definition. -/
 def castHomSource {k : Type*} [Field k] {E₁ E₂ X : WeierstrassCurve k}
     (h : E₁ = E₂) (f : Hom E₂.toAffine X.toAffine) : Hom E₁.toAffine X.toAffine := by
@@ -1750,6 +1758,7 @@ theorem exists_reduced_isogeny.{u}
       (ψ_res : Hom (((W⁄L)⁄L').reduction 𝒪[L']).toAffine
         (((W'⁄L)⁄L').reduction 𝒪[L']).toAffine),
       ψ' = (Hom.ofIsogeny ψ).map ((algebraMap L L').comp (algebraMap K L)) ∧
+      ψ_res.degree = N ∧
       ∀ (Q : ((W⁄L)⁄L').toAffine.Point) (n : ℕ), (n : 𝓀[L']) ≠ 0 → n • Q = 0 →
         WeierstrassCurve.Affine.Point.reductionHom (valuation L') (ψ'.pointMap Q) =
           ψ_res.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q) := by
@@ -1837,7 +1846,28 @@ theorem exists_reduced_isogeny.{u}
   let φ_res0 : Hom (Wres⁄𝓀[L']).toAffine (((W'⁄L)⁄L').reduction 𝒪[L']).toAffine :=
     (Hom.ofIsogeny (Isogeny.variableChangeIsogeny (D_int.map (residue 𝒪[L'])) hD_res)).comp
       (Hom.ofIsogeny ψ_Vres)
-  obtain ⟨ψ_res, hψ_res⟩ := exists_hom_cast_source hWL'_red φ_res0
+  obtain ⟨ψ_res, hψ_res_deg, hψ_res⟩ := exists_hom_cast_source_degree hWL'_red φ_res0
+  have hdegres : ψ_res.degree = N := by
+    rw [hψ_res_deg]
+    have e1 : ψL.degree = N :=
+      (congrArg Isogeny.degree hψL_eq).symm.trans ((Isogeny.degree_map ψ _).trans hdeg)
+    have hcardK : Nat.card ψL.ker = N := by
+      have h1 := Isogeny.degree_comp (Isogeny.variableChangeIsogeny D hD)
+        (WeierstrassCurve.Affine.veluIsogeny (W⁄L).toAffine ψL.ker)
+      rw [hfac, Isogeny.degree_variableChangeIsogeny, one_mul,
+        WeierstrassCurve.Affine.degree_veluIsogeny, e1] at h1
+      exact h1.symm
+    have hc1 : Nat.card Φ' = N := by
+      rw [← hcardK]
+      exact AddSubgroup.card_map_of_injective (mapAlongSelfHom_injective _ _)
+    have hc2 : Nat.card Φ_res' = N := by rw [← hc1]; exact (Nat.card_congr eΦ').symm
+    have hc3 : Nat.card Φ_res = N := by
+      rw [← hc2]
+      exact (AddSubgroup.card_map_of_injective (mapAlongSelfHom_injective _ _)).symm
+    have hVres : ψ_Vres.degree = Nat.card Φ_res :=
+      (Isogeny.degree_map _ _).trans (WeierstrassCurve.Affine.degree_veluIsogeny _ _)
+    rw [Hom.degree_comp, Hom.degree_ofIsogeny, Hom.degree_ofIsogeny,
+      Isogeny.degree_variableChangeIsogeny, one_mul, hVres, hc3]
   have hNL' : (N : 𝓀[L']) ≠ 0 := by
     rwa [← map_natCast (algebraMap 𝓀[L] 𝓀[L']),
       map_ne_zero_iff _ (algebraMap 𝓀[L] 𝓀[L']).injective]
@@ -1848,7 +1878,7 @@ theorem exists_reduced_isogeny.{u}
     inferInstance, inferInstance, inferInstance, inferInstance, L', inferInstance, inferInstance,
     inferInstance, inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
     inferInstance, hWL'_ell, hWL'_min, hWL'_intEll, hW'L'_ell, hW'L'_min, hW'L'_intEll,
-    hWred_ell, hW'red_ell, ψ'', ψ_res, hψL_map.symm, ?_⟩
+    hWred_ell, hW'red_ell, ψ'', ψ_res, hψL_map.symm, hdegres, ?_⟩
   intro Q n hn hnQ
   refine Eq.trans ?_ (hψ_res _).symm
   rw [heq']

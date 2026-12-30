@@ -60,7 +60,8 @@ theorem exists_mu_sigma_eq {E : Type*} [Field E] [NumberField E]
       μr.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation K) (s Q)))
     (hsc : ∀ Q ∈ S, WeierstrassCurve.Affine.Point.reductionHom (valuation K) (s Q) =
       Fr.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation K) Q)) :
-    ∃ a e : ℤ, ∀ Q ∈ S, ∀ n : ℕ, (n : 𝓀[K]) ≠ 0 → n • Q = 0 → n • s Q = 0 →
+    ∃ a e : ℤ, μr.comp Fr = a • (1 : Hom _ _) + e • ψr ∧
+      ∀ Q ∈ S, ∀ n : ℕ, (n : 𝓀[K]) ≠ 0 → n • Q = 0 → n • s Q = 0 →
       μ.pointMap (s Q) = a • Q + e • ψ.pointMap Q := by
   have : Finite 𝓀[K] := inferInstance
   obtain ⟨ι, hι, hsurj⟩ := VasiuICM.TauCetiBridge.CMActionGen.exists_cmAction_surjective
@@ -69,7 +70,7 @@ theorem exists_mu_sigma_eq {E : Type*} [Field E] [NumberField E]
   obtain ⟨a, e, rfl⟩ := exists_int_add_mul_gen hE pb x
   have hιx : ι ((a : 𝓞 E) + e * pb.gen) = a • (1 : Hom _ _) + e • ψr := by
     rw [map_add, map_mul, map_intCast, map_intCast, hι, zsmul_eq_mul, zsmul_eq_mul, mul_one]
-  refine ⟨a, e, fun Q hQ n hn hnQ hnsQ ↦ ?_⟩
+  refine ⟨a, e, by rw [← hx, hιx], fun Q hQ n hn hnQ hnsQ ↦ ?_⟩
   have key := VasiuICM.TauCetiBridge.SigmaEquation.mu_sigma_eq W W' μ μr
     (a • (1 : Hom W.toAffine W.toAffine) + e • ψ) (a • (1 : Hom _ _) + e • ψr) Fr
     (by rw [← hx, hιx]) hn Q (s Q) hnQ hnsQ (hsc Q hQ) (hμc Q hQ) (by
