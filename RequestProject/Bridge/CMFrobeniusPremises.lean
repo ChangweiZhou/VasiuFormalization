@@ -98,6 +98,48 @@ theorem latticeCurveOver_map_of_map (F : IntermediateField ℚ ℂ) (h2 : L.g₂
   · rw [WeierstrassCurve.map_a₆, hσ]
     exact h6
 
+section Conjugate
+
+variable {K : Type*} [Field K] [ValuativeRel K] [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K]
+
+/-- A valuation-preserving automorphism, restricted to the valuation ring. -/
+def integerHom (τ : K ≃+* K) (hτ : ∀ x, valuation K (τ x) = valuation K x) : 𝒪[K] →+* 𝒪[K] where
+  toFun x := ⟨τ (x : K), by
+    rw [Valuation.mem_integer_iff, hτ]; exact (Valuation.mem_integer_iff _ _).1 x.2⟩
+  map_one' := Subtype.ext (map_one τ)
+  map_mul' x y := Subtype.ext (map_mul τ (x : K) y)
+  map_zero' := Subtype.ext (map_zero τ)
+  map_add' x y := Subtype.ext (map_add τ (x : K) y)
+
+omit [TopologicalSpace K] [IsNonarchimedeanLocalField K] in
+theorem algebraMap_integerHom (τ : K ≃+* K) (hτ : ∀ x, valuation K (τ x) = valuation K x) :
+    (algebraMap 𝒪[K] K).comp (integerHom τ hτ) = (τ : K →+* K).comp (algebraMap 𝒪[K] K) :=
+  RingHom.ext fun _ ↦ rfl
+
+/-- **Good reduction is preserved by a valuation-preserving automorphism.** -/
+theorem hasGoodReduction_map (τ : K ≃+* K) (hτ : ∀ x, valuation K (τ x) = valuation K x)
+    (W : WeierstrassCurve K) [IsMinimal 𝒪[K] W] [hW : (integralModel 𝒪[K] W).IsElliptic] :
+    (W.map (τ : K →+* K)).HasGoodReduction 𝒪[K] := by
+  have heq : ((integralModel 𝒪[K] W).map (integerHom τ hτ)).baseChange K =
+      W.map (τ : K →+* K) := by
+    conv_rhs => rw [← baseChange_integralModel_eq 𝒪[K] W]
+    rw [WeierstrassCurve.baseChange, WeierstrassCurve.baseChange, WeierstrassCurve.map_map,
+      WeierstrassCurve.map_map, algebraMap_integerHom]
+  rw [← heq, hasGoodReduction_baseChange_iff_isUnit_algebraMap_Δ, map_Δ, Algebra.algebraMap_self,
+    RingHom.id_apply]
+  exact hW.isUnit.map _
+
+/-- The integral model of the conjugate is elliptic. -/
+theorem isElliptic_integralModel_map (τ : K ≃+* K) (hτ : ∀ x, valuation K (τ x) = valuation K x)
+    (W : WeierstrassCurve K) [IsMinimal 𝒪[K] W] [(integralModel 𝒪[K] W).IsElliptic] :
+    haveI := (hasGoodReduction_map τ hτ W).toIsMinimal
+    (integralModel 𝒪[K] (W.map (τ : K →+* K))).IsElliptic := by
+  have := (hasGoodReduction_map τ hτ W).toIsMinimal
+  exact ⟨(hasGoodReduction_iff_isUnit_integralModel_Δ 𝒪[K] _).1 (hasGoodReduction_map τ hτ W)⟩
+
+end Conjugate
+
 /-- **The CM main theorem at one Frobenius, level `N`**, with the CM premises proved. -/
 theorem frobenius_level' {L L' : PeriodPair} (F : IntermediateField ℚ ℂ) [NumberField F]
     (h2 : L.g₂ ∈ F) (h3 : L.g₃ ∈ F) (h2' : L'.g₂ ∈ F) (h3' : L'.g₃ ∈ F) (σ : ℂ ≃+* ℂ)
@@ -113,12 +155,6 @@ theorem frobenius_level' {L L' : PeriodPair} (F : IntermediateField ℚ ℂ) [Nu
     [IsMinimal 𝒪[w.adicCompletion F] ((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F))]
     [(integralModel 𝒪[w.adicCompletion F]
       ((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F))).IsElliptic]
-    [IsMinimal 𝒪[w.adicCompletion F] (((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F)).map
-      (DecompositionFrob.σw v w ⟨σF, hfr.mem_stabilizer⟩ :
-        w.adicCompletion F →+* w.adicCompletion F))]
-    [(integralModel 𝒪[w.adicCompletion F] (((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F)).map
-      (DecompositionFrob.σw v w ⟨σF, hfr.mem_stabilizer⟩ :
-        w.adicCompletion F →+* w.adicCompletion F))).IsElliptic]
     {E' : Type*} [Field E'] [NumberField E']
     (hE : Module.finrank ℚ E' = 2) (pb : PowerBasis ℤ (𝓞 E')) {b c : ℤ}
     (hdisc : b ^ 2 - 4 * c < 0) (hθgen : pb.gen ^ 2 - b * pb.gen + c = 0)
@@ -143,6 +179,10 @@ theorem frobenius_level' {L L' : PeriodPair} (F : IntermediateField ℚ ℂ) [Nu
           (((m : ℂ)⁻¹ * (a + e * (θ : ℂ)) * z : ℂ) : ℂ ⧸ L'.lattice.toAddSubgroup)) ∧
       (∀ z : ℂ, (m : ℂ)⁻¹ * (a + e * (θ : ℂ)) * z ∈ L'.lattice ↔
         (p : ℂ) * z ∈ L.lattice ∧ ((θ : ℂ) - r) * z ∈ L.lattice) := by
+  have := (hasGoodReduction_map (DecompositionFrob.σw v w ⟨σF, hfr.mem_stabilizer⟩)
+    (DecompositionFrob.valuation_σw v w _) ((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F))).toIsMinimal
+  have := isElliptic_integralModel_map (DecompositionFrob.σw v w ⟨σF, hfr.mem_stabilizer⟩)
+    (DecompositionFrob.valuation_σw v w _) ((latticeCurveOver L F h2 h3)⁄(w.adicCompletion F))
   have hdeg : μd.degree = (scalarIsogeny m hm).degree := by
     rw [← hμd]
     exact (Isogeny.degree_map μd (algebraMap F ℂ)).symm
