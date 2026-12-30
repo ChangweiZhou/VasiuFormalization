@@ -123,6 +123,35 @@ theorem compat_step (f : Hom X.toAffine Y.toAffine)
     (cast_symm_cast hX _))
   exact (castHom₂_pointMap hX.symm hY.symm _ _).symm
 
+/-- **One step of the tower for an arbitrary pair of points**: if `red R = fr (red Q)` at level
+`K`, then the same holds for the images at level `L`. -/
+theorem compat_point (fr : Hom (X.reduction 𝒪[K]).toAffine (Y.reduction 𝒪[K]).toAffine)
+    (Q : X.toAffine.Point) (R : Y.toAffine.Point)
+    (hQ : WeierstrassCurve.Affine.Point.reductionHom (valuation K) R =
+      fr.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation K) Q)) :
+    WeierstrassCurve.Affine.Point.reductionHom (W := (Y⁄L).toAffine) (valuation L)
+        (R.mapAlong (algebraMap K L) (algebraMap K L).injective) =
+      (mapRed X Y hX hY fr).pointMap
+        (WeierstrassCurve.Affine.Point.reductionHom (valuation L)
+          ((Q.mapAlong (algebraMap K L) (algebraMap K L).injective : (X⁄L).toAffine.Point))) := by
+  have h1 := VeluPointMap.reductionHom_mapAlong_eq X hX Q
+  have h2 := VeluPointMap.reductionHom_mapAlong_eq Y hY R
+  have hmid : AddEquiv.cast (M := fun E : WeierstrassCurve 𝓀[L] ↦ E.toAffine.Point) hY
+      (WeierstrassCurve.Affine.Point.reductionHom (W := (Y⁄L).toAffine) (valuation L)
+        (R.mapAlong (algebraMap K L) (algebraMap K L).injective)) =
+      (fr.map (algebraMap 𝓀[K] 𝓀[L])).pointMap
+        (AddEquiv.cast (M := fun E : WeierstrassCurve 𝓀[L] ↦ E.toAffine.Point) hX
+          (WeierstrassCurve.Affine.Point.reductionHom (valuation L)
+            (Q.mapAlong (algebraMap K L) (algebraMap K L).injective))) := by
+    refine h2.trans ?_
+    rw [h1, hQ]
+    exact (Hom.pointMap_map fr (algebraMap 𝓀[K] 𝓀[L]) _).symm
+  refine (cast_symm_cast hY _).symm.trans ?_
+  rw [hmid, mapRed]
+  refine Eq.trans ?_ (congrArg (castHom₂ hX.symm hY.symm (fr.map (algebraMap 𝓀[K] 𝓀[L]))).pointMap
+    (cast_symm_cast hX _))
+  exact (castHom₂_pointMap hX.symm hY.symm _ _).symm
+
 end Step
 
 end VasiuICM.TauCetiBridge.ReductionTower
