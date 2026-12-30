@@ -263,3 +263,8 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
   exists_reduced_endomorphism_diffCoeff (local field K, good reduction after C, 2,b,c units mod p) and
   exists_reduced_endomorphism_diffCoeff_numberField (F number field, place v, φ over F): ψ_res quadratic, and diffCoeff ψ_res = residue of the image of diffCoeff φ.
 - NEXT: (b)-(d) the λ : E → σE step. First: two-curve analytic descent (Hom(E_𝔞, E_𝔟) over a common number field B, compatible with ℂ), then μ ∈ Hom(σE, E) of degree prime to p, μ̃∘F ∈ End(Ẽ) = image of O_E (surjective_of_isOrdinary), factor [α] = μ∘λ.
+
+## 2026-12-30 03:00 UTC: two-curve descent and (a) DONE
+- TauCetiAnalyticIsogenyDescent.lean: fieldPullback_genericY_eq₂, weierstrassP_mul_eq_div₂, exists_xRatFunc_model₂, pullbackConst_mem (c² = 1/lc(x∘φ) ∈ A), existsUnique_descent_scalarIsogeny₂ (ℂ/Λ → ℂ/Λ' descends to A ⊇ g₂,g₃ of both, A closed under integral elements). Standard axioms.
+- CMFrobeniusReduction.lean: pointMap_relativeFrobeniusIsogeny (p-power on coordinates), reductionHom_mapAlong_eq_relativeFrobenius = CM-4e (a): if σ̄ = x ↦ x^p then red(σP) = F_rel(red P), (σW)~ = W̃^(p). Standard axioms.
+- NEXT: (b) for a σ-conjugate: need "σ applied to a lattice curve over B is a lattice curve" i.e. σE_𝔞 ≅ ℂ/𝔟 for some lattice 𝔟 with CM by the same order (σ maps the CM curve to a CM curve, j(σE) algebraic, uniformization of an elliptic curve over ℂ: TauCeti's lattice classification? see TauCetiLatticeClassification.lean); then μ via existsUnique_descent_scalarIsogeny₂, μ̃ via exists_reduced_isogeny, μ̃∘F_rel ∈ image of O_E (surjective_of_isOrdinary).
