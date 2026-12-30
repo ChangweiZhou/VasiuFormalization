@@ -61,4 +61,11 @@ theorem mulMap_sC_eq {m θ : ℂˣ} (hm : ∀ z ∈ L'.lattice, (m : ℂ) * z �
   rw [this]
   exact H
 
+theorem sC_injective : Function.Injective (sC σ hcurve) := by
+  intro x y hxy
+  simp only [sC, AddMonoidHom.coe_comp, Function.comp_apply, AddEquiv.coe_toAddMonoidHom,
+    EmbeddingLike.apply_eq_iff_eq] at hxy
+  rw [Affine.Point.mapAlongHom_apply, Affine.Point.mapAlongHom_apply] at hxy
+  exact L.weierstrassPointEquiv.injective (Affine.Point.mapAlong_injective _ _ hxy)
+
 end VasiuICM.TauCetiBridge.SigmaComplex

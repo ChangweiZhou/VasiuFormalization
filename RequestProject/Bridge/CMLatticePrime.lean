@@ -58,8 +58,7 @@ theorem lattice_eq_inv_prime {b c : ℤ} (hθq : θ ^ 2 - b * θ + c = 0)
     {m : ℂ} (hm : m ≠ 0) (hmΛ : ∀ x ∈ Λ', m * x ∈ Λ)
     (hdΛ : ∀ x ∈ Λ, ∃ y ∈ Λ', (d : ℂ) * x = m * y)
     (hγΛ : ∀ x ∈ Λ, m⁻¹ * (a + e * θ) * x ∈ Λ')
-    (hinj : ∀ (z : ℂ) (n : ℕ), n.Coprime p → (n : ℂ) * z ∈ Λ →
-      m⁻¹ * (a + e * θ) * z ∈ Λ' → z ∈ Λ) (z : ℂ) :
+    (hinj : ∀ z : ℂ, (d : ℂ) * z ∈ Λ → m⁻¹ * (a + e * θ) * z ∈ Λ' → z ∈ Λ) (z : ℂ) :
     m⁻¹ * (a + e * θ) * z ∈ Λ' ↔ (p : ℂ) * z ∈ Λ ∧ (θ - r) * z ∈ Λ := by
   set β : ℂ := a + e * θ with hβdef
   set βbar : ℂ := (a + e * b : ℤ) - e * θ with hβbar
@@ -78,7 +77,7 @@ theorem lattice_eq_inv_prime {b c : ℤ} (hθq : θ ^ 2 - b * θ + c = 0)
       rwa [← mul_assoc, ← mul_assoc, mul_inv_cancel₀ hm, one_mul] at this
     -- `p z ∈ Λ`: `d (p z) = βbar (β z) ∈ Λ` and `p z` is in `γ⁻¹ Λ'`
     have hpz : (p : ℂ) * z ∈ Λ := by
-      refine hinj _ d ((Nat.coprime_comm.1 ((Nat.Prime.coprime_iff_not_dvd hp).2 hpd))) ?_ ?_
+      refine hinj _ ?_ ?_
       · have := hβbarΛ _ hβz
         rw [← mul_assoc, hnorm] at this; push_cast at this
         convert this using 1; ring
