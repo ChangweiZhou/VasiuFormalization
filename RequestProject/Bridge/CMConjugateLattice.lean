@@ -1,5 +1,7 @@
 import PaperLib.NumberTheory.ClassFieldHecke.ComplexTorus
 import RequestProject.Bridge.TauCetiAnalyticCMAlgebraic
+import PaperLib.NumberTheory.ClassFieldHecke.VeluPointMap
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 
 /-!
 # Lattices of CM curves are commensurable (CM-4e (b), first part)
@@ -104,5 +106,60 @@ theorem exists_mul_subset (L M : PeriodPair) {α l : ℂ} (hα : α.im ≠ 0)
   rw [e1, hβ]
   push_cast at hDu hDv ⊢
   linear_combination (-(y : ℂ) * L.ω₁) * hDu - (y : ℂ) * ((α - m) / n * L.ω₁) * hDv
+
+/-- **The conjugate of a lattice curve is a lattice curve**: for a ring endomorphism `σ` of `ℂ`
+there is a period pair `M` with `σ E_Λ = E_M`. -/
+theorem exists_map_eq (L : PeriodPair) (σ : ℂ →+* ℂ) :
+    ∃ M : PeriodPair, L.weierstrassCurve.map σ = M.weierstrassCurve := by
+  have hΔ0 : L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0 := by
+    rw [← PeriodPair.weierstrassCurve_Δ]
+    exact L.weierstrassCurve_Δ_ne_zero
+  have hΔ : (σ L.g₂) ^ 3 - 27 * (σ L.g₃) ^ 2 ≠ 0 := by
+    have h : σ (L.g₂ ^ 3 - 27 * L.g₃ ^ 2) ≠ 0 := (map_ne_zero σ).mpr hΔ0
+    simpa [map_sub, map_mul, map_pow, map_ofNat] using h
+  obtain ⟨M, hM2, hM3⟩ := PeriodPair.exists_g₂_g₃_eq hΔ
+  refine ⟨M, ?_⟩
+  ext <;> simp [PeriodPair.weierstrassCurve_a₁, PeriodPair.weierstrassCurve_a₂,
+    PeriodPair.weierstrassCurve_a₃, hM2, hM3, map_div₀, map_ofNat]
+
+theorem multiplier_of_eq (M : PeriodPair) {W : WeierstrassCurve ℂ} [W.IsElliptic]
+    (hW : W = M.weierstrassCurve) (φ : Hom W.toAffine W.toAffine) {b c : ℤ}
+    (hφ : φ ^ 2 - b • φ + c • 1 = 0) :
+    ∃ l : ℂ, (∀ z ∈ M.lattice, l * z ∈ M.lattice) ∧ l ^ 2 - b * l + c = 0 := by
+  subst hW
+  obtain ⟨l, hl, hlM⟩ := exists_multiplier M φ
+  exact ⟨l, hlM, multiplier_quadratic M hφ hl⟩
+
+theorem im_ne_zero_of_quadratic {b c : ℤ} (hdisc : b ^ 2 - 4 * c < 0) {α : ℂ}
+    (hα : α ^ 2 - b * α + c = 0) : α.im ≠ 0 := by
+  intro him
+  have hre := congrArg Complex.re hα
+  simp [sq, him] at hre
+  have hd : ((b : ℝ) ^ 2 - 4 * c) < 0 := by exact_mod_cast hdisc
+  nlinarith [sq_nonneg (2 * α.re - b)]
+
+/-- **CM-4e (b), existence.** If `α` is a non-real multiplier of `Λ` and `σ E_Λ = E_M`, then
+there is a nonzero `a` with `a Λ_M ⊆ Λ`: a nonzero isogeny `σ E_Λ → E_Λ`. -/
+theorem exists_mul_subset_of_map_eq (L : PeriodPair) {b c : ℤ} (hdisc : b ^ 2 - 4 * c < 0)
+    (α : L.lattice.leftOrder) (hα : (α : ℂ) ^ 2 - b * α + c = 0) (σ : ℂ →+* ℂ)
+    (M : PeriodPair) (hM : L.weierstrassCurve.map σ = M.weierstrassCurve) :
+    ∃ a : ℂˣ, ∀ z ∈ M.lattice, (a : ℂ) * z ∈ L.lattice := by
+  have hαL : ∀ z ∈ L.lattice, (α : ℂ) * z ∈ L.lattice := fun z hz ↦
+    Submodule.mem_leftOrder_iff.mp α.property z hz
+  have hα0 : (α : ℂ).im ≠ 0 := im_ne_zero_of_quadratic hdisc hα
+  set φ := VasiuICM.TauCetiBridge.AnalyticCM.analyticEndRingHom L α
+  have hα' : α ^ 2 - b • α + c • (1 : L.lattice.leftOrder) = 0 := by
+    apply Subtype.ext; simpa [zsmul_eq_mul] using hα
+  have hφ : φ ^ 2 - b • φ + c • 1 = 0 := by
+    have := congrArg (VasiuICM.TauCetiBridge.AnalyticCM.analyticEndRingHom L) hα'
+    rwa [map_add, map_sub, map_pow, map_zsmul, map_zsmul, map_one, map_zero] at this
+  have hφσ := TauCeti.VeluPointMap.map_quadratic_relation hφ σ
+  obtain ⟨l, hlM, hl⟩ := multiplier_of_eq M (W := L.weierstrassCurve.map σ) hM (φ.map σ) hφσ
+  have hfac : (l - α) * (l - (b - α)) = 0 := by linear_combination hl - hα
+  rcases mul_eq_zero.1 hfac with h | h
+  · have hl' : l = (0 : ℚ) + (1 : ℚ) * (α : ℂ) := by push_cast; linear_combination h
+    exact exists_mul_subset L M hα0 hαL (by rw [hl']; simpa using hα0) hlM 0 1 hl'
+  · have hl' : l = ((b : ℚ) : ℂ) + ((-1 : ℚ) : ℂ) * (α : ℂ) := by push_cast; linear_combination h
+    exact exists_mul_subset L M hα0 hαL (by rw [hl']; simpa using hα0) hlM b (-1) hl'
 
 end VasiuICM.TauCetiBridge.CMConjugate
