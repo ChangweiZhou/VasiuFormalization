@@ -1,0 +1,20 @@
+import RequestProject.Bridge.Stacks
+import RequestProject.Bridge.StacksSmoothNormal
+import RequestProject.Bridge.StacksFiniteFlat
+import RequestProject.Bridge.GeometricallyConnected
+
+/-! # Step 5A (Stacks half): Isolated Stacks & Mathlib Bridge Axiom Gate -/
+
+#print axioms VasiuICM.StacksBridge.isAffineHom_descendsAlong_fpqc
+#print axioms VasiuICM.StacksBridge.descentData_isFamilyEffective_of_isAffineHom
+#print axioms VasiuICM.StacksBridge.locallyOfFinitePresentationIsFppfLocalOnSource
+#print axioms VasiuICM.StacksBridge.contractedProductQuotient_inputs
+#print axioms VasiuICM.StacksBridge.isDomain_stalk_of_smooth_over_dvr
+#print axioms VasiuICM.StacksBridge.normalFlatGenericClopenExtension_smoothTestClass_of_dense
+#print axioms VasiuICM.StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_regularRing
+#print axioms VasiuICM.StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr
+#print axioms VasiuICM.StacksBridge.isFiniteLocallyFree_iff
+#print axioms VasiuICM.StacksBridge.isFiniteLocallyFreeOfRank_iff
+#print axioms VasiuICM.StacksBridge.appTop_injective_of_flat_of_surjective
+#print axioms VasiuICM.StacksBridge.section_ext_of_flat_of_jointlySurjective
+#print axioms VasiuICM.MathlibBridge.hasGeometricallyConnectedFibres_of_geometricallyConnected

@@ -1,6 +1,7 @@
 import RequestProject.Conditional.CorrectedPreabelianTransferBase
 import RequestProject.Concrete.AffineGroupMorphismProperties
 import RequestProject.Foundations.ClosedImmersionFiniteUnramifiedInjective
+import RequestProject.Va3.DerivedCentralIsogeny
 
 /-!
 # Va3 Remark 3.2.14, stated for the model boundary (open item of roadmap step 5)
@@ -31,6 +32,20 @@ universe v
 
 variable {S : ShimuraDatumBoundary.{v}}
 
+/-- Extract the decoupled algebraic-group `DerivedCentralIsogenyData` carried by a finite map of
+Shimura quadruples. -/
+def FiniteShimuraQuadrupleMap.derivedCentralIsogenyData
+    {G₁ G₂ : AffineGroupHopf.{0, v} ℚ}
+    {X₁ X₂ : S.Datum} {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
+    {v₁ : ReflexPrimeDatum (S.reflexField X₁)} {v₂ : ReflexPrimeDatum (S.reflexField X₂)}
+    (f : FiniteShimuraQuadrupleMap S G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂) :
+    DerivedCentralIsogenyData G₁ G₂ f.tripleMap.pairMap.hom where
+  sourceDerived := f.tripleMap.sourceDerived
+  targetDerived := f.tripleMap.targetDerived
+  derivedMap := f.tripleMap.derivedMap
+  derivedMap_commutes := f.tripleMap.derivedMap_commutes
+  derivedMap_isCentralIsogeny := f.tripleMap.derivedMap_isCentralIsogeny
+
 /-- Replace the target level of a finite map of quadruples by a smaller one that still contains
 the image of the source level. -/
 def FiniteShimuraQuadrupleMap.withTargetLevel {G₁ G₂ : AffineGroupHopf.{0, v} ℚ}
@@ -51,6 +66,19 @@ def FiniteShimuraQuadrupleMap.withTargetLevel {G₁ G₂ : AffineGroupHopf.{0, v
       levelCompatibility := h }
   targetReflexField_le_source := f.targetReflexField_le_source
   sourcePrime_liesOver_target := f.sourcePrime_liesOver_target
+
+/-- Replacing the target level leaves the decoupled derived-group central isogeny datum unchanged. -/
+@[simp]
+theorem FiniteShimuraQuadrupleMap.withTargetLevel_derivedCentralIsogenyData
+    {G₁ G₂ : AffineGroupHopf.{0, v} ℚ}
+    {X₁ X₂ : S.Datum} {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
+    {v₁ : ReflexPrimeDatum (S.reflexField X₁)} {v₂ : ReflexPrimeDatum (S.reflexField X₂)}
+    (f : FiniteShimuraQuadrupleMap S G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂) (H₂' : FiniteAdelicLevel G₂)
+    (h : H₁.MapsTo H₂' f.tripleMap.pairMap.hom) :
+    FiniteShimuraQuadrupleMap.derivedCentralIsogenyData
+        (FiniteShimuraQuadrupleMap.withTargetLevel f H₂' h) =
+      FiniteShimuraQuadrupleMap.derivedCentralIsogenyData f :=
+  rfl
 
 /-- **[Va3, Remark 3.2.14] / [De1, 1.15], for the boundary `B`.** For a finite map of quadruples
 whose group map is a closed immersion (an injective map of Shimura pairs) and a compact open

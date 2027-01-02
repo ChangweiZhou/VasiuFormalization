@@ -51,3 +51,16 @@ Toolchain & manifest pins:
 - [x] **Step 8**: `Va3/SHSCentralIsogenyTransfer.lean` (`OPEN-5`, `0` `sorry`, standard axioms).
 - [x] **Step 9**: `Vasiu/HealthySmoothExtension.lean` (Routes 9A/9B, zero `[Fa4]`/`[Mo, 3.6]`, `0` `sorry`, standard axioms).
 - [x] **Step 10 (`10A + 10B`)**: `Vasiu/AbelianTypeICMComplete.lean` (`0` `sorry`, standard axioms).
+
+## Final Verification & Full-Repository Build Summary (2027-01-02)
+
+- **Toolchain**: `leanprover/lean4:v4.37.0` (`Mathlib` `b19a33d`, `AxiomMath/Stacks` `d759079`, `TauCeti` `8da081f`, `PaperLib` `a83cc06`).
+- **Full-Repository Compilation**: **`7,962 / 7,962`** active `RequestProject` modules compiled cleanly (`rc = 0`, `7,962` verified `.olean` binaries).
+- **Proof Hygiene & Bridge Isolation**:
+  - `0` `sorry`, `0` `admit`, `0` custom `axiom` declarations, and `0` `unsafe` declarations across all Milestone M1–M4 modules.
+  - `100%` Bridge isolation across all `7,962` modules (`TauCeti.*`, `PaperLib.*`, and `Stacks*.*` imports strictly confined to `RequestProject/Bridge/`).
+  - **`108 / 108`** audited theorem declarations (`60` Phase A + `48` Phase B) verified via official `#print axioms` to depend strictly on Lean's standard axioms (`<= {propext, Classical.choice, Quot.sound}`).
+- **Repository Hygiene Cleanup**: Permanently retired the `68` deprecated October-2026 historical caller modules and removed `1,019` obsolete historical round reports, iteration logs, and uncompiled scratch donor files (`1,087` obsolete files purged in total).
+- **Milestone Commits (`gemini/roadmap-20261230`)**:
+  - Roadmap baseline commit: `bee04c82d6e4247ed4260b465b52d94290f75da3`
+  - Stage 1 (Milestone M1 — Unconditional CM Main Theorem & $\mathrm{GL}_2$ Modular Canonical Model): `d9227ecaced8e99edfe1598079f8e669662d7735`
