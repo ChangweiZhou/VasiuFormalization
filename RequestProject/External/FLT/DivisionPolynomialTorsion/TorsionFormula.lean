@@ -78,18 +78,18 @@ theorem isCoprime_ΨSq_succ [W.IsElliptic] (n : ℕ) :
     (Affine.equation_iff_nonsingular).mp heq
 
   have hψ0 : ((W.baseChange K).ψ (n : ℤ)).evalEval x₀ y₀ = 0 := by
-    have h2 := evalEval_ψ_sq (W.baseChange K) heq (n : ℤ)
+    have h2 := evalEval_ψ_sq_FLT (W.baseChange K) heq (n : ℤ)
     rw [hn0] at h2
     exact (pow_eq_zero_iff two_ne_zero).mp h2
   have hψ1 : ((W.baseChange K).ψ ((n : ℤ) + 1)).evalEval x₀ y₀ = 0 := by
-    have h2 := evalEval_ψ_sq (W.baseChange K) heq ((n : ℤ) + 1)
+    have h2 := evalEval_ψ_sq_FLT (W.baseChange K) heq ((n : ℤ) + 1)
     rw [hn1] at h2
     exact (pow_eq_zero_iff two_ne_zero).mp h2
 
   have h0 : (n : ℤ) • (Affine.Point.some (x := x₀) (y := y₀) hns) = 0 :=
-    (smul_eq_zero_iff_evalEval_ψ (W.baseChange K) hns (n : ℤ)).mpr hψ0
+    (smul_eq_zero_iff_evalEval_ψ_FLT (W.baseChange K) hns (n : ℤ)).mpr hψ0
   have h1 : ((n : ℤ) + 1) • (Affine.Point.some (x := x₀) (y := y₀) hns) = 0 :=
-    (smul_eq_zero_iff_evalEval_ψ (W.baseChange K) hns ((n : ℤ) + 1)).mpr hψ1
+    (smul_eq_zero_iff_evalEval_ψ_FLT (W.baseChange K) hns ((n : ℤ) + 1)).mpr hψ1
   have hP : (Affine.Point.some (x := x₀) (y := y₀) hns : (W.baseChange K).toAffine.Point) = 0 := by
     have hsub := sub_smul ((n : ℤ) + 1) (n : ℤ) (Affine.Point.some (x := x₀) (y := y₀) hns)
     rw [h1, h0, sub_zero, add_sub_cancel_left, one_smul] at hsub
@@ -121,22 +121,22 @@ theorem smul_formula_or_zero [W.IsElliptic] {n : ℕ} (_hn : 0 < n) {x₀ y₀ :
     (((W.baseChange K).ΨSq n).eval x₀ = 0 →
       n • (Point.some (x := x₀) (y := y₀) h : W.toAffine⟮K⟯) = 0) := by
   have heq : (W.baseChange K).toAffine.Equation x₀ y₀ := h.left
-  have hψsq := (W.baseChange K).evalEval_ψ_sq heq (n : ℤ)
+  have hψsq := (W.baseChange K).evalEval_ψ_sq_FLT heq (n : ℤ)
   constructor
   ·
     intro hΨ
     have hψ : ((W.baseChange K).ψ (n : ℤ)).evalEval x₀ y₀ ≠ 0 := by
       intro h0
       exact hΨ (by rw [← hψsq, h0]; exact zero_pow two_ne_zero)
-    have key := zsmul_eq_smulEval (W.baseChange K) h (n : ℤ)
-    have hVz : smulEval (W.baseChange K) x₀ y₀ (n : ℤ) 2 ≠ 0 := hψ
+    have key := zsmul_eq_smulEval_FLT (W.baseChange K) h (n : ℤ)
+    have hVz : smulEvalFLT (W.baseChange K) x₀ y₀ (n : ℤ) 2 ≠ 0 := hψ
     have hV := key ▸ ((n : ℤ) • Jacobian.Point.fromAffine (Point.some (x := x₀) (y := y₀) h)).nonsingular
     have hQeq : ((n : ℤ) • Jacobian.Point.fromAffine (Point.some (x := x₀) (y := y₀) h)) =
         Jacobian.Point.mk hV := Jacobian.Point.ext key
-    refine ⟨smulEval (W.baseChange K) x₀ y₀ (n : ℤ) 0 /
-        smulEval (W.baseChange K) x₀ y₀ (n : ℤ) 2 ^ 2,
-      smulEval (W.baseChange K) x₀ y₀ (n : ℤ) 1 /
-        smulEval (W.baseChange K) x₀ y₀ (n : ℤ) 2 ^ 3,
+    refine ⟨smulEvalFLT (W.baseChange K) x₀ y₀ (n : ℤ) 0 /
+        smulEvalFLT (W.baseChange K) x₀ y₀ (n : ℤ) 2 ^ 2,
+      smulEvalFLT (W.baseChange K) x₀ y₀ (n : ℤ) 1 /
+        smulEvalFLT (W.baseChange K) x₀ y₀ (n : ℤ) 2 ^ 3,
       (Jacobian.nonsingular_of_Z_ne_zero hVz).mp hV, ?_, ?_⟩
     · calc n • (Point.some (x := x₀) (y := y₀) h : W.toAffine⟮K⟯)
           = Jacobian.Point.toAffineAddEquiv (W.baseChange K)
@@ -151,13 +151,13 @@ theorem smul_formula_or_zero [W.IsElliptic] {n : ℕ} (_hn : 0 < n) {x₀ y₀ :
           ((W.baseChange K).ΨSq (n : ℤ)).eval x₀ =
           ((W.baseChange K).Φ (n : ℤ)).eval x₀
       rw [← hψsq, div_mul_cancel₀ _ (pow_ne_zero 2 hψ),
-        (W.baseChange K).evalEval_φ heq]
+        (W.baseChange K).evalEval_φ_FLT heq]
   ·
     intro hΨ
     have hψ0 : ((W.baseChange K).ψ (n : ℤ)).evalEval x₀ y₀ = 0 :=
       sq_eq_zero_iff.mp (hψsq.trans hΨ)
     rw [← natCast_zsmul]
-    exact ((W.baseChange K).smul_eq_zero_iff_evalEval_ψ h (n : ℤ)).mpr hψ0
+    exact ((W.baseChange K).smul_eq_zero_iff_evalEval_ψ_FLT h (n : ℤ)).mpr hψ0
 
 end Deep.Gen
 

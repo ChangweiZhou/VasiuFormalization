@@ -17,7 +17,7 @@ variable {F} [FunLike F R S] [RingHomClass F R S] (f : F)
 
 open scoped nonZeroDivisors
 
-open EllSequence
+open EllSequenceFLT
 
 variable {W}
 
@@ -32,7 +32,7 @@ lemma IsEllDivSequence'.map (h : IsEllDivSequence' W) : IsEllDivSequence' (f ∘
 
 namespace IsEllSequence'
 
-open EllSequence
+open EllSequenceFLT
 
 variable (ell : IsEllSequence' W)
 
@@ -83,72 +83,72 @@ protected lemma net (p q r s : ℤ) : net W p q r s = 0 := by
   simp_rw [HaveSameParity₄, Int.negOnePow_add, Int.negOnePow_two_mul, one_mul, true_and]
 include ell in
 include one two in
-lemma invar (s m n : ℤ) : invarNum W s m * invarDenom W s n = invarNum W s n * invarDenom W s m :=
+lemma invarFLT (s m n : ℤ) : invarNum W s m * invarDenom W s n = invarNum W s n * invarDenom W s m :=
   invar_of_net _ (ell.net one two) _ _ _
 end IsEllSequence'
 
 variable (b c d : R)
 
-lemma invarNum_normEDS (n : ℤ) : letI W := normEDS b c d
+lemma invarNum_normEDS_FLT (n : ℤ) : letI W := normEDS b c d
     invarNum W 1 n = W (n + 2) * W (n - 1) ^ 2 + W (n + 1) ^ 2 * W (n - 2) + W n ^ 3 * b ^ 2 := by
   simp [invarNum]
-lemma invarNum_normEDS_two : invarNum (normEDS b c d) 1 2 = (d + b ^ 4) * b := by
+lemma invarNum_normEDS_two_FLT : invarNum (normEDS b c d) 1 2 = (d + b ^ 4) * b := by
   simp [invarNum, right_distrib, ← pow_succ, ← pow_add]
-lemma invarDenom_normEDS_two : invarDenom (normEDS b c d) 1 2 = c * b := by simp [invarDenom]
+lemma invarDenom_normEDS_two_FLT : invarDenom (normEDS b c d) 1 2 = c * b := by simp [invarDenom]
 
 section Complement
 
 variable (b c d : R) (m : ℤ)
 
-def compl₂EDSAux : R :=
+def compl₂EDSAux_FLT : R :=
   preNormEDS (b ^ 4) c d (m - 2) * preNormEDS (b ^ 4) c d (m + 1) ^ 2 * if Even m then 1 else b
 
-@[simp] lemma compl₂EDSAux_zero : compl₂EDSAux b c d 0 = -1 := by simp [compl₂EDSAux]
-@[simp] lemma compl₂EDSAux_one : compl₂EDSAux b c d 1 = -b := by simp [compl₂EDSAux]
-@[simp] lemma compl₂EDSAux_neg_one : compl₂EDSAux b c d (-1) = 0 := by simp [compl₂EDSAux]
-@[simp] lemma compl₂EDSAux_two : compl₂EDSAux b c d 2 = 0 := by simp [compl₂EDSAux]
-@[simp] lemma compl₂EDSAux_neg_two : compl₂EDSAux b c d (-2) = -d := by simp [compl₂EDSAux]
+@[simp] lemma compl₂EDSAux_zero_FLT : compl₂EDSAux_FLT b c d 0 = -1 := by simp [compl₂EDSAux_FLT]
+@[simp] lemma compl₂EDSAux_one_FLT : compl₂EDSAux_FLT b c d 1 = -b := by simp [compl₂EDSAux_FLT]
+@[simp] lemma compl₂EDSAux_neg_one_FLT : compl₂EDSAux_FLT b c d (-1) = 0 := by simp [compl₂EDSAux_FLT]
+@[simp] lemma compl₂EDSAux_two_FLT : compl₂EDSAux_FLT b c d 2 = 0 := by simp [compl₂EDSAux_FLT]
+@[simp] lemma compl₂EDSAux_neg_two_FLT : compl₂EDSAux_FLT b c d (-2) = -d := by simp [compl₂EDSAux_FLT]
 
-lemma compl₂EDSAux_mul_b :
-    compl₂EDSAux b c d m * b = normEDS b c d (m - 2) * normEDS b c d (m + 1) ^ 2 := by
-  simp_rw [compl₂EDSAux, normEDS, Int.even_add, Int.even_sub, Int.not_even_one, even_two,
+lemma compl₂EDSAux_mul_b_FLT :
+    compl₂EDSAux_FLT b c d m * b = normEDS b c d (m - 2) * normEDS b c d (m + 1) ^ 2 := by
+  simp_rw [compl₂EDSAux_FLT, normEDS, Int.even_add, Int.even_sub, Int.not_even_one, even_two,
     iff_false, iff_true]; split_ifs <;> ring
 
-def compl₂EDS : R :=
+def compl₂EDS_FLT : R :=
   letI p := preNormEDS (b ^ 4) c d
   (p (m - 1) ^ 2 * p (m + 2) - p (m - 2) * p (m + 1) ^ 2) * if Even m then 1 else b
 
-lemma compl₂EDSAux_neg : compl₂EDSAux b c d (-m) = -compl₂EDS b c d m - compl₂EDSAux b c d m := by
-  simp_rw [compl₂EDSAux, compl₂EDS, neg_sub_left, neg_add_eq_sub, ← neg_sub m,
+lemma compl₂EDSAux_neg_FLT : compl₂EDSAux_FLT b c d (-m) = -compl₂EDS_FLT b c d m - compl₂EDSAux_FLT b c d m := by
+  simp_rw [compl₂EDSAux_FLT, compl₂EDS_FLT, neg_sub_left, neg_add_eq_sub, ← neg_sub m,
     preNormEDS_neg, even_neg]; ring_nf
 
-@[simp] lemma compl₂EDS_zero : compl₂EDS b c d 0 = 2 := by simp [compl₂EDS, one_add_one_eq_two]
-@[simp] lemma compl₂EDS_one : compl₂EDS b c d 1 = b := by simp [compl₂EDS]
-@[simp] lemma compl₂EDS_two : compl₂EDS b c d 2 = d := by simp [compl₂EDS]
+@[simp] lemma compl₂EDS_zero_FLT : compl₂EDS_FLT b c d 0 = 2 := by simp [compl₂EDS_FLT, one_add_one_eq_two]
+@[simp] lemma compl₂EDS_one_FLT : compl₂EDS_FLT b c d 1 = b := by simp [compl₂EDS_FLT]
+@[simp] lemma compl₂EDS_two_FLT : compl₂EDS_FLT b c d 2 = d := by simp [compl₂EDS_FLT]
 
-@[simp] lemma compl₂EDS_neg : compl₂EDS b c d (-m) = compl₂EDS b c d m := by
-  simp_rw [compl₂EDS, neg_sub_left, neg_add_eq_sub, ← neg_sub m, preNormEDS_neg, even_neg]; ring_nf
+@[simp] lemma compl₂EDS_neg_FLT : compl₂EDS_FLT b c d (-m) = compl₂EDS_FLT b c d m := by
+  simp_rw [compl₂EDS_FLT, neg_sub_left, neg_add_eq_sub, ← neg_sub m, preNormEDS_neg, even_neg]; ring_nf
 
-lemma normEDS_mul_compl₂EDS :
-    normEDS b c d m * compl₂EDS b c d m = normEDS b c d (2 * m) := by
-  rw [show compl₂EDS b c d m = complEDS₂ b c d m from rfl]
+lemma normEDS_mul_compl₂EDS_FLT :
+    normEDS b c d m * compl₂EDS_FLT b c d m = normEDS b c d (2 * m) := by
+  rw [show compl₂EDS_FLT b c d m = complEDS₂ b c d m from rfl]
   exact normEDS_mul_complEDS₂ b c d m
 
-lemma normEDS_dvd_two_mul : normEDS b c d m ∣ normEDS b c d (2 * m) :=
-  ⟨_, (normEDS_mul_compl₂EDS b c d m).symm⟩
+lemma normEDS_dvd_two_mul_FLT : normEDS b c d m ∣ normEDS b c d (2 * m) :=
+  ⟨_, (normEDS_mul_compl₂EDS_FLT b c d m).symm⟩
 
-lemma compl₂EDS_mul_b : letI W := normEDS b c d
-    compl₂EDS b c d m * b = W (m - 1) ^ 2 * W (m + 2) - W (m - 2) * W (m + 1) ^ 2 := by
-  rw [show compl₂EDS b c d m = complEDS₂ b c d m from rfl]
+lemma compl₂EDS_mul_b_FLT : letI W := normEDS b c d
+    compl₂EDS_FLT b c d m * b = W (m - 1) ^ 2 * W (m + 2) - W (m - 2) * W (m + 1) ^ 2 := by
+  rw [show compl₂EDS_FLT b c d m = complEDS₂ b c d m from rfl]
   exact complEDS₂_mul_b b c d m
 
-lemma normEDS_six_eq_mul : normEDS b c d 6 = (normEDS b c d 5 - d ^ 2) * b * c := by
-  rw [show (6 : ℤ) = 2 * 3 by rfl, ← normEDS_mul_compl₂EDS, compl₂EDS, if_neg (by decide)]
+lemma normEDS_six_eq_mul_FLT : normEDS b c d 6 = (normEDS b c d 5 - d ^ 2) * b * c := by
+  rw [show (6 : ℤ) = 2 * 3 by rfl, ← normEDS_mul_compl₂EDS_FLT, compl₂EDS_FLT, if_neg (by decide)]
   simp_rw [Int.reduceAdd, Int.reduceSub, normEDS_three, normEDS]
   rw [preNormEDS_one, preNormEDS_two, preNormEDS_four, if_neg (by decide)]
   ring
 
-namespace EllSequence
+namespace EllSequenceFLT
 
 variable (W₁ compl₂ : ℤ → R) (m : ℤ)
 
@@ -175,9 +175,9 @@ lemma compl_ofNat (n : ℕ) : compl W₁ compl₂ m n = compl' W₁ compl₂ m n
 lemma compl_neg (n : ℤ) : compl W₁ compl₂ m (-n) = -compl W₁ compl₂ m n := by
   simp [compl]
 
-def complEDS := compl (normEDS b c d) (compl₂EDS b c d) m
+def complEDS := compl (normEDS b c d) (compl₂EDS_FLT b c d) m
 
-end EllSequence
+end EllSequenceFLT
 
 end Complement
 
@@ -185,10 +185,10 @@ section Map
 
 variable {b c d}
 
-lemma map_compl₂EDS (n : ℤ) : f (compl₂EDS b c d n) = compl₂EDS (f b) (f c) (f d) n :=
+lemma map_compl₂EDS_FLT (n : ℤ) : f (compl₂EDS_FLT b c d n) = compl₂EDS_FLT (f b) (f c) (f d) n :=
   map_complEDS₂ (RingHomClass.toRingHom f) b c d n
 
-lemma EllSequence.map_compl' (W₁ compl₂ : ℤ → R) (m : ℤ) (n : ℕ) :
+lemma EllSequenceFLT.map_compl' (W₁ compl₂ : ℤ → R) (m : ℤ) (n : ℕ) :
     f (compl' W₁ compl₂ m n) = compl' (f ∘ W₁) (f ∘ compl₂) m n := by
   refine n.strong_induction_on fun n ih ↦ ?_
   obtain _|_|n := n
@@ -201,51 +201,51 @@ lemma EllSequence.map_compl' (W₁ compl₂ : ℤ → R) (m : ℤ) (n : ℕ) :
   have := (Nat.not_even_iff_odd.mp hn).pos
   omega
 
-lemma EllSequence.map_compl (W₁ compl₂ : ℤ → R) (m n : ℤ) :
+lemma EllSequenceFLT.map_compl (W₁ compl₂ : ℤ → R) (m n : ℤ) :
     f (compl W₁ compl₂ m n) = compl (f ∘ W₁) (f ∘ compl₂) m n := by
   simp [compl, map_compl']
 
 private lemma map_normEDS_fl (n : ℤ) : f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
   map_normEDS (RingHomClass.toRingHom f) b c d n
 
-lemma EllSequence.map_complEDS (m n : ℤ) :
-    f (EllSequence.complEDS b c d m n) = EllSequence.complEDS (f b) (f c) (f d) m n := by
-  simp_rw [EllSequence.complEDS, EllSequence.map_compl, Function.comp_def, map_normEDS_fl,
-    map_compl₂EDS]
+lemma EllSequenceFLT.map_complEDS (m n : ℤ) :
+    f (EllSequenceFLT.complEDS b c d m n) = EllSequenceFLT.complEDS (f b) (f c) (f d) m n := by
+  simp_rw [EllSequenceFLT.complEDS, EllSequenceFLT.map_compl, Function.comp_def, map_normEDS_fl,
+    map_compl₂EDS_FLT]
 
-lemma map_addMulSub (m n : ℤ) : f (addMulSub W m n) = addMulSub (f ∘ W) m n := by
+lemma map_addMulSub_FLT (m n : ℤ) : f (addMulSub W m n) = addMulSub (f ∘ W) m n := by
   simp_rw [addMulSub, map_mul, Function.comp]
 
-lemma map_rel₄ (p q r s : ℤ) : f (rel₄ W p q r s) = rel₄ (f ∘ W) p q r s := by
-  simp_rw [rel₄, map_add, map_sub, map_mul, map_addMulSub]
+lemma map_rel₄_FLT (p q r s : ℤ) : f (rel₄ W p q r s) = rel₄ (f ∘ W) p q r s := by
+  simp_rw [rel₄, map_add, map_sub, map_mul, map_addMulSub_FLT]
 
-lemma map_net (p q r s : ℤ) : f (net W p q r s) = net (f ∘ W) p q r s := by
-  simp_rw [net_eq_rel₄, map_rel₄]
+lemma map_net_FLT (p q r s : ℤ) : f (net W p q r s) = net (f ∘ W) p q r s := by
+  simp_rw [net_eq_rel₄, map_rel₄_FLT]
 
-lemma map_invarNum (s m : ℤ) : f (invarNum W s m) = invarNum (f ∘ W) s m := by
+lemma map_invarNum_FLT (s m : ℤ) : f (invarNum W s m) = invarNum (f ∘ W) s m := by
   simp only [invarNum, map_add, map_mul, map_pow, Function.comp]
 
-lemma map_invarDenom (s m : ℤ) : f (invarDenom W s m) = invarDenom (f ∘ W) s m := by
+lemma map_invarDenom_FLT (s m : ℤ) : f (invarDenom W s m) = invarDenom (f ∘ W) s m := by
   simp only [invarDenom, map_mul, Function.comp_apply]
 
-inductive Param : Type | B : Param | C : Param | D : Param
+inductive ParamFLT : Type | B : ParamFLT | C : ParamFLT | D : ParamFLT
 
-open Param MvPolynomial
+open ParamFLT MvPolynomial
 
-noncomputable def universalNormEDS : ℤ → MvPolynomial Param ℤ := normEDS (X B) (X C) (X D)
+noncomputable def universalNormEDS_FLT : ℤ → MvPolynomial ParamFLT ℤ := normEDS (X B) (X C) (X D)
 
-lemma normEDS_eq_aeval : normEDS b c d = (aeval (Param.rec b c d) <| universalNormEDS ·) := by
-  simp_rw [universalNormEDS, map_normEDS_fl, aeval_X]
+lemma normEDS_eq_aeval_FLT : normEDS b c d = (aeval (ParamFLT.rec b c d) <| universalNormEDS_FLT ·) := by
+  simp_rw [universalNormEDS_FLT, map_normEDS_fl, aeval_X]
 
-lemma compl₂EDS_eq_aeval :
-    compl₂EDS b c d =
-      (aeval (Param.rec b c d) <| compl₂EDS (X (R := ℤ) B) (X C) (X D) ·) := by
-  simp_rw [map_compl₂EDS, aeval_X]
+lemma compl₂EDS_eq_aeval_FLT :
+    compl₂EDS_FLT b c d =
+      (aeval (ParamFLT.rec b c d) <| compl₂EDS_FLT (X (R := ℤ) B) (X C) (X D) ·) := by
+  simp_rw [map_compl₂EDS_FLT, aeval_X]
 
-lemma complEDS_eq_aeval :
-    EllSequence.complEDS b c d =
-      (aeval (Param.rec b c d) <| EllSequence.complEDS (X (R := ℤ) B) (X C) (X D) · ·) := by
-  simp_rw [EllSequence.map_complEDS, aeval_X]
+lemma complEDS_eq_aeval_FLT :
+    EllSequenceFLT.complEDS b c d =
+      (aeval (ParamFLT.rec b c d) <| EllSequenceFLT.complEDS (X (R := ℤ) B) (X C) (X D) · ·) := by
+  simp_rw [EllSequenceFLT.map_complEDS, aeval_X]
 
 end Map
 

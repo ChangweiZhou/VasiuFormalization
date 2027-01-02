@@ -23,32 +23,32 @@ noncomputable section
 
 variable {x y : R}
 
-namespace Univ
+namespace UnivFLT
 
 -- Mathlib 4.28's affine addition and slope require a chosen equality decision.
-local instance : DecidableEq Univ.Field := Classical.decEq _
+local instance : DecidableEq UnivFLT.Field := Classical.decEq _
 
 lemma evalEval_ψ₂ : W.ψ₂.evalEval x y = polyEval W x y curve.ψ₂ := by
-  simp_rw [polyEval_apply, ← map_ψ₂, map_specialize]
+  simp_rw [polyEval_apply, ← map_ψ₂, map_specializeFLT]
 
 lemma evalEval_Ψ₃ : (C W.Ψ₃).evalEval x y = polyEval W x y (C curve.Ψ₃) := by
-  simp_rw [polyEval_apply, map_C, coe_mapRingHom, ← map_Ψ₃, map_specialize]
+  simp_rw [polyEval_apply, map_C, coe_mapRingHom, ← map_Ψ₃, map_specializeFLT]
 
 lemma evalEval_preΨ₄ : (C W.preΨ₄).evalEval x y = polyEval W x y (C curve.preΨ₄) := by
-  simp_rw [polyEval_apply, map_C, coe_mapRingHom, ← map_preΨ₄, map_specialize]
+  simp_rw [polyEval_apply, map_C, coe_mapRingHom, ← map_preΨ₄, map_specializeFLT]
 
 variable {m n : ℤ}
 
 lemma evalEval_ψ : (W.ψ n).evalEval x y = polyEval W x y (curve.ψ n) := by
-  simp_rw [polyEval_apply, ← map_ψ, map_specialize]
+  simp_rw [polyEval_apply, ← map_ψ, map_specializeFLT]
 
-lemma evalEval_φ : (W.φ n).evalEval x y = polyEval W x y (curve.φ n) := by
-  simp_rw [polyEval_apply, ← map_φ, map_specialize]
+lemma evalEval_φ_FLT : (W.φ n).evalEval x y = polyEval W x y (curve.φ n) := by
+  simp_rw [polyEval_apply, ← map_φ, map_specializeFLT]
 
-lemma evalEval_ωe : (W.ωe n).evalEval x y =  polyEval W x y (curve.ωe n) := by
-  simp_rw [polyEval_apply, ← map_ωe, map_specialize]
+lemma evalEval_ωe : (W.ωeFLT n).evalEval x y =  polyEval W x y (curve.ωeFLT n) := by
+  simp_rw [polyEval_apply, ← map_ωe_FLT, map_specializeFLT]
 
-open WeierstrassCurve (ψ φ ωe)
+open WeierstrassCurve (ψ φ ωeFLT)
 
 lemma cusp_ψ₂ : intCusp.ψ₂ = 2 * Y := by
   simp [intCusp, ψ₂, Affine.polynomialY, map_ofNat]
@@ -58,22 +58,22 @@ lemma cusp_preΨ₄ : intCusp.preΨ₄ = 2 * X ^ 6 := by simp [intCusp, preΨ₄
 
 lemma polyEval_cusp_ψ : polyEval intCusp 1 1 (curve.ψ n) = n := by
   rw [ψ, map_normEDS, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄, cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄]
-  simp [evalEval, normEDS_two_three_two_eq_id]
+  simp [evalEval, normEDS_two_three_two_eq_id_FLT]
 
 lemma polyEval_cusp_φ : polyEval intCusp 1 1 (curve.φ n) = 1 := by
   simp_rw [φ, map_sub, map_mul, map_pow, polyEval_cusp_ψ, polyEval]
   simp only [coe_eval₂RingHom, eval₂_C, eval₂_X]; ring
 
-lemma polyEval_cusp_ψc : polyEval intCusp 1 1 (curve.ψc n) = 2 := by
-  rw [ψc, map_compl₂EDS, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄]
-  simp [cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄, evalEval, compl₂EDS_two_three_two]
+lemma polyEval_cusp_ψc : polyEval intCusp 1 1 (curve.ψcFLT n) = 2 := by
+  rw [ψcFLT, map_compl₂EDS_FLT, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄]
+  simp [cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄, evalEval, compl₂EDS_two_three_two_FLT]
 
-lemma polyEval_cusp_ωe : polyEval intCusp 1 1 (curve.ωe n) = 1 := by
-  have := congr(polyEval intCusp 1 1 $(curve.two_mul_ωe n))
+lemma polyEval_cusp_ωe : polyEval intCusp 1 1 (curve.ωeFLT n) = 1 := by
+  have := congr(polyEval intCusp 1 1 $(curve.two_mul_ωe_FLT n))
   simp_rw [map_sub, map_mul, map_ofNat, polyEval_cusp_ψc] at this
-  simpa [intCusp, polyEval, specialize, curve] using! this
+  simpa [intCusp, polyEval, specializeFLT, curve] using! this
 
-abbrev ψᵤ (n : ℤ) : Univ.Field := polyToField (curve.ψ n)
+abbrev ψᵤ (n : ℤ) : UnivFLT.Field := polyToField (curve.ψ n)
 
 lemma ψᵤ_eq_normEDS :
     ψᵤ = normEDS
@@ -81,17 +81,17 @@ lemma ψᵤ_eq_normEDS :
   ext; rw [← map_normEDS]; rfl
 
 lemma isEllSequence_ψᵤ : IsEllSequence' ψᵤ := by rw [ψᵤ_eq_normEDS]; exact IsEllSequence'.normEDS
-lemma net_ψᵤ (p q r s) : EllSequence.net ψᵤ p q r s = 0 := by rw [ψᵤ_eq_normEDS]; apply net_normEDS
+lemma net_ψᵤ (p q r s) : EllSequenceFLT.net ψᵤ p q r s = 0 := by rw [ψᵤ_eq_normEDS]; apply net_normEDS_FLT
 
 lemma ψᵤ_ne_zero (h0 : n ≠ 0) : ψᵤ n ≠ 0 := fun h ↦ by
   rw [ψᵤ, polyToField_apply, map_eq_zero_iff _ (IsFractionRing.injective _ _)] at h
-  replace h := congr(ringEval cusp_equation_one_one $h)
+  replace h := congr(ringEval cusp_equation_one_one_FLT $h)
   rw [ringEval_mk, polyEval_cusp_ψ, map_zero] at h
   exact h0 h
 
 lemma polyToField_φ_ne_zero : polyToField (curve.φ n) ≠ 0 := fun h ↦ by
   rw [polyToField_apply, map_eq_zero_iff _ (IsFractionRing.injective _ _)] at h
-  replace h := congr(ringEval cusp_equation_one_one $h)
+  replace h := congr(ringEval cusp_equation_one_one_FLT $h)
   rw [ringEval_mk, polyEval_cusp_φ, map_zero] at h
   exact one_ne_zero h
 
@@ -102,9 +102,9 @@ namespace Affine
 
 variable (n)
 
-def smulX : Univ.Field := polyToField (curve.φ n) / (ψᵤ n) ^ 2
+def smulX : UnivFLT.Field := polyToField (curve.φ n) / (ψᵤ n) ^ 2
 
-def smulY : Univ.Field := polyToField (curve.ωe n) / (ψᵤ n) ^ 3
+def smulY : UnivFLT.Field := polyToField (curve.ωeFLT n) / (ψᵤ n) ^ 3
 variable {n}
 
 @[simp] lemma smulX_zero : smulX 0 = 0 := by simp [smulX, ψᵤ]
@@ -160,7 +160,7 @@ private lemma smulY_sub_negY_aux {F} [Field F] {a₁ a₃ x y z : F} (h0 : z ≠
 
 lemma smulY_sub_negY (h0 : n ≠ 0) :
     smulY n - pointedCurve.toAffine.negY (smulX n) (smulY n) = ψᵤ (2 * n) / (ψᵤ n) ^ 4 := by
-  simp_rw [Affine.negY, pointedCurve_a₁, pointedCurve_a₃, smulX, smulY, ψᵤ, ← ψc_spec, ← ωe_spec,
+  simp_rw [Affine.negY, pointedCurve_a₁, pointedCurve_a₃, smulX, smulY, ψᵤ, ← ψc_spec_FLT, ← ωe_spec_FLT,
     map_mul, map_add, map_mul, map_pow, map_ofNat]
   exact smulY_sub_negY_aux (ψᵤ_ne_zero h0)
 
@@ -171,7 +171,7 @@ lemma smulY_one_sub_negY :
 lemma smulY_one_ne_negY : smulY 1 ≠ pointedCurve.toAffine.negY (smulX 1) (smulY 1) := by
   rw [← sub_ne_zero, smulY_one_sub_negY]; exact ψᵤ_ne_zero two_ne_zero
 
-def slopeOne : Univ.Field :=
+def slopeOne : UnivFLT.Field :=
   pointedCurve.toAffine.slope (smulX 1) (smulX 1) (smulY 1) (smulY 1)
 
 lemma slopeOne_eq_neg_div : slopeOne = -polyToField curve.polynomialX / ψᵤ 2 := by
@@ -192,7 +192,7 @@ lemma addX_smul_one_smul_one :
   rw [smulX_two, Affine.addX, sub_eq_neg_add, ← eq_sub_iff_add_eq, ← neg_div _ (polyToField _),
     slopeOne_eq_neg_div, addX_smul_one_smul_one_aux (ψᵤ_ne_zero two_ne_zero)]
   simp only [map_sub, map_add, map_mul, map_pow, map_ofNat, polyToField_ψ₂Sq, ψᵤ,
-    ψ_two, ψ_three, C_Ψ₃_eq, polyToField_polynomial, pointedCurve_a₁, pointedCurve_a₂, smulX_one]
+    ψ_two, ψ_three, C_Ψ₃_eq_FLT, polyToField_polynomial, pointedCurve_a₁, pointedCurve_a₂, smulX_one]
   ring
 
 private lemma addY_smul_one_smul_one_aux {F} [Field F] {a₁ a₃ dx dy x y ψ₃ t : F} (h0 : dy ≠ 0) :
@@ -200,10 +200,10 @@ private lemma addY_smul_one_smul_one_aux {F} [Field F] {a₁ a₃ dx dy x y ψ�
       -(-dx / dy * (x - ψ₃ / dy ^ 2 - x) + y) - a₁ * (x - ψ₃ / dy ^ 2) - a₃ := by
   field_simp; ring
 
-open EllSequence in
+open EllSequenceFLT in
 lemma addY_smul_one_smul_one :
     pointedCurve.toAffine.addY (smulX 1) (smulX 1) (smulY 1) slopeOne = smulY 2 := .symm <| by
-  rw [smulY, ωe, redInvarDenom_two, one_mul, compl₂EDSAux_two, sub_zero, Affine.addY,
+  rw [smulY, ωeFLT, redInvarDenom_two, one_mul, compl₂EDSAux_two_FLT, sub_zero, Affine.addY,
     Affine.negAddY, addX_smul_one_smul_one, smulX_two, Affine.negY, Affine.negPolynomial,
     slopeOne_eq_neg_div, ← ψ₂, ← ψ_two, smulX_one, smulY_one, ψᵤ, ψᵤ, ψ_three]
   simp only [map_add, map_sub, map_mul, map_pow, map_neg, polyToField_polynomial, mul_zero]
@@ -215,10 +215,10 @@ private lemma smulY_neg_aux {F} [Field F] {a₁ a₃ x y z : F} (hz : z ≠ 0) :
 
 open Polynomial (CC) in
 
-lemma ωe_neg' : curve.ωe (-n) =
-    curve.ωe n + CC curve.a₁ * curve.φ n * curve.ψ n + CC curve.a₃ * curve.ψ n ^ 3 := by
+lemma ωe_neg' : curve.ωeFLT (-n) =
+    curve.ωeFLT n + CC curve.a₁ * curve.φ n * curve.ψ n + CC curve.a₃ * curve.ψ n ^ 3 := by
   rw [← mul_cancel_left_mem_nonZeroDivisors (mem_nonZeroDivisors_of_ne_zero Poly.two_ne_zero)]
-  simp_rw [left_distrib, two_mul_ωe, ψc_neg, ψ_neg, φ_neg]; ring
+  simp_rw [left_distrib, two_mul_ωe_FLT, ψc_neg_FLT, ψ_neg, φ_neg]; ring
 
 lemma smulY_neg (h0 : n ≠ 0) :
     smulY (-n) = pointedCurve.toAffine.negY (smulX n) (smulY n) := by
@@ -256,14 +256,14 @@ lemma smulY_add_sub_negY (hm : m ≠ 0) (hn : n ≠ 0) (add_ne : n + m ≠ 0) (s
     smulX_sub_smulX hm add_ne, smulX_sub_smulX hm hn, add_sub_cancel_left, add_sub_cancel_right]
   rw [smulY_add_sub_negY_aux]
   · congr; rw [eq_div_iff]
-    · linear_combination (norm := ring_nf) (EllSequence.net_add_sub_iff _ n m).mp (net_ψᵤ _ _ _ _)
+    · linear_combination (norm := ring_nf) (EllSequenceFLT.net_add_sub_iff _ n m).mp (net_ψᵤ _ _ _ _)
     apply_rules [mul_ne_zero, ψᵤ_ne_zero]
   all_goals apply ψᵤ_ne_zero; assumption
 
 open Affine.Point
 
 open WeierstrassCurve.Affine in
-instance : AddGroup (curve⟮Univ.Field⟯) := inferInstance
+instance : AddGroup (curve⟮UnivFLT.Field⟯) := inferInstance
 
 theorem zsmul_point_eq_smulX_smulY : n ≠ 0 →
     ∃ h : Affine.Nonsingular curveField (smulX n) (smulY n),
@@ -334,11 +334,11 @@ lemma zsmul_point_ne (h : m ≠ n) : m • Jacobian.point ≠ n • Jacobian.poi
 
 lemma point_point : Jacobian.point.point = ⟦![polyToField (C X), polyToField Y, 1]⟧ := rfl
 
-abbrev smulPoly (n : ℤ) : Fin 3 → Poly := ![curve.φ n, curve.ωe n, curve.ψ n]
+abbrev smulPoly (n : ℤ) : Fin 3 → Poly := ![curve.φ n, curve.ωeFLT n, curve.ψ n]
 
-abbrev smulRing (n : ℤ) : Fin 3 → Univ.Ring := AdjoinRoot.mk _ ∘ smulPoly n
+abbrev smulRing (n : ℤ) : Fin 3 → UnivFLT.Ring := AdjoinRoot.mk _ ∘ smulPoly n
 
-abbrev smulField (n : ℤ) : Fin 3 → Univ.Field := polyToField ∘ smulPoly n
+abbrev smulField (n : ℤ) : Fin 3 → UnivFLT.Field := polyToField ∘ smulPoly n
 
 lemma algebraMap_comp_smulRing (n : ℤ) : algebraMap _ _ ∘ smulRing n = smulField n := by
   ext i; fin_cases i <;> rfl
@@ -347,7 +347,7 @@ theorem zsmul_point_eq_smulField : (n • Jacobian.point).point = ⟦smulField n
   rw [← fin3_def (smulField n), smulField, smulPoly]
   simp_rw [Function.comp, fin3_def_ext]
   obtain rfl | hn := eq_or_ne n 0
-  · simp_rw [zero_zsmul, φ_zero, ωe_zero, ψ_zero, map_zero, map_one]; rfl
+  · simp_rw [zero_zsmul, φ_zero, ωe_zero_FLT, ψ_zero, map_zero, map_one]; rfl
   obtain ⟨ns, eq⟩ := Affine.zsmul_point_eq_smulX_smulY hn
   change (n • (Point.toAffineAddEquiv _).symm Affine.point).point = _
   rw [← map_zsmul, eq]
@@ -361,7 +361,7 @@ theorem zsmul_point_eq_smulField : (n • Jacobian.point).point = ⟦smulField n
 
 lemma dblZ_smulPoly : dblZ curvePoly (smulPoly n) = curve.ψ (2 * n) := by
   simp_rw [dblZ, smulPoly, negY, fin3_def_ext, curvePoly, baseChange, map, coe_algebraMap_eq_CC]
-  rw [← ψc_spec _ n]; congr; convert curve.ωe_spec n using 1; ring
+  rw [← ψc_spec_FLT _ n]; congr; convert curve.ωe_spec_FLT n using 1; ring
 
 lemma nonsingular_smulField : Nonsingular curveField (smulField n) := by
   simpa only [zsmul_point_eq_smulField, Jacobian.nonsingularLift_iff] using! (n • Jacobian.point).nonsingular
@@ -373,7 +373,7 @@ lemma dblXYZ_smulField : dblXYZ curveField (smulField n) = smulField (2 * n) := 
     rw [mul_zero]
     have h0 : smulField (0 : ℤ) = ![1, 1, 0] := by
       ext i
-      fin_cases i <;> simp [smulField, smulPoly, φ_zero, ωe_zero, ψ_zero]
+      fin_cases i <;> simp [smulField, smulPoly, φ_zero, ωe_zero_FLT, ψ_zero]
     rw [h0, dblXYZ_of_Z_eq_zero equation_zero rfl]
     simp
 
@@ -388,7 +388,7 @@ lemma dblXYZ_smulField : dblXYZ curveField (smulField n) = smulField (2 * n) := 
   exact zsmul_point_eq_smulField
 
 lemma dblXYZ_smulRing : dblXYZ curveRing (smulRing n) = smulRing (2 * n) :=
-  (IsFractionRing.injective _ Univ.Field).comp_left <| by
+  (IsFractionRing.injective _ UnivFLT.Field).comp_left <| by
     simp_rw [← map_dblXYZ]; exact dblXYZ_smulField
 
 lemma addZ_smulPoly : addZ (smulPoly m) (smulPoly n) = curve.ψ (n + m) * curve.ψ (n - m) := by
@@ -397,7 +397,7 @@ lemma addZ_smulPoly : addZ (smulPoly m) (smulPoly n) = curve.ψ (n + m) * curve.
   · simp only [fin3_def_ext]; ring
   · rw [ψ_one]; ring
 
-lemma ωe_neg_eq_neg_negY : curve.ωe (-n) = -negY curvePoly (smulPoly n) := by
+lemma ωe_neg_eq_neg_negY : curve.ωeFLT (-n) = -negY curvePoly (smulPoly n) := by
 
   simp_rw [Affine.ωe_neg' (n := n), negY, smulPoly, fin3_def_ext, curvePoly, baseChange, map,
     coe_algebraMap_eq_CC]
@@ -406,10 +406,10 @@ lemma ωe_neg_eq_neg_negY : curve.ωe (-n) = -negY curvePoly (smulPoly n) := by
 lemma smulPoly_neg : smulPoly (-n) = (-1 : Poly) • neg curvePoly (smulPoly n) := by
   simp [smulPoly, ωe_neg_eq_neg_negY, neg, smul_fin3, (show Odd 3 by decide).neg_pow]
 
-lemma smulRing_neg : smulRing (-n) = (-1 : Univ.Ring) • neg curveRing (smulRing n) := by
+lemma smulRing_neg : smulRing (-n) = (-1 : UnivFLT.Ring) • neg curveRing (smulRing n) := by
   simp_rw [smulRing, smulPoly_neg, Jacobian.comp_smul, ← Jacobian.map_neg, map_neg, map_one]; rfl
 
-lemma smulField_neg : smulField (-n) = (-1 : Univ.Field) • neg curveField (smulField n) := by
+lemma smulField_neg : smulField (-n) = (-1 : UnivFLT.Field) • neg curveField (smulField n) := by
   simp_rw [smulField, smulPoly_neg, Jacobian.comp_smul, ← Jacobian.map_neg, map_neg, map_one]; rfl
 
 lemma smulPoly_zero : smulPoly 0 = ![1, 1, 0] := by simp [smulPoly]
@@ -423,8 +423,8 @@ lemma addXYZ_smulField :
       addXYZ_self nonsingular_smulField.1, zero_pow two_ne_zero, zero_pow (by decide)]
     simp_rw [zero_mul]
   obtain rfl | ne_neg := eq_or_ne n (-m)
-  · rw [← one_smul (M := Univ.Field) (smulField m), smulField_neg, neg_add_cancel,
-      addXYZ_smul, one_mul, neg_one_sq (R := Univ.Field), addXYZ_neg nonsingular_smulField.1,
+  · rw [← one_smul (M := UnivFLT.Field) (smulField m), smulField_neg, neg_add_cancel,
+      addXYZ_smul, one_mul, neg_one_sq (R := UnivFLT.Field), addXYZ_neg nonsingular_smulField.1,
       one_smul, ← neg_add', ← two_mul, ψ_neg, map_neg, ← dblZ_smulPoly, ← map_dblZ, smulField_zero]
     rfl
   have hne : ¬ smulField m ≈ smulField n := fun heq ↦ zsmul_point_ne h <| by
@@ -446,7 +446,7 @@ lemma addXYZ_smulField :
 lemma addXYZ_smulRing :
     addXYZ curveRing (smulRing m) (smulRing n) =
       AdjoinRoot.mk curve.polynomial (curve.ψ (n - m)) • smulRing (n + m) :=
-  (IsFractionRing.injective Univ.Ring Univ.Field).comp_left <| by
+  (IsFractionRing.injective UnivFLT.Ring UnivFLT.Field).comp_left <| by
     simp_rw [← map_addXYZ, Jacobian.comp_smul]; exact addXYZ_smulField
 
 lemma addXYZ_smulField₁ :
@@ -459,52 +459,52 @@ lemma addXYZ_smulRing₁ :
 
 end Jacobian
 
-end Univ
+end UnivFLT
 
 variable (x y) in
 
-abbrev smulEval (n : ℤ) : Fin 3 → R := evalEval x y ∘ ![W.φ n, W.ωe n, W.ψ n]
+abbrev smulEvalFLT (n : ℤ) : Fin 3 → R := evalEval x y ∘ ![W.φ n, W.ωeFLT n, W.ψ n]
 
 variable {W} (eqn : W.toAffine.Equation x y)
 
-open Univ Jacobian
+open UnivFLT Jacobian
 
-lemma ringEval_comp_smulRing (n : ℤ) : ringEval eqn ∘ smulRing n = smulEval W x y n := by
+lemma ringEval_comp_smulRing_FLT (n : ℤ) : ringEval eqn ∘ smulRing n = smulEvalFLT W x y n := by
 
-  conv_rhs => rw [smulEval, ← W.map_specialize, map_φ, map_ωe, map_ψ, ← coe_mapRingHom,
+  conv_rhs => rw [smulEvalFLT, ← W.map_specializeFLT, map_φ, map_ωe_FLT, map_ψ, ← coe_mapRingHom,
     ← Jacobian.comp_fin3, ← Function.comp_assoc, ← smulPoly, ← coe_evalEvalRingHom,
     ← RingHom.coe_comp, ← eval₂RingHom_eval₂RingHom]
   rw [smulRing, ← Function.comp_assoc, ← RingHom.coe_comp, ringEval_comp_mk, polyEval]
 
-lemma ringEval_ψ (n : ℤ) :
+lemma ringEval_ψ_FLT (n : ℤ) :
     ringEval eqn (AdjoinRoot.mk _ <| curve.ψ n) = evalEval x y (W.ψ n) :=
-  congr_fun (ringEval_comp_smulRing eqn n) 2
+  congr_fun (ringEval_comp_smulRing_FLT eqn n) 2
 
 include eqn in
-lemma dblXYZ_smulEval (n : ℤ) : dblXYZ W (smulEval W x y n) = smulEval W x y (2 * n) := by
-  simp_rw [← ringEval_comp_smulRing eqn, ← dblXYZ_smulRing, ← map_dblXYZ, curveRing_map_ringEval]
+lemma dblXYZ_smulEval_FLT (n : ℤ) : dblXYZ W (smulEvalFLT W x y n) = smulEvalFLT W x y (2 * n) := by
+  simp_rw [← ringEval_comp_smulRing_FLT eqn, ← dblXYZ_smulRing, ← map_dblXYZ, curveRing_map_ringEval]
 
 include eqn in
-lemma addXYZ_smulEval (m n : ℤ) :
-    addXYZ W (smulEval W x y m) (smulEval W x y n) =
-      evalEval x y (W.ψ (n - m)) • smulEval W x y (n + m) := by
+lemma addXYZ_smulEval_FLT (m n : ℤ) :
+    addXYZ W (smulEvalFLT W x y m) (smulEvalFLT W x y n) =
+      evalEval x y (W.ψ (n - m)) • smulEvalFLT W x y (n + m) := by
 
-  simp_rw [← ringEval_comp_smulRing eqn, ← ringEval_ψ eqn]
+  simp_rw [← ringEval_comp_smulRing_FLT eqn, ← ringEval_ψ_FLT eqn]
   rw [← Jacobian.comp_smul, ← addXYZ_smulRing, ← map_addXYZ]
 
   simp_rw [curveRing_map_ringEval]
 
 include eqn in
-lemma addXYZ_smulEval₁ (n : ℤ) :
-    addXYZ W (smulEval W x y n) (smulEval W x y (n + 1)) = smulEval W x y (2 * n + 1) := by
-  simp_rw [← ringEval_comp_smulRing eqn, ← addXYZ_smulRing₁, ← map_addXYZ, curveRing_map_ringEval]
+lemma addXYZ_smulEval₁_FLT (n : ℤ) :
+    addXYZ W (smulEvalFLT W x y n) (smulEvalFLT W x y (n + 1)) = smulEvalFLT W x y (2 * n + 1) := by
+  simp_rw [← ringEval_comp_smulRing_FLT eqn, ← addXYZ_smulRing₁, ← map_addXYZ, curveRing_map_ringEval]
 
 variable {F : Type*} [Field F] (W : WeierstrassCurve F)
 
-open Univ
+open UnivFLT
 
-theorem zsmul_eq_smulEval {x y : F} (h : Affine.Nonsingular W x y) (n : ℤ) :
-    (n • Point.fromAffine (Affine.Point.some (x := x) (y := y) h)).point = ⟦smulEval W x y n⟧ := by
+theorem zsmul_eq_smulEval_FLT {x y : F} (h : Affine.Nonsingular W x y) (n : ℤ) :
+    (n • Point.fromAffine (Affine.Point.some (x := x) (y := y) h)).point = ⟦smulEvalFLT W x y n⟧ := by
 
   have add_point_eq : ∀ (P Q : Jacobian.Point W) (P' Q' : Fin 3 → F),
       P.point = ⟦P'⟧ → Q.point = ⟦Q'⟧ → (P + Q).point = ⟦Jacobian.add W P' Q'⟧ := by
@@ -523,21 +523,21 @@ theorem zsmul_eq_smulEval {x y : F} (h : Affine.Nonsingular W x y) (n : ℤ) :
   | nat n =>
     refine n.strong_induction_on fun n ih ↦ ?_
     obtain _|_|n := n
-    · rw [Nat.cast_zero, zero_smul, smulEval, comp_fin3]; congrm(⟦?_⟧); simp [evalEval]
-    · rw [Nat.cast_one, one_smul, smulEval, comp_fin3]; congrm(⟦?_⟧); simp [evalEval]
+    · rw [Nat.cast_zero, zero_smul, smulEvalFLT, comp_fin3]; congrm(⟦?_⟧); simp [evalEval]
+    · rw [Nat.cast_one, one_smul, smulEvalFLT, comp_fin3]; congrm(⟦?_⟧); simp [evalEval]
     obtain ⟨n, rfl|rfl⟩ := n.even_or_odd'
     · rw [add_assoc, ← two_mul, ← left_distrib, Nat.cast_mul, mul_smul, natCast_zsmul,
-        two_zsmul_point _ _ (ih _ <| by omega), dblXYZ_smulEval h.1]; rfl
+        two_zsmul_point _ _ (ih _ <| by omega), dblXYZ_smulEval_FLT h.1]; rfl
     · rw [show 2 * n + 1 + 1 + 1 = (n + 1) + (n + 1 + 1) by omega, Nat.cast_add, add_smul,
         add_point_of_ne _ _ _ _ (ih _ <| by omega) (ih _ <| by omega), Nat.cast_add (n + 1),
-        Nat.cast_one, addXYZ_smulEval₁ h.1, ← add_assoc, two_mul]
+        Nat.cast_one, addXYZ_smulEval₁_FLT h.1, ← add_assoc, two_mul]
       simp_rw [Nat.cast_add]
       rw [ne_comm, ← sub_ne_zero, ← sub_smul, add_sub_cancel_left, Nat.cast_one, one_smul]
       apply Point.fromAffine_some_ne_zero
   | neg hn n =>
     simp_rw [_root_.neg_smul, Point.neg_point, hn, eq_comm]
     refine Quotient.sound ⟨-1, ?_⟩
-    simp_rw [← ringEval_comp_smulRing h.1, smulRing_neg, Jacobian.comp_smul, ← Jacobian.map_neg,
+    simp_rw [← ringEval_comp_smulRing_FLT h.1, smulRing_neg, Jacobian.comp_smul, ← Jacobian.map_neg,
       curveRing_map_ringEval, map_neg, map_one]
     rfl
 

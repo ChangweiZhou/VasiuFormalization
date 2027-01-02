@@ -40,7 +40,7 @@ import Mathlib.Algebra.Module.Torsion.Basic
 
 namespace WeierstrassCurve
 
-instance instIsEllipticBaseChange {R : Type*} {A : Type*} [CommRing R] [CommRing A]
+instance instIsEllipticBaseChangeFLT {R : Type*} {A : Type*} [CommRing R] [CommRing A]
     [Algebra R A] (W : WeierstrassCurve R) [W.IsElliptic] : (W.baseChange A).IsElliptic :=
   inferInstanceAs <| (W.map (algebraMap R A)).IsElliptic
 
@@ -56,7 +56,7 @@ variable {F} [FunLike F R S] [RingHomClass F R S] (f : F)
 
 open scoped nonZeroDivisors
 
-namespace EllSequence
+namespace EllSequenceFLT
 
 def addMulSub (m n : ℤ) : R := W ((m + n).tdiv 2) * W ((m - n).tdiv 2)
 
@@ -81,7 +81,7 @@ def Rel₃ (m n r : ℤ) : Prop :=
   W (m + n) * W (m - n) * W r ^ 2 =
     W (m + r) * W (m - r) * W n ^ 2 - W (n + r) * W (n - r) * W m ^ 2
 
-lemma _root_.isEllSequence_iff_rel₃ : IsEllSequence' W ↔ ∀ m n r : ℤ, Rel₃ W m n r :=
+lemma _root_.isEllSequence_iff_rel₃_FLT : IsEllSequence' W ↔ ∀ m n r : ℤ, Rel₃ W m n r :=
   Iff.rfl
 
 def invarNum (s n : ℤ) : R :=
@@ -476,12 +476,12 @@ theorem rel₄_of_oddRec_evenRec {a b c d : ℤ} (same : HaveSameParity₄ a b c
 include neg zero one two oddRec evenRec in
 
 theorem _root_.IsEllSequence'.of_oddRec_evenRec : IsEllSequence' W := by
-  rw [isEllSequence_iff_rel₃]
+  rw [isEllSequence_iff_rel₃_FLT]
   intro m n r
   rw [rel₃_iff₄, rel₄_of_oddRec_evenRec neg zero one two oddRec evenRec]
   refine ⟨?_, ?_, ?_⟩ <;> simp only [negOnePow_two_mul, negOnePow_zero]
 end Perm
 
-end EllSequence
+end EllSequenceFLT
 
 end PortEllSequenceCore

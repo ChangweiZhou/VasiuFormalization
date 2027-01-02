@@ -49,11 +49,11 @@ open scoped Polynomial.Bivariate
 theorem zsmul_some_eq_some_jac {F : Type*} [Field F] [DecidableEq F] (V : WeierstrassCurve F)
     {x y : F} (h : V.toAffine.Nonsingular x y) {n : ℤ} (hψ : (V.ψ n).evalEval x y ≠ 0) :
     ∃ h' : V.toAffine.Nonsingular ((V.φ n).evalEval x y / (V.ψ n).evalEval x y ^ 2)
-        ((V.ωe n).evalEval x y / (V.ψ n).evalEval x y ^ 3),
+        ((V.ωeFLT n).evalEval x y / (V.ψ n).evalEval x y ^ 3),
       n • Point.some (x := x) (y := y) h = Point.some (x := (V.φ n).evalEval x y / (V.ψ n).evalEval x y ^ 2)
-        (y := (V.ωe n).evalEval x y / (V.ψ n).evalEval x y ^ 3) h' := by
-  have key := zsmul_eq_smulEval V h n
-  have hVz : smulEval V x y n 2 ≠ 0 := hψ
+        (y := (V.ωeFLT n).evalEval x y / (V.ψ n).evalEval x y ^ 3) h' := by
+  have key := zsmul_eq_smulEval_FLT V h n
+  have hVz : smulEvalFLT V x y n 2 ≠ 0 := hψ
   have hV := key ▸ (n • Jacobian.Point.fromAffine (Point.some (x := x) (y := y) h)).nonsingular
   have hQeq : (n • Jacobian.Point.fromAffine (Point.some (x := x) (y := y) h)) =
       Jacobian.Point.mk hV := Jacobian.Point.ext key
@@ -86,16 +86,16 @@ theorem exists_zsmul_some_eq_some_baseChange {R : Type u} [CommRing R] (W : Weie
             Point.some (x := ((W.baseChange F).Φ n).eval x / ((W.baseChange F).ΨSq n).eval x)
               (y := (ω.map (mapRingHom (algebraMap R F))).evalEval x y /
                 ((W.baseChange F).ψ n).evalEval x y ^ 3) h' := by
-  refine ⟨W.ωe n, ?_⟩
+  refine ⟨W.ωeFLT n, ?_⟩
   intro F _ _ _ x y h hψ
-  have hω : (W.baseChange F).ωe n = (W.ωe n).map (mapRingHom (algebraMap R F)) := by
-    rw [WeierstrassCurve.baseChange, map_ωe]
+  have hω : (W.baseChange F).ωeFLT n = (W.ωeFLT n).map (mapRingHom (algebraMap R F)) := by
+    rw [WeierstrassCurve.baseChange, map_ωe_FLT]
   obtain ⟨h₁, e₁⟩ := zsmul_some_eq_some_jac (W.baseChange F) h hψ
   have ex : ((W.baseChange F).φ n).evalEval x y / ((W.baseChange F).ψ n).evalEval x y ^ 2 =
       ((W.baseChange F).Φ n).eval x / ((W.baseChange F).ΨSq n).eval x := by
-    rw [(W.baseChange F).evalEval_φ h.left n, (W.baseChange F).evalEval_ψ_sq h.left n]
-  have ey : ((W.baseChange F).ωe n).evalEval x y / ((W.baseChange F).ψ n).evalEval x y ^ 3 =
-      ((W.ωe n).map (mapRingHom (algebraMap R F))).evalEval x y /
+    rw [(W.baseChange F).evalEval_φ_FLT h.left n, (W.baseChange F).evalEval_ψ_sq_FLT h.left n]
+  have ey : ((W.baseChange F).ωeFLT n).evalEval x y / ((W.baseChange F).ψ n).evalEval x y ^ 3 =
+      ((W.ωeFLT n).map (mapRingHom (algebraMap R F))).evalEval x y /
         ((W.baseChange F).ψ n).evalEval x y ^ 3 := by
     rw [hω]
   obtain ⟨h₂, e₂⟩ := some_congr ex ey h₁

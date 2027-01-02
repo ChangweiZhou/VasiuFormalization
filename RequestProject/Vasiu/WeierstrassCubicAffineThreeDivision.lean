@@ -27,7 +27,7 @@ theorem eval_psiThree_eq_zero_of_cleared_tangent {x y : A}
       (3 * x ^ 2 + 2 * W.a₂ * x + W.a₄ - W.a₁ * y) ^ 2 +
       W.a₁ * (3 * x ^ 2 + 2 * W.a₂ * x + W.a₄ - W.a₁ * y) *
         (2 * y + W.a₁ * x + W.a₃)) : W.Ψ₃.eval x = 0 := by
-  have hp := W.C_Ψ₃_eq
+  have hp := W.C_Ψ₃_eq_FLT
   rw [W.C_Ψ₂Sq] at hp
   have h := congrArg (Polynomial.evalEval x y) hp
   have hz : W.toAffine.polynomial.evalEval x y = 0 := heq

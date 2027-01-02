@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.CMIdealLattice
 import RequestProject.Vasiu.CMStageLatticeValues
 
 /-!
@@ -6,29 +7,6 @@ import RequestProject.Vasiu.CMStageLatticeValues
 noncomputable section
 namespace VasiuICM.CanonicalShimuraModel
 open ModularCurveShimura StandardModularFullLevelReduction
-
-theorem exists_int_of_hodgeVec_mem_lattice (J : HodgeDomain) (q : RationalMatrixGL2)
-    (y : Fin 2 → ℚ)
-    (h : hodgeVec J ((q : Matrix (Fin 2) (Fin 2) ℚ).mulVec y) ∈ (hodgePair J q).lattice) :
-    ∃ m n : ℤ, y 0 = m ∧ y 1 = n := by
-  obtain ⟨m, n, hmn⟩ := PeriodPair.mem_lattice.mp h
-  refine ⟨m, n, ?_⟩
-  rw [hodgeVec_mulVec] at hmn
-  have hind := (hodgePair J q).indep
-  rw [LinearIndependent.pair_iff] at hind
-  have h0 := hind ((y 0 : ℝ) - m) ((y 1 : ℝ) - n) (by
-    change ((y 0 : ℝ) - m) • (hodgePair J q).ω₁ + ((y 1 : ℝ) - n) • (hodgePair J q).ω₂ = 0
-    simp only [Complex.real_smul]
-    change _ * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 0) +
-      _ * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 1) = 0
-    push_cast
-    change (m : ℂ) * (hodgePair J q).ω₁ + (n : ℂ) * (hodgePair J q).ω₂ = _ at hmn
-    change (m : ℂ) * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 0) +
-      (n : ℂ) * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 1) = _ at hmn
-    linear_combination -hmn)
-  constructor
-  · have := h0.1; exact_mod_cast (sub_eq_zero.mp this)
-  · have := h0.2; exact_mod_cast (sub_eq_zero.mp this)
 
 /-- A column of an invertible matrix modulo `N ≥ 2`, divided by `N`, is not integral. -/
 theorem residue_col_not_int {N : ℕ} (hN : 2 ≤ N) (C : Matrix.GeneralLinearGroup (Fin 2) (ZMod N))

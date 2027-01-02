@@ -17,7 +17,7 @@ variable {F} [FunLike F R S] [RingHomClass F R S] (f : F)
 
 open scoped nonZeroDivisors
 
-open EllSequence
+open EllSequenceFLT
 variable {W}
 variable (b c d : R)
 section
@@ -34,7 +34,7 @@ private lemma normEDS_of_mem_nonZeroDivisors (hb : b ∈ R⁰) : IsEllSequence' 
       rw [normEDS_even]; ring)
 
 protected lemma IsEllSequence'.normEDS : IsEllSequence' (normEDS b c d) := by
-  rw [normEDS_eq_aeval]
+  rw [normEDS_eq_aeval_FLT]
   exact IsEllSequence'.map _
     (normEDS_of_mem_nonZeroDivisors <| mem_nonZeroDivisors_of_ne_zero <| X_ne_zero _)
 
@@ -55,28 +55,28 @@ protected lemma IsEllSequence'.ext (one : W 1 ∈ R⁰) (two : W 2 ∈ R⁰)
       convert congr($h₄ * $h₂ ^ 3 - $h₁ * $h₃ ^ 3) <;> omega
   | neg ih n => rw [ellW.neg one two, ellU.neg (h1 ▸ one) (h2 ▸ two), ih]
 
-lemma normEDS_two_three_two_eq_id : normEDS 2 3 2 = id := by
+lemma normEDS_two_three_two_eq_id_FLT : normEDS 2 3 2 = id := by
   apply IsEllSequence'.normEDS.ext isEllSequence'_id <;>
     simp only [normEDS_one, normEDS_two, normEDS_three, normEDS_four]
   exacts [mem_nonZeroDivisors_of_ne_zero one_ne_zero,
     mem_nonZeroDivisors_of_ne_zero two_ne_zero, rfl, rfl, rfl, rfl]
 
-lemma compl₂EDS_two_three_two (n : ℤ) : compl₂EDS (2 : ℤ) 3 2 n = 2 := by
+lemma compl₂EDS_two_three_two_FLT (n : ℤ) : compl₂EDS_FLT (2 : ℤ) 3 2 n = 2 := by
   obtain rfl | hn := eq_or_ne n 0
-  · exact compl₂EDS_zero ..
-  · have := normEDS_mul_compl₂EDS (2 : ℤ) 3 2 n
-    rwa [normEDS_two_three_two_eq_id, id_eq, id_eq, mul_comm,
+  · exact compl₂EDS_zero_FLT ..
+  · have := normEDS_mul_compl₂EDS_FLT (2 : ℤ) 3 2 n
+    rwa [normEDS_two_three_two_eq_id_FLT, id_eq, id_eq, mul_comm,
       mul_cancel_right_mem_nonZeroDivisors (mem_nonZeroDivisors_of_ne_zero hn)] at this
 
-lemma universalNormEDS_ne_zero {n : ℤ} (hn : n ≠ 0) : universalNormEDS n ≠ 0 := by
+lemma universalNormEDS_ne_zero_FLT {n : ℤ} (hn : n ≠ 0) : universalNormEDS_FLT n ≠ 0 := by
   intro h
   refine hn ?_
-  apply_fun aeval (Param.rec (2 : ℤ) 3 2) at h
-  simpa [universalNormEDS, map_normEDS, normEDS_two_three_two_eq_id] using! h
+  apply_fun aeval (ParamFLT.rec (2 : ℤ) 3 2) at h
+  simpa [universalNormEDS_FLT, map_normEDS, normEDS_two_three_two_eq_id_FLT] using! h
 
-lemma universalNormEDS_mem_nonZeroDivisors {n : ℤ} (hn : n ≠ 0) :
-    universalNormEDS n ∈ (MvPolynomial Param ℤ)⁰ :=
-  mem_nonZeroDivisors_of_ne_zero (universalNormEDS_ne_zero hn)
+lemma universalNormEDS_mem_nonZeroDivisors_FLT {n : ℤ} (hn : n ≠ 0) :
+    universalNormEDS_FLT n ∈ (MvPolynomial ParamFLT ℤ)⁰ :=
+  mem_nonZeroDivisors_of_ne_zero (universalNormEDS_ne_zero_FLT hn)
 
 section Divisibility
 
@@ -111,10 +111,10 @@ lemma IsEllSequence'.mul_compl_eq_apply_mul_of_mem_nonZeroDivisors (mem : W m �
   | nat n =>
     refine n.strong_induction_on fun n ih ↦ ?_
     obtain _ | n := n
-    · simp [EllSequence.compl, ellW.zero 1 two]
+    · simp [EllSequenceFLT.compl, ellW.zero 1 two]
     obtain _ | n := n
-    · simp [EllSequence.compl, compl']
-    rw [EllSequence.compl, Int.sign_eq_one_of_pos (by omega),
+    · simp [EllSequenceFLT.compl, compl']
+    rw [EllSequenceFLT.compl, Int.sign_eq_one_of_pos (by omega),
       Int.natAbs_natCast, compl', Int.cast_one, one_mul]
     obtain ⟨k, rfl|rfl⟩ := n.even_or_odd'
     · rw [dif_pos (even_two_mul _), k.mul_div_cancel_left zero_lt_two, mul_comm (compl₂ _),
@@ -132,35 +132,35 @@ lemma IsEllSequence'.mul_compl_eq_apply_mul_of_mem_nonZeroDivisors (mem : W m �
     rw [Nat.cast_mul]; ring_nf
   | neg hn n => rw [neg_mul, ellW.neg one two, compl_neg, mul_neg, hn]
 
-lemma normEDS_mul_complEDS_compat (m n : ℤ) :
-    normEDS b c d m * EllSequence.complEDS b c d m n = normEDS b c d (n * m) := by
+lemma normEDS_mul_complEDS_compat_FLT (m n : ℤ) :
+    normEDS b c d m * EllSequenceFLT.complEDS b c d m n = normEDS b c d (n * m) := by
   obtain rfl|hm := eq_or_ne m 0
   · simp
-  rw [normEDS_eq_aeval, universalNormEDS, complEDS_eq_aeval, ← map_mul]; congr 1
-  have := @universalNormEDS_mem_nonZeroDivisors
+  rw [normEDS_eq_aeval_FLT, universalNormEDS_FLT, complEDS_eq_aeval_FLT, ← map_mul]; congr 1
+  have := @universalNormEDS_mem_nonZeroDivisors_FLT
   exact IsEllSequence'.normEDS.mul_compl_eq_apply_mul_of_mem_nonZeroDivisors (this one_ne_zero)
-    (this two_ne_zero) _ _ (fun _ ↦ by simp) (fun _ ↦ normEDS_mul_compl₂EDS _ _ _ _) _ _ (this hm)
+    (this two_ne_zero) _ _ (fun _ ↦ by simp) (fun _ ↦ normEDS_mul_compl₂EDS_FLT _ _ _ _) _ _ (this hm)
 
-lemma normEDS_mul_complEDS_div (hm : m ≠ 0) (n : ℤ) (dvd : m ∣ n) :
-    normEDS b c d m * EllSequence.complEDS b c d m (n / m) = normEDS b c d n := by
+lemma normEDS_mul_complEDS_div_FLT (hm : m ≠ 0) (n : ℤ) (dvd : m ∣ n) :
+    normEDS b c d m * EllSequenceFLT.complEDS b c d m (n / m) = normEDS b c d n := by
   obtain ⟨n, rfl⟩ := dvd
-  rw [Int.mul_ediv_cancel_left _ hm, normEDS_mul_complEDS_compat, mul_comm]
+  rw [Int.mul_ediv_cancel_left _ hm, normEDS_mul_complEDS_compat_FLT, mul_comm]
 
-namespace EllSequence
+namespace EllSequenceFLT
 
 variable (b c d)
 
 def redInvarNum : R :=
-  compl₂EDS b c d m + normEDS b c d m ^ 3 * b + 2 * compl₂EDSAux b c d m
+  compl₂EDS_FLT b c d m + normEDS b c d m ^ 3 * b + 2 * compl₂EDSAux_FLT b c d m
 
 lemma compl₂EDS_eq_redInvarNum_sub :
-    compl₂EDS b c d m =
-      redInvarNum b c d m - normEDS b c d m ^ 3 * b - 2 * compl₂EDSAux b c d m := by
+    compl₂EDS_FLT b c d m =
+      redInvarNum b c d m - normEDS b c d m ^ 3 * b - 2 * compl₂EDSAux_FLT b c d m := by
   rw [redInvarNum]; ring
 
 lemma invarNum_eq_redInvarNum_mul : invarNum (normEDS b c d) 1 m = redInvarNum b c d m * b := by
-  simp_rw [redInvarNum, right_distrib, compl₂EDS_mul_b, mul_assoc 2 _ b,
-    compl₂EDSAux_mul_b, invarNum_normEDS]; ring
+  simp_rw [redInvarNum, right_distrib, compl₂EDS_mul_b_FLT, mul_assoc 2 _ b,
+    compl₂EDSAux_mul_b_FLT, invarNum_normEDS_FLT]; ring
 
 def redInvarDenom : R :=
   letI C := complEDS b c d
@@ -185,11 +185,11 @@ lemma invarDenom_eq_redInvarDenom_mul :
   have dvd_sub {a b c : ℤ} (h : a % b = c) : b ∣ a - c := by
     rw [← h, Int.emod_def, sub_sub_cancel]
     exact dvd_mul_right _ _
-  have mul_eq := @normEDS_mul_complEDS_div _ _ b c d
+  have mul_eq := @normEDS_mul_complEDS_div_FLT _ _ b c d
   rw [invarDenom, redInvarDenom]; split_ifs with h h h h h h
-  · rw [← mul_eq _ h6 _ (Int.dvd_of_emod_eq_zero h), normEDS_six_eq_mul]; ring
-  · rw [← mul_eq _ h6 _ (dvd_sub h), normEDS_six_eq_mul]; ring
-  · rw [show m + 1 = m + 6 - 5 by abel, ← mul_eq _ h6, normEDS_six_eq_mul]; ring
+  · rw [← mul_eq _ h6 _ (Int.dvd_of_emod_eq_zero h), normEDS_six_eq_mul_FLT]; ring
+  · rw [← mul_eq _ h6 _ (dvd_sub h), normEDS_six_eq_mul_FLT]; ring
+  · rw [show m + 1 = m + 6 - 5 by abel, ← mul_eq _ h6, normEDS_six_eq_mul_FLT]; ring
     exact dvd_sub (show (m + 6) % 6 = 5 by omega)
   on_goal 1 => rw [← mul_eq _ h3 _ (hd3 <| by simp [h, Int.add_emod]),
     ← mul_eq _ two_ne_zero m (hd2 <| by simp [h])]
@@ -212,30 +212,30 @@ lemma invarDenom_eq_redInvarDenom_mul :
 @[simp] lemma redInvarDenom_two : redInvarDenom b c d 2 = 1 := by
   simp [redInvarDenom, complEDS, compl', compl]
 
-lemma map_compl₂EDSAux : f (compl₂EDSAux b c d m) = compl₂EDSAux (f b) (f c) (f d) m := by
+lemma map_compl₂EDSAux : f (compl₂EDSAux_FLT b c d m) = compl₂EDSAux_FLT (f b) (f c) (f d) m := by
   have mp : ∀ n : ℤ, f (preNormEDS (b ^ 4) c d n) = preNormEDS (f b ^ 4) (f c) (f d) n :=
     fun n ↦ by
       rw [show f b ^ 4 = f (b ^ 4) from (map_pow f b 4).symm]
       exact map_preNormEDS (RingHomClass.toRingHom f) (b ^ 4) c d n
-  simp [compl₂EDSAux, apply_ite f, mp]
+  simp [compl₂EDSAux_FLT, apply_ite f, mp]
 
 lemma map_redInvarNum : f (redInvarNum b c d m) = redInvarNum (f b) (f c) (f d) m := by
   have mn : ∀ n : ℤ, f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
     fun n ↦ map_normEDS (RingHomClass.toRingHom f) b c d n
-  simp [redInvarNum, map_compl₂EDS, mn, map_compl₂EDSAux, map_ofNat]
+  simp [redInvarNum, map_compl₂EDS_FLT, mn, map_compl₂EDSAux, map_ofNat]
 
 lemma map_redInvarDenom : f (redInvarDenom b c d m) = redInvarDenom (f b) (f c) (f d) m := by
   have mn : ∀ n : ℤ, f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
     fun n ↦ map_normEDS (RingHomClass.toRingHom f) b c d n
   simp [redInvarDenom, apply_ite f, mn, map_complEDS]
 
-end EllSequence
+end EllSequenceFLT
 
 end Complement
 
 protected theorem IsDivSequence'.normEDS : IsDivSequence' (normEDS b c d) := by
   rintro m _ ⟨n, rfl⟩
-  rw [Nat.cast_mul, mul_comm (m : ℤ), ← normEDS_mul_complEDS_compat]
+  rw [Nat.cast_mul, mul_comm (m : ℤ), ← normEDS_mul_complEDS_compat_FLT]
   exact dvd_mul_right _ _
 
 protected theorem IsEllDivSequence'.normEDS : IsEllDivSequence' (normEDS b c d) :=
@@ -255,49 +255,49 @@ end Divisibility
 
 section
 
-lemma net_normEDS (p q r s : ℤ) : net (normEDS b c d) p q r s = 0 := by
-  rw [normEDS_eq_aeval, ← Function.comp_def, ← map_net,
-    universalNormEDS, IsEllSequence'.normEDS.net, map_zero] <;>
+lemma net_normEDS_FLT (p q r s : ℤ) : net (normEDS b c d) p q r s = 0 := by
+  rw [normEDS_eq_aeval_FLT, ← Function.comp_def, ← map_net_FLT,
+    universalNormEDS_FLT, IsEllSequence'.normEDS.net, map_zero] <;>
     apply mem_nonZeroDivisors_of_ne_zero <;>
     simp only [normEDS_one, normEDS_two] <;>
     first
       | exact one_ne_zero
       | exact MvPolynomial.X_ne_zero _
 
-lemma rel₄_normEDS (p q r s : ℤ) (same : HaveSameParity₄ p q r s) :
+lemma rel₄_normEDS_FLT (p q r s : ℤ) (same : HaveSameParity₄ p q r s) :
     rel₄ (normEDS b c d) p q r s = 0 := by
-  rw [same.rel₄_eq_net, net_normEDS]
+  rw [same.rel₄_eq_net, net_normEDS_FLT]
 
-lemma invar_normEDS (s m n : ℤ) :
+lemma invar_normEDS_FLT (s m n : ℤ) :
     invarNum (normEDS b c d) s m * invarDenom (normEDS b c d) s n =
       invarNum (normEDS b c d) s n * invarDenom (normEDS b c d) s m :=
-  invar_of_net _ net_normEDS _ _ _
+  invar_of_net _ net_normEDS_FLT _ _ _
 
 private lemma invar₂_normEDS_of_mem_nonZeroDivisors (hb : b ∈ R⁰) (m : ℤ) :
     invarNum (normEDS b c d) 1 m * c = invarDenom (normEDS b c d) 1 m * (d + b ^ 4) := by
   rw [← mul_cancel_right_mem_nonZeroDivisors hb, mul_assoc, mul_assoc, mul_comm (invarDenom _ _ _)]
-  convert invar_normEDS 1 m 2 <;> simp only [invarNum_normEDS_two, invarDenom_normEDS_two]
+  convert invar_normEDS_FLT 1 m 2 <;> simp only [invarNum_normEDS_two_FLT, invarDenom_normEDS_two_FLT]
 
-open MvPolynomial Param in
-lemma invar₂_normEDS {m : ℤ} :
+open MvPolynomial ParamFLT in
+lemma invar₂_normEDS_FLT {m : ℤ} :
     invarNum (normEDS b c d) 1 m * c = invarDenom (normEDS b c d) 1 m * (d + b ^ 4) := by
-  have := congr(aeval (Param.rec b c d) $(invar₂_normEDS_of_mem_nonZeroDivisors
-    (c := X Param.C) (d := X D) (mem_nonZeroDivisors_of_ne_zero <| X_ne_zero (R := ℤ) B) m))
-  rw [← universalNormEDS] at this
-  simpa only [map_mul, map_invarNum, map_invarDenom,
-    Function.comp_def, ← normEDS_eq_aeval, map_add, map_pow, aeval_X] using this
+  have := congr(aeval (ParamFLT.rec b c d) $(invar₂_normEDS_of_mem_nonZeroDivisors
+    (c := X ParamFLT.C) (d := X D) (mem_nonZeroDivisors_of_ne_zero <| X_ne_zero (R := ℤ) B) m))
+  rw [← universalNormEDS_FLT] at this
+  simpa only [map_mul, map_invarNum_FLT, map_invarDenom_FLT,
+    Function.comp_def, ← normEDS_eq_aeval_FLT, map_add, map_pow, aeval_X] using this
 
 private lemma redInvar_normEDS_of_mem_nonZeroDivisors (hb : b ∈ R⁰) (hc : c ∈ R⁰) (m : ℤ) :
     redInvarNum b c d m = redInvarDenom b c d m * (d + b ^ 4) := by
   rw [← mul_cancel_right_mem_nonZeroDivisors hb, ← mul_cancel_right_mem_nonZeroDivisors hc,
-    ← invarNum_eq_redInvarNum_mul, invar₂_normEDS, invarDenom_eq_redInvarDenom_mul]
+    ← invarNum_eq_redInvarNum_mul, invar₂_normEDS_FLT, invarDenom_eq_redInvarDenom_mul]
   ring
 
-open MvPolynomial Param in
-lemma redInvar_normEDS (m : ℤ) :
+open MvPolynomial ParamFLT in
+lemma redInvar_normEDS_FLT (m : ℤ) :
     redInvarNum b c d m = redInvarDenom b c d m * (d + b ^ 4) := by
-  have := congr(aeval (Param.rec b c d) $(redInvar_normEDS_of_mem_nonZeroDivisors
-    (b := X (R := ℤ) B) (c := X Param.C) (d := X D) ?_ ?_ m))
+  have := congr(aeval (ParamFLT.rec b c d) $(redInvar_normEDS_of_mem_nonZeroDivisors
+    (b := X (R := ℤ) B) (c := X ParamFLT.C) (d := X D) ?_ ?_ m))
   · simpa only [map_redInvarNum, map_mul, map_add, map_pow, map_redInvarDenom, aeval_X] using! this
   all_goals exact mem_nonZeroDivisors_of_ne_zero (X_ne_zero _)
 end

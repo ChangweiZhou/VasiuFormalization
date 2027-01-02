@@ -35,4 +35,4 @@ set_option autoImplicit false
 theorem solution {F : Type*} [Field F] [DecidableEq F] (W : WeierstrassCurve F)
     {x y : F} (h : W.toAffine.Nonsingular x y) (n : ℤ) :
     n • (WeierstrassCurve.Affine.Point.some (x := x) (y := y) h) = 0 ↔ (W.ψ n).evalEval x y = 0 :=
-  W.smul_eq_zero_iff_evalEval_ψ h n
+  W.smul_eq_zero_iff_evalEval_ψ_FLT h n

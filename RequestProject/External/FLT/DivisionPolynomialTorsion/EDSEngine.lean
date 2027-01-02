@@ -19,7 +19,7 @@ variable {F : Type*} [Field F] [DecidableEq F] (W : WeierstrassCurve F)
 
 omit [DecidableEq F] in
 
-theorem evalEval_ψ_sq {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
+theorem evalEval_ψ_sq_FLT {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
     ((W.ψ n).evalEval x y) ^ 2 = (W.ΨSq n).eval x := by
   have h0 : W.toAffine.polynomial.eval₂ (evalRingHom x) y = 0 := by
     rw [eval₂_evalRingHom]; exact h
@@ -37,7 +37,7 @@ theorem evalEval_ψ_sq {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
 
 omit [DecidableEq F] in
 
-theorem evalEval_φ {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
+theorem evalEval_φ_FLT {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
     (W.φ n).evalEval x y = (W.Φ n).eval x := by
   obtain ⟨p, hp⟩ := AdjoinRoot.mk_eq_mk.mp (Affine.CoordinateRing.mk_φ W n)
   have h0 : (W.toAffine.polynomial).evalEval x y = 0 := h
@@ -45,9 +45,9 @@ theorem evalEval_φ {x y : F} (h : W.toAffine.Equation x y) (n : ℤ) :
   rw [evalEval_sub, evalEval_mul, h0, zero_mul, sub_eq_zero, evalEval_C] at h1
   exact h1
 
-theorem smul_eq_zero_iff_evalEval_ψ {x y : F} (h : W.toAffine.Nonsingular x y) (n : ℤ) :
+theorem smul_eq_zero_iff_evalEval_ψ_FLT {x y : F} (h : W.toAffine.Nonsingular x y) (n : ℤ) :
     n • (Affine.Point.some (x := x) (y := y) h) = 0 ↔ (W.ψ n).evalEval x y = 0 := by
-  have key := zsmul_eq_smulEval (W := W) h n
+  have key := zsmul_eq_smulEval_FLT (W := W) h n
   have hQns := (n • Jacobian.Point.fromAffine (Affine.Point.some (x := x) (y := y) h)).nonsingular
   rw [key] at hQns
   calc n • (Affine.Point.some (x := x) (y := y) h) = 0
@@ -55,18 +55,18 @@ theorem smul_eq_zero_iff_evalEval_ψ {x y : F} (h : W.toAffine.Nonsingular x y) 
         (Jacobian.Point.toAffineAddEquiv W).symm 0 := (AddEquiv.injective _).eq_iff.symm
     _ ↔ n • Jacobian.Point.fromAffine (Affine.Point.some (x := x) (y := y) h) = 0 := by
         rw [map_zsmul, map_zero, Jacobian.Point.toAffineAddEquiv_symm_apply]
-    _ ↔ (⟦smulEval W x y n⟧ : Jacobian.PointClass F) = ⟦![1, 1, 0]⟧ := by
+    _ ↔ (⟦smulEvalFLT W x y n⟧ : Jacobian.PointClass F) = ⟦![1, 1, 0]⟧ := by
         rw [Jacobian.Point.ext_iff, key, Jacobian.Point.zero_point]
     _ ↔ (W.ψ n).evalEval x y = 0 := by
         constructor
         · intro heq
           have hz := (Jacobian.Z_eq_zero_of_equiv (Quotient.eq.mp heq)).mpr rfl
-          simpa only [smulEval, Function.comp_apply, Matrix.cons_val_two, Matrix.tail_cons,
+          simpa only [smulEvalFLT, Function.comp_apply, Matrix.cons_val_two, Matrix.tail_cons,
             Matrix.head_cons] using hz
         · intro hz
           refine Quotient.eq.mpr (Jacobian.equiv_zero_of_Z_eq_zero
             ((Jacobian.nonsingularLift_iff _).mp hQns) ?_)
-          simpa only [smulEval, Function.comp_apply, Matrix.cons_val_two, Matrix.tail_cons,
+          simpa only [smulEvalFLT, Function.comp_apply, Matrix.cons_val_two, Matrix.tail_cons,
             Matrix.head_cons] using hz
 
 end WeierstrassCurve

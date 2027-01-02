@@ -1,6 +1,6 @@
 import RequestProject.Vasiu.CMMainTheoremStatement
 import RequestProject.Vasiu.ModularCMPoint
-import RequestProject.Vasiu.CMReciprocityAlgebra
+import RequestProject.Vasiu.CMLatticeScaling
 
 /-!
 # CM lattices are ideals (CM-1 of the plan for `CMMainTheorem`)
@@ -114,6 +114,29 @@ theorem hodgeVec_eq_embedding_mul (P : ModularCMPoint) {v₀ : Fin 2 → ℚ} (h
     hodgeVec P.J x = P.embedding ((orbitEquiv P hv).symm x) * hodgeVec P.J v₀ := by
   conv_lhs => rw [← (orbitEquiv P hv).apply_symm_apply x]
   rw [orbitEquiv_apply, hodgeVec_action]
+
+theorem exists_int_of_hodgeVec_mem_lattice (J : HodgeDomain) (q : RationalMatrixGL2)
+    (y : Fin 2 → ℚ)
+    (h : hodgeVec J ((q : Matrix (Fin 2) (Fin 2) ℚ).mulVec y) ∈ (hodgePair J q).lattice) :
+    ∃ m n : ℤ, y 0 = m ∧ y 1 = n := by
+  obtain ⟨m, n, hmn⟩ := PeriodPair.mem_lattice.mp h
+  refine ⟨m, n, ?_⟩
+  rw [hodgeVec_mulVec] at hmn
+  have hind := (hodgePair J q).indep
+  rw [LinearIndependent.pair_iff] at hind
+  have h0 := hind ((y 0 : ℝ) - m) ((y 1 : ℝ) - n) (by
+    change ((y 0 : ℝ) - m) • (hodgePair J q).ω₁ + ((y 1 : ℝ) - n) • (hodgePair J q).ω₂ = 0
+    simp only [Complex.real_smul]
+    change _ * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 0) +
+      _ * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 1) = 0
+    push_cast
+    change (m : ℂ) * (hodgePair J q).ω₁ + (n : ℂ) * (hodgePair J q).ω₂ = _ at hmn
+    change (m : ℂ) * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 0) +
+      (n : ℂ) * hodgeVec J (col (q : Matrix (Fin 2) (Fin 2) ℚ) 1) = _ at hmn
+    linear_combination -hmn)
+  constructor
+  · have := h0.1; exact_mod_cast (sub_eq_zero.mp this)
+  · have := h0.2; exact_mod_cast (sub_eq_zero.mp this)
 
 /-- **1d.** Membership in the lattice `φ_J(q ℤ²)`: `φ_J(q y)` lies in it iff `y ∈ ℤ²`. -/
 theorem mem_hodgePair_lattice_iff (J : HodgeDomain) (q : RationalMatrixGL2) (y : Fin 2 → ℚ) :
